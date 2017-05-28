@@ -38,7 +38,7 @@ Text about icons and avatar
 
 ## Atlas and you
 
-## Naming
+### Naming
 
 Before the sprites or icons can be turned into a .atlas file, they will need to be named and put into individual folders.
 The name of the sprites and icons should be as following:
