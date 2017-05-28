@@ -1,11 +1,11 @@
 # Table of contents
 
 * [Introduction](#introduction)
-* [Getting the assets](#gettingtheassets)
+* [Getting the assets](#getting-the-assets)
 * [Requirements](#requirements)
-* [Image processing](#imageprocessing)
-* [Atlas and you](#atlasandyou)
-* [Sharing is caring](#sharingiscaring)
+* [Image processing](#image-processing)
+* [Atlas and you](#atlas-and-you)
+* [Sharing is caring](#sharing-is-caring)
 
 ## Introduction
 
