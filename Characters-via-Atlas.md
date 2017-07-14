@@ -78,14 +78,19 @@ This in turn will create the following in your folder:
 Next up, the 2 newly created files, of both icons and sprites, will be placed in a folder that is /YourCharacter/. In this folder a text document has to be created called "settings.txt". The contents of the text document should contain the following:
 
     [character]
-    name = Arisa
-    series = Shadowverse
+    name = [Your Character]
+    series = [Your Character's Series]
     sprites = sprites.atlas
     icons = icons.atlas
 
+After the text document has been saved, the only thing left is to include the 60x60 placeholder icon for selection called "avatar". 
+
+With all this you have created your very own character to be used on MO. All that rests now is to see if it works. If it does, you fucked up... or my guide is shit...
+It works? Haza!! You did it. Now you can enjoy that slutty character you always wanted to be from that one ambiguous VN, or that one villian that never got the attention he deserved!
+BUT ONLY YOU CAN SEE IT. OH NO!!!
 
 ## Sharing is caring
 
-Text
+ZIP AND DISTRIBUTE.
 
 FOR THE LOVE OF GOD, I NEED TO PROOFREAD AND ACTUALLY CHECK SPELLING
