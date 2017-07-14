@@ -54,13 +54,35 @@ Two digit numbering only works if the sprite count is equal or under 99, with th
 ### How to Atlas
 
 With everything placed in its own folder, the magic can finally begin.
-After opening cmd, cd to the directory that has the sprites:
+After opening cmd, cd to the directory that has the sprites (exclusively):
 
     cd C:\Whatever\Characters\Sprites
 
-Before you Atlas the sprites however, it should be known that atlas creates one big image file containing all the sprites (or icons). This means that total dimensions of the image is
+Before you Atlas the sprites however, it should be known that atlas creates one big image file containing all the sprites (or icons). This means that total dimensions of the image is FIXFIXFIXFIXFIXFIXFIX
 
-Continue when I feel like it
+    python -m kivy.atlas sprites (dimensionsX)x(DimensionsY) *.png
+
+Now in the map you will see two new files:
+- sprites.atlas
+- sprites-0 (1, 2, 3, etc if the dimensions don't cover enough space for all the sprites)
+
+The same will be done within the folder that holds all the icons
+
+    cd C:\Whatever\Characters\Icons
+    python -m kivy.atlas icons (dimensionsX)x(DimensionsY) *.png
+
+This in turn will create the following in your folder:
+- icons.atlas
+- icons-0 (1, 2, 3 etc will appear if the dimensions do not cover the total amount)
+
+Next up, the 2 newly created files, of both icons and sprites, will be placed in a folder that is /YourCharacter/. In this folder a text document has to be created called "settings.txt". The contents of the text document should contain the following:
+
+    [character]
+    name = Arisa
+    series = Shadowverse
+    sprites = sprites.atlas
+    icons = icons.atlas
+
 
 ## Sharing is caring
 
