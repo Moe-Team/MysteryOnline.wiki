@@ -16,7 +16,9 @@ This page will cover the methode used to create the necessairy files that are us
 
 ## Getting the assets
 
-It should be mentioned that the acquisition of character sprites is entirely up to the person in question. How said sprites are acquired soley depend on the member. 
+So you want to get that slutty waifu from [Insert H-VN title] and put it in MO?
+Only problem is that you don't have the sprites. Then google is your friend, abuse the search algorithms to your advantage by finding the right tools to extract that one VN.
+How you do this is entirely up to you and you alone are accountable for it.
 
 ?? Extraction links, spritersres, accountability??
 
@@ -58,7 +60,7 @@ After opening cmd, cd to the directory that has the sprites (exclusively):
 
     cd C:\Whatever\Characters\Sprites
 
-Before you Atlas the sprites however, it should be known that atlas creates one big image file containing all the sprites (or icons). This means that total dimensions of the image is FIXFIXFIXFIXFIXFIXFIX
+Before you Atlas the sprites however, it should be known that atlas creates one big image file containing all the sprites (or icons). Usually 6000x6000 is used to make a sprite atlas.
 
     python -m kivy.atlas sprites (dimensionsX)x(DimensionsY) *.png
 
@@ -66,7 +68,7 @@ Now in the map you will see two new files:
 - sprites.atlas
 - sprites-0 (1, 2, 3, etc if the dimensions don't cover enough space for all the sprites)
 
-The same will be done within the folder that holds all the icons
+The same will be done within the folder that holds all the icons (usually 500x500)
 
     cd C:\Whatever\Characters\Icons
     python -m kivy.atlas icons (dimensionsX)x(DimensionsY) *.png
