@@ -105,5 +105,5 @@ BUT ONLY YOU CAN SEE IT. OH NO!!!
 
 ## Sharing is caring
 
-ZIP and link the download link in the following Doc:
+ZIP and share the download link in the following doc:
     https://docs.google.com/document/d/1J3cyEQT7lYyCDef76Q7jV7lIdTYlr_mz2BACEf4Jb8Q/edit#
