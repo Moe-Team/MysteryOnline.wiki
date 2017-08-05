@@ -9,10 +9,10 @@
 
 ## Introduction
 
-TO be simple and blunt, MO is a fancy IRC chatroom which uses characters sprites (the VN kind) to represent the user.
+TO be simple and blunt, MO is a fancy IRC chat room which uses characters sprites (the VN kind) to represent the user.
 Because MO is open source and all, the idea is, to have members create their own characters and share them with the community.
 This however can't be done without knowing the procedure how characters are made.
-This page will cover the methode used to create the necessairy files that are used in the MO's engine.
+This page will cover the method used to create the necessary files that are used in the MO's engine.
 
 ## Getting the assets
 
@@ -32,11 +32,23 @@ For sprite processing, the following things should be in possession of the user:
 
 ## Image processing
 
-Intro
+After acquiring the wanted sprites of the desired character, some processing will be required. This can either be, applying faces to poses, changing pixel dimensions, cutting and altering presented sprites etc.
+This all can be attained by using image processing software such as GIMP and photoshop.
 
-Text about height, max pixels and Geroge + transparancy
+MO displays sprites as an .png with a maximum height of 600, this means that the width can vary depending on the sprite. PNG's with a height lower or higher than 600 will not display the sprite as the creator intended it to.
+Another thing to note is that PNG's are used because of their transparency, JPEG's won't do.
 
-Text about icons and avatar
+That VN sprites differ from each other is a common fact, styles differ from artist to artist. This however doesn't mean that two sprites from different series on the same screen can't be an eyesore. The characters displayed in VNs will differ in height, as in they are displayed from the knee up or waist. Mixing two different characters like on screen can make it look like there's a midget standing on a barrel or a giant who's knee deep in a hole.
+This is where image processing comes in handy, so that displaying multiple characters from multiple series doesn't make you doubt the existence of giants and dwarfs. This is a process called standardizing.
+
+To do this Geroge (George) from the VN Umineko is used. It's known from the VN itself that this character is 1,80 meters high. Using this as a measuring stick characters can be created knowing it'll fit in nicely with the rest. While calculations can be done, it's suggested to do this using feels, such as adjusting the head sizes.
+
+The naming of sprites follows the following nomenclature: 
+    1, 2, 3, 4, etc. 
+Simple, no??
+
+After all the sprites have been made, a folder containing the icons for each sprite should be created. These icons show the various faces and are 40x40. The names should correspond with the sprites, if not the icons will represent the wrong sprites.
+An avatar should be created alongside these icons, but only one being 60x60. This serves as a placeholder for the selection of the character in the character select menu.
 
 ## Atlas and you
 
@@ -88,11 +100,10 @@ Next up, the 2 newly created files, of both icons and sprites, will be placed in
 After the text document has been saved, the only thing left is to include the 60x60 placeholder icon for selection called "avatar". 
 
 With all this you have created your very own character to be used on MO. All that rests now is to see if it works. If it does, you fucked up... or my guide is shit...
-It works? Haza!! You did it. Now you can enjoy that slutty character you always wanted to be from that one ambiguous VN, or that one villian that never got the attention he deserved!
+It works? Haza!! You did it. Now you can enjoy that slutty character you always wanted to be from that one ambiguous VN, or that one villain that never got the attention he deserved!
 BUT ONLY YOU CAN SEE IT. OH NO!!!
 
 ## Sharing is caring
 
-ZIP AND DISTRIBUTE.
-
-FOR THE LOVE OF GOD, I NEED TO PROOFREAD AND ACTUALLY CHECK SPELLING
+ZIP and link the download link in the following Doc:
+    https://docs.google.com/document/d/1J3cyEQT7lYyCDef76Q7jV7lIdTYlr_mz2BACEf4Jb8Q/edit#
