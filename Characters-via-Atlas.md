@@ -44,7 +44,8 @@ This is where image processing comes in handy, so that displaying multiple chara
 To do this Geroge (George) from the VN Umineko is used. It's known from the VN itself that this character is 1,80 meters high. Using this as a measuring stick characters can be created knowing it'll fit in nicely with the rest. While calculations can be done, it's suggested to do this using feels, such as adjusting the head sizes.
 
 The naming of sprites follows the following nomenclature: 
-    1, 2, 3, 4, etc. 
+* 1, 2, 3, 4, etc. 
+
 Simple, no??
 
 After all the sprites have been made, a folder containing the icons for each sprite should be created. These icons show the various faces and are 40x40. The names should correspond with the sprites, if not the icons will represent the wrong sprites.
