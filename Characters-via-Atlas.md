@@ -20,7 +20,6 @@ So you want to get that slutty waifu from [Insert H-VN title] and put it in MO?
 Only problem is that you don't have the sprites. Then google is your friend, abuse the search algorithms to your advantage by finding the right tools to extract that one VN.
 How you do this is entirely up to you and you alone are accountable for it.
 
-?? Extraction links, spritersres, accountability??
 
 ## Requirements
 
