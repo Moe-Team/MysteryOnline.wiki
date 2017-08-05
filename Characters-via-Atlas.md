@@ -46,6 +46,7 @@ To do this Geroge (George) from the VN Umineko is used. It's known from the VN i
 The naming of sprites follows the following nomenclature: 
 * 01, 02, 03, 04, etc. 
 * 001, 002, 003, 004, etc. if the amount of sprites > 100
+
 Simple, no??
 
 After all the sprites have been made, a folder containing the icons for each sprite should be created. These icons show the various faces and are 40x40. The names should correspond with the sprites, if not the icons will represent the wrong sprites.
