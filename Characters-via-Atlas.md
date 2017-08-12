@@ -73,7 +73,7 @@ After opening cmd, cd to the directory that has the sprites (exclusively):
 
     cd C:\Whatever\Characters\Sprites
 
-Before you Atlas the sprites however, it should be known that atlas creates one big image file containing all the sprites (or icons). Usually 6000x6000 is used to make a sprite atlas.
+Before you Atlas the sprites however, it should be known that atlas creates one big image file containing all the sprites (or icons). You should set the resolution so it holds 10 sprites per Atlas.
 
     python -m kivy.atlas sprites (dimensionsX)x(DimensionsY) *.png
 
