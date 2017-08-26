@@ -25,7 +25,7 @@ How you do this is entirely up to you and you alone are accountable for it.
 
 For sprite processing, the following things should be in possession of the user:
 * Image processing program (like GIMP or Photoshop)
-* Python and Kivy wheel
+* Python, Pillow and Kivy wheel
 * Geroge sprite
 * Character sprites
 
