@@ -3,7 +3,8 @@ musiclist.txt is used to create and edit your own music list for use on MO using
 Format goes like this:
 
 `[Main Category]`
-`< Subcategory >`
+
+`<Subcategory>`
 
 `Title: Link`
 
