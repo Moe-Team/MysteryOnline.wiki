@@ -3,9 +3,8 @@ musiclist.txt is used to create and edit your own music list for use on MO using
 Format goes like this:
 
 `[Main Category]`
-
 `<Subcategory>`
-
+`\Sub-subcategory\`
 `Title: Link`
 
 Don't forget to change the dropbox link 0 to 1 at the end
