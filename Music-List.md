@@ -8,6 +8,6 @@ Format goes like this:
 
 `\Sub-subcategory\`
 
-`Title: Link`
+`[trackname]: [track_url]=1`
 
 Don't forget to change the dropbox link 0 to 1 at the end
