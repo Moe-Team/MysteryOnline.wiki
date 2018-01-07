@@ -1,6 +1,7 @@
-musiclist.txt is used to create and edit your own music list for use on MO using dropbox links, a general music list can be found on the main discord.
+The file musiclist.txt is used to create and edit your own music list for use on MO using direct links, usually from Dropbox. 
+The "official" music list can be found on the main discord.
 
-Format goes like this:
+**File format**:
 
 `[Main Category]`
 
@@ -8,6 +9,6 @@ Format goes like this:
 
 `\Sub-subcategory\`
 
-`[trackname]: [track_url]=1`
+`trackname: track_url`
 
-Don't forget to change the dropbox link 0 to 1 at the end
+If you use Dropbox, change the 0 at the end of your link to 1.
