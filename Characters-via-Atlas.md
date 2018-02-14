@@ -40,7 +40,8 @@ Another thing to note is that PNG's are used because of their transparency, JPEG
 That VN sprites differ from each other is a common fact, styles differ from artist to artist. This however doesn't mean that two sprites from different series on the same screen can't be an eyesore. The characters displayed in VNs will differ in height, as in they are displayed from the knee up or waist. Mixing two different characters like on screen can make it look like there's a midget standing on a barrel or a giant who's knee deep in a hole.
 This is where image processing comes in handy, so that displaying multiple characters from multiple series doesn't make you doubt the existence of giants and dwarfs. This is a process called standardizing.
 
-To do this Geroge (George) from the VN Umineko is used. It's known from the VN itself that this character is 1,80 meters high. Using this as a measuring stick characters can be created knowing it'll fit in nicely with the rest. While calculations can be done, it's suggested to do this using feels, such as adjusting the head sizes.
+To do this Geroge (George) from the VN Umineko is used. It's known from the VN itself that this character is 1,70 meters high. Using this as a measuring stick characters can be created knowing it'll fit in nicely with the rest. While calculations can be done, it's suggested to do this using feels, such as adjusting the head sizes.
+Whatever feels most natural should be used.
 
 The naming of sprites follows the following nomenclature: 
 * 01, 02, 03, 04, etc. 
