@@ -76,7 +76,12 @@ After opening cmd, cd to the directory that has the sprites (exclusively):
 
 Before you Atlas the sprites however, it should be known that atlas creates one big image file containing all the sprites (or icons). You should set the resolution so it holds 10 sprites per Atlas.
 
-    python -m kivy.atlas sprites (dimensionsX)x(DimensionsY) *.png
+    python -m kivy.atlas sprites {dimension_x}x{dimension_y} *.png
+E.g.
+
+    python -m kivy.atlas sprites 800x600 *.png
+
+Note how you don't include the brackets in the command.
 
 Now in the map you will see two new files:
 - sprites.atlas
@@ -85,7 +90,7 @@ Now in the map you will see two new files:
 The same will be done within the folder that holds all the icons (usually 500x500)
 
     cd C:\Whatever\Characters\Icons
-    python -m kivy.atlas icons (dimensionsX)x(DimensionsY) *.png
+    python -m kivy.atlas icons {dimension_x}x{dimension_y} *.png
 
 This in turn will create the following in your folder:
 - icons.atlas
