@@ -71,60 +71,82 @@ Aisaka Misuzu, Akane Owari, Angie Yonaga, Asahina Aoi, Asahina Yuta, Ayumu Fujim
 ![Danganronpa series preview 2](https://i.imgur.com/3qr0HNy.png)
 
 ## Doki Doki Literature Club
+**There are 5 characters in this series:**
 
-TBC
+MC, Monika, Natsuki, Sayori, Yuri
+
+![Doki Doki Literature Club series preview](https://i.imgur.com/VqYvssV.png)
 
 ## Euphoria
+**There are 4 characters in this series:**
 
-TBC
+Hokari Kanae, Natsuki Aoi, Nemu Manaka, Rinne Byakuya
+
+![Euphoria series preview](https://i.imgur.com/9n7vHdg.png)
 
 ## Evenicle
+**There is 1 character in this series:**
 
-TBC
+Barro Roan
+
+![Evenicle series preview](https://i.imgur.com/MzKyqd6.png)
 
 ## Ever17
+**There are 8 characters in this series:**
 
-TBC
+Coco Yagami, Kid, Myumyun, Sara Matsunaga, Sora Akanegasaki, Takeshi Kuranari, Tsugumi Komachi, Tanaka You
 
-## FGO
+![Ever17 series preview](https://i.imgur.com/DlsXkro.png)
 
-TBC
+## Fate/Grand Order 
+**There are 19 characters in this series:**
+
+Altera, Amakusa Shirou, Archer, Artoria, Atalanta, Cu Chulainn, Ereshkigal, Euryale, Gilgamesh, Jeanne, Jeanne Alter, Lancelot, Mordred, Nero, Siegfried, Ushiwakamaru, Vlad III, William Shakespeare, Zhuge Liang
+
+![Fate/Grand Order series preview](https://i.imgur.com/uAgmeU4.png)
 
 ## Fate/Stay Night
+**There are 3 characters in this series:**
 
-TBC
+Illyasviel von Einzbern, Kid Gil, Rin Tohsaka
+
+![Fate/Stay Night series preview](https://i.imgur.com/YMujthS.png)
 
 ## Full Service
+**There are 2 characters in this series:**
 
-TBC
+
 
 ## G-Senjou no Maou / The Devil on the G-String
+**There are 4 characters in this series:**
 
-TBC
+
 
 ## Harmonia
+**There are 3 characters in this series:**
 
-TBC
 
 ## Higurashi no naku koro ni
+**There are 14 characters in this series:**
 
-TBC
+
 
 ## Hyperdimension Neptunia
+**There are 3 characters in this series:**
 
-TBC
 
 ## Kara no Shoujo
+**There is 1 character in this series:**
 
-TBC
 
 ## Katawa Shoujo
+**There is 1 character in this series:**
 
-TBC
+
 
 ## Little Busters!
+**There are 5 characters in this series:**
 
-TBC
 
 ## Mahou Shoujo Madoka Magica
 
