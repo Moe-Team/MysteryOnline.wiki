@@ -11,7 +11,7 @@ This page relates all the characters actually available on Mystery Online. It mi
 
 The first category you might find is called "Favorite" and when you try to develop this category you won't find any characters. This is where you can choose your favorite characters and have a direct access to them without having to look for them! Cool huh?
 
-![Favourite preview](https://i.imgur.com/d2TcITe.png)
+![Favourite preview](https://i.imgur.com/tu5TlVI.png)
 
 ## A Clockwork Ley-Line
 **There is 1 character in this series:**
@@ -60,7 +60,7 @@ Angela Hughs, Ava Dolores Cunningham, Bear, Gato, Perro
 
 Abe anon, Araki Mataemon, Chikara Kuranosuke, Classmate Akasaka, Fuwa Kazuemon, Zack
 
-![Chusingura46+1 series preview](https://i.imgur.com/QK7XSEo.png)
+![Chusingura46+1 series preview](https://i.imgur.com/GUu24E3.png)
 
 ## Danganronpa
 **There are 90 characters in this series:**
