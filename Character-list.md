@@ -174,7 +174,7 @@ A-chan, Dorj, Kudryavka Noumi, Kyousuke Natsume, Saya Tokido
 
 Homura Akemi, Kyouko Sakura (MS), Kyouko Sakura (casual), Kyouko Sakura (seifuku), Mami Tomoe (MS), Mami Tomoe (seifuku)
 
-![Mahou Shoujo Madoka Magica series preview](https://imgur.com/pmNnoMy)
+![Mahou Shoujo Madoka Magica series preview](https://i.imgur.com/pmNnoMy.png)
 
 ## Mahoutsukai no Yoru
 
