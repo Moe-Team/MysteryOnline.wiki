@@ -18,7 +18,7 @@ The first category you might find is called "Favorite" and when you try to devel
 
 Fuhito Tsuzuraorizaka, Tsubaki Mibu
 
-![Ley-Line series preview](https://i.imgur.com/aA5UGN7.png)
+![Ley-Line series preview](https://i.imgur.com/USmGqDI.png)
 
 ## America
 **There is 1 character in this series:**
@@ -103,7 +103,7 @@ Coco Yagami, Kid, Myumyun, Sara Matsunaga, Sora Akanegasaki, Takeshi Kuranari, T
 
 Altera, Amakusa Shirou, Archer, Artoria, Atalanta, Chloe Von Einzbern, Cu Chulainn, Ereshkigal, Euryale, Gilgamesh, Jeanne, Jeanne Alter, Jeanne Alter Summer ver., Lancelot, Mordred, Nero, Ozymandias, Ryogi Shiki, Siegfried, Ushiwakamaru, Vlad III, William Shakespeare, Zhuge Liang
 
-![Fate/Grand Order series preview](https://i.imgur.com/6VUY4xC.png)
+![Fate/Grand Order series preview](https://i.imgur.com/BUs5oNm.png)
 
 ## Fate/Stay Night
 **There are 3 characters in this series:**
@@ -117,56 +117,56 @@ Illyasviel von Einzbern, Kid Gil, Rin Tohsaka
 
 Ordana Oki, Rald Schwarz
 
-![Full Service series preview](https://i.imgur.com/x50xFri.png)
+![Full Service series preview](https://i.imgur.com/95yRLzo.png)
 
 ## G-Senjou no Maou / The Devil on the G-String
 **There are 4 characters in this series:**
 
 Aizawa Eiichi, Usami Haru, Azai Kanon, Shiratori Mizuha
 
-![G-Senjou no Maou series preview](https://i.imgur.com/xaUsk0K.png)
+![G-Senjou no Maou series preview](https://i.imgur.com/VHiIIwo.png)
 
 ## Harmonia
 **There are 3 characters in this series:**
 
 Madd, Shiona, Tipi
 
-![Harmonia series preview](https://i.imgur.com/BQXjH2Q.png)
+![Harmonia series preview](https://i.imgur.com/AcIcDp5.png)
 
 ## Higurashi no naku koro ni
 **There are 15 characters in this series:**
 
 Chie, Hairyun Yaesomuru Jeda, Hanyuu, Natsumi Kimiyoshi (1), Mion Sonazaki, Kimiyoshi Natsumi (2), Okonogi Tetsurou, Rena Ryuugu, Riku Furude, Satoshi Hôjo, Shion Sonozaki, Tamurahime, Akira Tôdo, Tomitake Jirô, Une
 
-![Higurashi no naku koro ni series preview](https://i.imgur.com/5jNZha0.png)
+![Higurashi no naku koro ni series preview](https://i.imgur.com/Ueg41ZW.png)
 
 ## Hyperdimension Neptunia
 **There are 3 characters in this series:**
 
 Doggo people, Kurome Ankokuboshi, Uzume Tennouboshi
 
-![Hyperdimension Neptunia series preview](https://i.imgur.com/2FVEFbK.png)
+![Hyperdimension Neptunia series preview](https://i.imgur.com/sPm62N7.png)
 
 ## Kara no Shoujo
 **There is 1 character in this series:**
 
 Reiji Tokisaka
 
-![Kara no Shoujo series preview](https://i.imgur.com/tBRO39q.png)
+![Kara no Shoujo series preview](https://i.imgur.com/SU77aIs.png)
 
 ## Katawa Shoujo
 **There are 2 characters in this series:**
 
 Lilly Satou, Miki Miura
 
-![Katawa Shoujo series preview](https://i.imgur.com/Sr77yCp.png)
+![Katawa Shoujo series preview](https://i.imgur.com/C0NATcJ.png)
 
 ## Little Busters!
 **There are 5 characters in this series:**
 
 A-chan, Dorj, Kudryavka Noumi, Kyousuke Natsume, Saya Tokido
 
-![Little Busters! series preview](https://i.imgur.com/5gOM6mJ.png)
+![Little Busters! series preview](https://i.imgur.com/UTx0omn.png)
 
 ## Mahou Shoujo Madoka Magica
 
