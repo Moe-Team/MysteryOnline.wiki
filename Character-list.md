@@ -1,6 +1,6 @@
 This page relates all the characters actually available on Mystery Online. It might feature VNs, JRPG, or other kind of sprites. They will be sorted by series (in alphabetical order). The categories/series are collapsed to begin with so you need to click on them to develop.
 
-**Amount of characters available at the moment:** 462
+**Amount of characters available at the moment:** 477
 
 **Percentage of female characters:** TBC
 
@@ -14,11 +14,11 @@ The first category you might find is called "Favorite" and when you try to devel
 ![Favourite preview](https://i.imgur.com/tu5TlVI.png)
 
 ## A Clockwork Ley-Line
-**There is 1 character in this series:**
+**There are 2 characters in this series:**
 
-Fuhito Tsuzuraorizaka
+Fuhito Tsuzuraorizaka, Tsubaki Mibu
 
-![Ley-Line series preview](https://i.imgur.com/w921dTQ.png)
+![Ley-Line series preview](https://i.imgur.com/aA5UGN7.png)
 
 ## America
 **There is 1 character in this series:**
@@ -99,11 +99,11 @@ Coco Yagami, Kid, Myumyun, Sara Matsunaga, Sora Akanegasaki, Takeshi Kuranari, T
 ![Ever17 series preview](https://i.imgur.com/DlsXkro.png)
 
 ## Fate/Grand Order 
-**There are 19 characters in this series:**
+**There are 23 characters in this series:**
 
-Altera, Amakusa Shirou, Archer, Artoria, Atalanta, Cu Chulainn, Ereshkigal, Euryale, Gilgamesh, Jeanne, Jeanne Alter, Lancelot, Mordred, Nero, Siegfried, Ushiwakamaru, Vlad III, William Shakespeare, Zhuge Liang
+Altera, Amakusa Shirou, Archer, Artoria, Atalanta, Chloe Von Einzbern, Cu Chulainn, Ereshkigal, Euryale, Gilgamesh, Jeanne, Jeanne Alter, Jeanne Alter Summer ver., Lancelot, Mordred, Nero, Ozymandias, Ryogi Shiki, Siegfried, Ushiwakamaru, Vlad III, William Shakespeare, Zhuge Liang
 
-![Fate/Grand Order series preview](https://i.imgur.com/uAgmeU4.png)
+![Fate/Grand Order series preview](https://i.imgur.com/6VUY4xC.png)
 
 ## Fate/Stay Night
 **There are 3 characters in this series:**
@@ -115,38 +115,58 @@ Illyasviel von Einzbern, Kid Gil, Rin Tohsaka
 ## Full Service
 **There are 2 characters in this series:**
 
+Ordana Oki, Rald Schwarz
 
+![Full Service series preview](https://i.imgur.com/x50xFri.png)
 
 ## G-Senjou no Maou / The Devil on the G-String
 **There are 4 characters in this series:**
 
+Aizawa Eiichi, Usami Haru, Azai Kanon, Shiratori Mizuha
 
+![G-Senjou no Maou series preview](https://i.imgur.com/xaUsk0K.png)
 
 ## Harmonia
 **There are 3 characters in this series:**
 
+Madd, Shiona, Tipi
+
+![Harmonia series preview](https://i.imgur.com/BQXjH2Q.png)
 
 ## Higurashi no naku koro ni
-**There are 14 characters in this series:**
+**There are 15 characters in this series:**
 
+Chie, Hairyun Yaesomuru Jeda, Hanyuu, Natsumi Kimiyoshi (1), Mion Sonazaki, Kimiyoshi Natsumi (2), Okonogi Tetsurou, Rena Ryuugu, Riku Furude, Satoshi Hôjo, Shion Sonozaki, Tamurahime, Akira Tôdo, Tomitake Jirô, Une
 
+![Higurashi no naku koro ni series preview](https://i.imgur.com/5jNZha0.png)
 
 ## Hyperdimension Neptunia
 **There are 3 characters in this series:**
 
+Doggo people, Kurome Ankokuboshi, Uzume Tennouboshi
+
+![Hyperdimension Neptunia series preview](https://i.imgur.com/2FVEFbK.png)
 
 ## Kara no Shoujo
 **There is 1 character in this series:**
 
+Reiji Tokisaka
+
+![Kara no Shoujo series preview](https://i.imgur.com/tBRO39q.png)
 
 ## Katawa Shoujo
-**There is 1 character in this series:**
+**There are 2 characters in this series:**
 
+Lilly Satou, Miki Miura
 
+![Katawa Shoujo series preview](https://i.imgur.com/Sr77yCp.png)
 
 ## Little Busters!
 **There are 5 characters in this series:**
 
+A-chan, Dorj, Kudryavka Noumi, Kyousuke Natsume, Saya Tokido
+
+![Little Busters! series preview](https://i.imgur.com/5gOM6mJ.png)
 
 ## Mahou Shoujo Madoka Magica
 
