@@ -170,7 +170,11 @@ A-chan, Dorj, Kudryavka Noumi, Kyousuke Natsume, Saya Tokido
 
 ## Mahou Shoujo Madoka Magica
 
-TBC
+**There are 6 characters in this series:**
+
+Homura Akemi, Kyouko Sakura (MS), Kyouko Sakura (casual), Kyouko Sakura (seifuku), Mami Tomoe (MS), Mami Tomoe (seifuku)
+
+![Mahou Shoujo Madoka Magica series preview](https://imgur.com/pmNnoMy)
 
 ## Mahoutsukai no Yoru
 
