@@ -116,7 +116,7 @@ Altera, Amakusa Shirou, Archer, Artoria, Atalanta, Chloe Von Einzbern, Cu Chulai
 
 Illyasviel von Einzbern, Kid Gil, Rin Tohsaka
 
-![Fate/Stay Night series preview](https://i.imgur.com/YMujthS.png)
+![Fate/Stay Night series preview](https://i.imgur.com/hFad1lO.png)
 
 ## Full Service
 **There are 2 characters in this series:**
