@@ -11,7 +11,7 @@ This page relates all the characters actually available on Mystery Online. It mi
 
 The first category you might find is called "Favorite" and when you try to develop this category you won't find any characters. This is where you can choose your favorite characters and have a direct access to them without having to look for them! Cool huh? To add characters in the favourite category you can right-click on the avatar of any character in the character list and it'll add it automatically, but if you prefer adding them in a more painful way, you can right-click, go to settings, then favourites.
 
-![Favourite preview](https://i.imgur.com/qcjTRxG.png)
+![Favourite preview](https://i.imgur.com/VCCSYQf.png)
 
 ## A Clockwork Ley-Line
 **There are 2 characters in this series:**
