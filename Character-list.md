@@ -11,7 +11,7 @@ This page relates all the characters actually available on Mystery Online. It mi
 
 The first category you might find is called "Favorite" and when you try to develop this category you won't find any characters. This is where you can choose your favorite characters and have a direct access to them without having to look for them! Cool huh? To add characters in the favourite category you can right-click on the avatar of any character in the character list and it'll add it automatically, but if you prefer adding them in a more painful way, you can right-click, go to settings, then favourites.
 
-![Favourite preview](https://imgur.com/qcjTRxG)
+![Favourite preview](https://i.imgur.com/qcjTRxG.png)
 
 ## A Clockwork Ley-Line
 **There are 2 characters in this series:**
@@ -25,78 +25,84 @@ Fuhito Tsuzuraorizaka, Tsubaki Mibu
 
 Donald Trump
 
-![America series preview](https://i.imgur.com/dldsSlr.png)
+![America series preview](https://i.imgur.com/zyxOt01.png)
+
+## Anekouji Naoko to Gin'iro no Shinigami
+**There are 2 characters in this series:**
+
+Mahiru-Shishou, Tamara Ylianttila
+
+![Anejouki Naoko series preview](https://i.imgur.com/NgBGNBu.png)
 
 ## Berseria
 **There is 1 character in this series:**
 
 Velvet Crowe
 
-![Tales of Berseria series preview](https://i.imgur.com/mpE9Ocw.png)
+![Tales of Berseria series preview](https://i.imgur.com/acc1e3f.png)
 
 ## Bocchi Musume X Produce Keikaku. / Fashioning Little Miss Lonesome
 **There is 1 character in this series:**
 
 Saito Shinjou
 
-![Fashioning Little Miss Lonesome preview](https://i.imgur.com/GjCyJNZ.png)
+![Fashioning Little Miss Lonesome preview](https://i.imgur.com/VaBezvS.png)
 
 ## Bunny Black
 **There are 16 characters in this series:**
 
 Alesia, Ayaka, Darx, Ekate, Elizabeth, Flat, Forzelotte, Izana, Margaret, Mary Alice, Meryl (BB), Rakia, Sharp, Shia, Slimia, Toyo
 
-![Bunny Black series preview](https://i.imgur.com/PHfjPBk.png)
+![Bunny Black series preview](https://i.imgur.com/EOvznc2.png)
 
 ## Choices: Stories You Play
 **There are 5 characters in this series:**
 
 Angela Hughs, Ava Dolores Cunningham, Bear, Gato, Perro
 
-![Choices: Stories You Play series preview](https://i.imgur.com/FZcTVoj.png)
+![Choices: Stories You Play series preview](https://i.imgur.com/Of5hIk5.png)
 
 ## Chusingura46+1
 **There are 6 characters in this series:**
 
 Abe anon, Araki Mataemon, Chikara Kuranosuke, Classmate Akasaka, Fuwa Kazuemon, Zack
 
-![Chusingura46+1 series preview](https://i.imgur.com/GUu24E3.png)
+![Chusingura46+1 series preview](https://i.imgur.com/MsWe9l6.png)
 
 ## Danganronpa
 **There are 90 characters in this series:**
 
 Aisaka Misuzu, Akane Owari, Angie Yonaga, Asahina Aoi, Asahina Yuta, Ayumu Fujimori, Beta Kokichi, Celestia Ludenberg, Chéri Grand Bois Ludenberg, Chiaki Nanami, Chihiro Fujisaki, Chisa Yukizome, Culprit-kun, Fukawa Toko, Fuyuhiko Kazuryuu, Gekkogahara Miaya, Gonta Gokuhara, Great Gozu, Gundham Tanaka, Hagakure Yasuhiro, Haiji Towa, Hajime Hinata, Hanamura Mother, Hanamura Teruteru, Hifumi Yamada, Himiko Yumeno, Hiroko Hagakure, Ibuki Mioda, Izayoi Sonosuke, Jataro Kemuri, Junko Enoshima, Juzo Sakakura, K1-B0, Kaede Akamatsu, Kaito Momota, Kazuichi Soda, Kirigiri Kyouko, Kirumi Tojo, Kiyotaka Ishimaru, Kizukura Koichi, Koga Mitsunari, Kokichi Ouma, Korekiyo Shingetsu, Kotoko Utsugi, Kurokuma, Kuwata Leon, Koizumi Mahiru, Maika Kagura, Maizono Sayaka, Maki Harukawa, Masaru Daimon, Mikan Tsumiki, Mitarai Ryota, Miu Iruma, Monaca Towa, Mondo Oowada, Monodam, Monokid, Monophania, Monosuke, Monotaro, Monokuma, Monokuma Kids, Monokuma Maid, Monomi, Munakata Kyosuke, Naegi Komaru, Naegi Makoto, Nagisa Shingetsu, Nagito Komaedo, Nekomaru Nidai, Otonashi Ryoko, Peko Pekoyama, Rantaro Amami, Ruruka Ando, Ryoma Hoshi, Saionji Hiyoko, Sakura Oogami, Santa Shikiba, Seiko Kimura, Seishi Yodogawa, Shirokuma, Shuichi Saihara, Sonia Nevermind, Taichi Fujisaki, Tenko Chabashira, Todoroki Aruma, Togami Byakuya, Tsumugi Shirogane, Twogami Byakuya
 
-![Danganronpa series preview 1](https://i.imgur.com/CNql4xk.png)
-![Danganronpa series preview 2](https://i.imgur.com/3qr0HNy.png)
+![Danganronpa series preview](https://i.imgur.com/7MPu8l1.png)
 
 ## Doki Doki Literature Club
 **There are 5 characters in this series:**
 
 MC, Monika, Natsuki, Sayori, Yuri
 
-![Doki Doki Literature Club series preview](https://i.imgur.com/VqYvssV.png)
+![Doki Doki Literature Club series preview](https://i.imgur.com/0929953.png)
 
 ## Euphoria
 **There are 4 characters in this series:**
 
 Hokari Kanae, Natsuki Aoi, Nemu Manaka, Rinne Byakuya
 
-![Euphoria series preview](https://i.imgur.com/9n7vHdg.png)
+![Euphoria series preview](https://i.imgur.com/rXNH3JS.png)
 
 ## Evenicle
 **There is 1 character in this series:**
 
 Barro Roan
 
-![Evenicle series preview](https://i.imgur.com/MzKyqd6.png)
+![Evenicle series preview](https://i.imgur.com/Itsul6R.png)
 
 ## Ever17
 **There are 8 characters in this series:**
 
 Coco Yagami, Kid, Myumyun, Sara Matsunaga, Sora Akanegasaki, Takeshi Kuranari, Tsugumi Komachi, Tanaka You
 
-![Ever17 series preview](https://i.imgur.com/DlsXkro.png)
+![Ever17 series preview](https://i.imgur.com/RjYR3N3.png)
 
 ## Fate/Grand Order 
 **There are 23 characters in this series:**
@@ -162,11 +168,11 @@ Lilly Satou, Miki Miura
 ![Katawa Shoujo series preview](https://i.imgur.com/C0NATcJ.png)
 
 ## Little Busters!
-**There are 5 characters in this series:**
+**There are 7 characters in this series:**
 
-A-chan, Dorj, Kudryavka Noumi, Kyousuke Natsume, Saya Tokido
+A-chan, Dorj, Koshiki Miyuki, Kudryavka Noumi, Kyousuke Natsume, Sasami Sasasegawa, Saya Tokido
 
-![Little Busters! series preview](https://i.imgur.com/UTx0omn.png)
+![Little Busters! series preview](https://i.imgur.com/OLQ8tzw.png)
 
 ## Mahou Shoujo Madoka Magica
 
@@ -177,51 +183,95 @@ Homura Akemi, Kyouko Sakura (MS), Kyouko Sakura (casual), Kyouko Sakura (seifuku
 ![Mahou Shoujo Madoka Magica series preview](https://i.imgur.com/pmNnoMy.png)
 
 ## Mahoutsukai no Yoru
+**There are 7 characters in this series:**
 
-TBC
+
+
+![Mahoyo series preview](https://i.imgur.com/Dnpq0Be.png)
 
 ## Maji de Watashi ni Koi Shinasai!! / Majikoi
+**There are 23 characters in this series:**
 
-TBC
+
+
+![Majikoi series preview](https://i.imgur.com/V8PtHp2.png)
 
 ## Monster Girl Quest
+**There are 4 characters in this series:**
 
-TBC
+
+
+![MGQ series preview](https://i.imgur.com/froOuj7.png)
 
 ## Monster Musume
+**There is 1 character in this series:**
 
-TBC
+Miia
+
+![MM series preview](https://i.imgur.com/q8LXZdC.png)
 
 ## Motto! Debutopia
+**There are 4 characters in this series:**
 
-TBC
+Chubby, Nanaka Ranko, Ruru
+
+![Motto! Debutopia series preview](https://i.imgur.com/Z2Ew8RX.png)
 
 ## Muv-Luv
+**There are 13 characters in this series:**
 
-TBC
+Ayamine Kei, Ebisu Minagi, Kamiyo Tatsumi, Kashiwagi Haruko, Marimo Jinguuji, Mitsurugi Meiya, Sumika Kagami, Takeru Shirogane, Tamase Miki, Tomoe Yukino, Tsukuyomi Mana, Yashiro Kasumi, Yuuko Kouzuki
+
+![Muv-Luv series preview](https://i.imgur.com/ViMrmqi.png)
 
 ## Mystic Messenger
+**There is 1 character in this series:**
 
-TBC
+
+
+![MysM series preview](https://i.imgur.com/hlJuZzU.png)
 
 ## Never7
+**There are 6 characters in this series:**
 
-TBC
+Haruka, Izumi, Kurumi, Okuhiko, Saki, Yuka
+
+![N7 series preview](https://i.imgur.com/xz7tKrV.png)
 
 ## Nine Hours, Nine Doors, Nine Persons
+**There is 1 character in this series:**
 
-TBC
+Lotus
+
+![999 series preview](https://i.imgur.com/2SMoH9n.png)
 
 ## Noblesse Oblige
+**There are 5 characters in this series:**
 
-TBC
+
+
+![Noblesse Oblige series preview](https://i.imgur.com/18Qv9GZ.png)
 
 ## OC
+**There are 6 characters in this series:**
 
-TBC
+Barbel, Leslie Hall, Narrator, Rato, Red Herring, Wynry Mion 
+
+![OC series preview](https://i.imgur.com/Oz5hgDL.png)
 
 ## Overlord
+**There is 1 character in this series:**
 
-TBC
+Entoma
+
+![OL series preview](https://i.imgur.com/uamjTIj.png)
+
+## Peropero ☆ Teacher
+**There is 1 character in this series:**
+
+Milky
+
+![Peropero series preview](https://i.imgur.com/uONdMhk.png)
+
 
 (More to come, will finish later)
