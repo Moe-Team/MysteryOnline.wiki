@@ -1,6 +1,6 @@
 This page relates all the characters actually available on Mystery Online. It might feature VNs, JRPG, or other kind of sprites. They will be sorted by series (in alphabetical order). The categories/series are collapsed to begin with so you need to click on them to develop.
 
-**Amount of characters available at the moment:** 495
+**Amount of characters available at the moment:** 496
 
 **Percentage of female characters:** TBC
 
@@ -70,11 +70,11 @@ Abe anon, Araki Mataemon, Chikara Kuranosuke, Classmate Akasaka, Fuwa Kazuemon, 
 ![Chusingura46+1 series preview](https://i.imgur.com/MsWe9l6.png)
 
 ## Danganronpa
-**There are 90 characters in this series:**
+**There are 92 characters in this series:**
 
-Aisaka Misuzu, Akane Owari, Angie Yonaga, Asahina Aoi, Asahina Yuta, Ayumu Fujimori, Beta Kokichi, Celestia Ludenberg, Chéri Grand Bois Ludenberg, Chiaki Nanami, Chihiro Fujisaki, Chisa Yukizome, Culprit-kun, Fukawa Toko, Fuyuhiko Kazuryuu, Gekkogahara Miaya, Gonta Gokuhara, Great Gozu, Gundham Tanaka, Hagakure Yasuhiro, Haiji Towa, Hajime Hinata, Hanamura Mother, Hanamura Teruteru, Hifumi Yamada, Himiko Yumeno, Hiroko Hagakure, Ibuki Mioda, Izayoi Sonosuke, Jataro Kemuri, Junko Enoshima, Juzo Sakakura, K1-B0, Kaede Akamatsu, Kaito Momota, Kazuichi Soda, Kirigiri Kyouko, Kirumi Tojo, Kiyotaka Ishimaru, Kizukura Koichi, Koga Mitsunari, Kokichi Ouma, Korekiyo Shingetsu, Kotoko Utsugi, Kurokuma, Kuwata Leon, Koizumi Mahiru, Maika Kagura, Maizono Sayaka, Maki Harukawa, Masaru Daimon, Mikan Tsumiki, Mitarai Ryota, Miu Iruma, Monaca Towa, Mondo Oowada, Monodam, Monokid, Monophania, Monosuke, Monotaro, Monokuma, Monokuma Kids, Monokuma Maid, Monomi, Munakata Kyosuke, Naegi Komaru, Naegi Makoto, Nagisa Shingetsu, Nagito Komaedo, Nekomaru Nidai, Otonashi Ryoko, Peko Pekoyama, Rantaro Amami, Ruruka Ando, Ryoma Hoshi, Saionji Hiyoko, Sakura Oogami, Santa Shikiba, Seiko Kimura, Seishi Yodogawa, Shirokuma, Shuichi Saihara, Sonia Nevermind, Taichi Fujisaki, Tenko Chabashira, Todoroki Aruma, Togami Byakuya, Tsumugi Shirogane, Twogami Byakuya
+Aisaka Misuzu, Akane Owari, Angie Yonaga, Asahina Aoi, Asahina Yuta, Ayumu Fujimori, Beta Kokichi, Celestia Ludenberg, Chéri Grand Bois Ludenberg, Chiaki Nanami, Chihiro Fujisaki, Chisa Yukizome, Culprit-kun, Daisaku Bandai, Fukawa Toko, Fuyuhiko Kazuryuu, Gekkogahara Miaya, Gonta Gokuhara, Great Gozu, Gundham Tanaka, Hagakure Yasuhiro, Haiji Towa, Hajime Hinata, Hanamura Mother, Hanamura Teruteru, Hifumi Yamada, Himiko Yumeno, Hiroko Hagakure, Ibuki Mioda, Izayoi Sonosuke, Jataro Kemuri, Junko Enoshima, Juzo Sakakura, K1-B0, Kaede Akamatsu, Kaito Momota, Kazuichi Soda, Kirigiri Kyouko, Kirumi Tojo, Kiyotaka Ishimaru, Kizukura Koichi, Koga Mitsunari, Kokichi Ouma, Korekiyo Shingetsu, Kotoko Utsugi, Kurokuma, Kuwata Leon, Koizumi Mahiru, Maika Kagura, Maizono Sayaka, Maki Harukawa, Masaru Daimon, Mikan Tsumiki, Mitarai Ryota, Miu Iruma, Monaca Towa, Mondo Oowada, Monodam, Monokid, Monophania, Monosuke, Monotaro, Monokuma, Monokuma Kids, Monokuma Maid, Monomi, Munakata Kyosuke, Naegi Komaru, Naegi Makoto, Nagisa Shingetsu, Nagito Komaedo, Nekomaru Nidai, Otonashi Ryoko, Peko Pekoyama, Rantaro Amami, Ruruka Ando, Ryoma Hoshi, Saionji Hiyoko, Sakura Oogami, Santa Shikiba, Seiko Kimura, Seishi Yodogawa, Shirokuma, Shuichi Saihara, Sonia Nevermind, Taichi Fujisaki, Tenko Chabashira, Todoroki Aruma, Togami Byakuya, Tsumugi Shirogane, Twogami Byakuya
 
-![Danganronpa series preview](https://i.imgur.com/7MPu8l1.png)
+![Danganronpa series preview](https://i.imgur.com/waQFGvT.png)
 
 ## Doki Doki Literature Club
 **There are 5 characters in this series:**
