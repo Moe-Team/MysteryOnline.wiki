@@ -391,3 +391,24 @@ Ayana Otonashi, Ayumi Mizuo, Kiyoshi Yokoyama, Kotomi Wakatsuki, Mahou Shoujo Ri
 Aketashi Yui, Azusa Inui, Ganaha You, Ayumi Houjou, Jitou Hirato, Kumiko Kasai, Kumino Hide, Maika Katoka, Makoto Tsujidou, Matsuda Minami, Mii Karasuma, Miou, Saeko Hase, Sagami Yamamoto, Tsujidou Ai, Van, Yoiko Mukouda
 
 ![Tsujidou series preview](https://i.imgur.com/ZPxbx3y.png)
+
+## Tsukihime
+**There are 5 characters in this series:**
+
+Arcueid Brunestud, Ciel, Kohaku, Len, Tohno Shiki
+
+![Tsukihime series preview](https://i.imgur.com/QHBzHPK.png)
+
+## Umineko no naku koro ni
+**There are 48 characters in this series:**
+
+Chiester 00, Chiester 410, Chiester 45, Chiester 556, Amakusa Juuza, Ange Ushiromiya, Battler Ushiromiya, GM Battler, Beatrice, Beatrice the Elder, Bernkastel, Clair Vaux Bernardus, Cornelia, Dlanor, Eva, EVA, Feathering Augustus Aurora, Erika Furudo, Gaap, George Ushiromiya, Gertrude, Goat-kun, Gohda Toshiro, Hideyoshi Ushiromiya, Ikuko Hachijo, Jessica Ushiromiya, Kanon, Kasumi Sumadera, Kinzo Ushiromiya, Krauss Ushiromiya, Kumasawa Chiyo, Kyrie Ushiromiya, Lambdadelta, Lion Ushiromiya, Maria Ushiromiya, Nanjo Terumasa, Natsuhi Ushiromiya, Okonogi Tetsuro, Ronove, Rosa Ushiromiya, Rudolf Ushiromiya, Sabakichi Kumasawa, Sakutarou, Shannon, Lucifer, Leviathan, Satan, Belphegor, Mammon, Beelzebub, Asmodeus, Tohya Hachijo, Willard H. Wright, MARIA, Young Ange
+
+![Umineko series preview](https://i.imgur.com/c7vOvUF.png)
+
+## Umineko OC
+**There are 8 characters in this series:**
+
+Black Battler, Homurakastel, Lambdadoka, Maid Rena, NATSUHI, World Eater George, Young Rosa, Young Genji
+
+![Umineko OC series preview](https://i.imgur.com/nFAbZ3U.png)
