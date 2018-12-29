@@ -365,7 +365,7 @@ Daru Hashida, Faris Nyannyan, Kurisu Makise, Mayuri Shiina, Okabe Rintarou, Shid
 
 Akasaka Megu, Iinuma, Iwata Miu, Kitami Satoko, Kiyokawa Asumi, Magical Girl Riruru, Mamiya Hasaki, Mamiya Hiroo, Mamiya Sanami Kotomi, Mamiya Takuji, Minakami Toshio, Minakami Yuki, Mizuo Ayumi, Nishimura, Nobukatsu Kimura, Otonashi Ayana, Senagawa Yui, Shiroyama Tsubasa, Subahibi Gods, Tachibana Kimika, Takashima Zakuro, Tomosane Yuuki, Tsukikawa Usami, Wakatsuki Kagami, Wakatsuki Tsukasa, Yokoyama Kiyoshi, Yokoyama Yasuko
 
-![Subahibi series preview](https://i.imgur.com/73Wyrix.png)
+![Subahibi series preview](https://i.imgur.com/LxsV1dk.png)
 
 ## The Fruit of Grisaia
 **There are 5 characters in this series:**
