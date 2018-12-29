@@ -257,7 +257,7 @@ Ayase Ayana, Kamifu, Kirini Erisa, Tenkawa Yuria, Tougi Ryousuke
 
 553 / Whit-Kit, Barbel, Leslie Hall, Narrator, Rato, Red Herring, Wynry Mion 
 
-![OC series preview](/https://i.imgur.com/Oz5hgDL.png)
+![OC series preview](https://i.imgur.com/ug3NcpD.png)
 
 ## Overlord
 **There is 1 character in this series:**
