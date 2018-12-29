@@ -383,7 +383,7 @@ Anze, Chiemi Fujimoto, Kazuhiko Miyoshi, Misako Sayama, Remi Himekawa
 
 Ayana Otonashi, Ayumi Mizuo, Kiyoshi Yokoyama, Kotomi Wakatsuki, Mahou Shoujo Riruru, Takuji Mamiyan, Yasuko Yokoyama, Yukito Minakami, Zakuro Takashima
 
-![Tsui no Sora series preview](https://i.imgur.com/FVqktAp.png
+![Tsui no Sora series preview](https://i.imgur.com/FVqktAp.png)
 
 ## Tsujidou-san no Jun'ai Road
 **There are 17 characters in this series:**
