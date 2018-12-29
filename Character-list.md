@@ -429,6 +429,8 @@ Koshiki Miyuki by [TakafumiSakagami](https://www.deviantart.com/takafumisakagami
 
 Black Battler, Chéri Grand Bois Ludenberg, Young Rosa, Young Genji, Barbel, Leslie Hall, Junichi Yomogi, NATSUHI, World Eater George by Aecheritt
 
+Lambdadoka, Homurakastel, Wyn Mion, 553/Whit-kit by Wynry
+
 Rato by Maru
 
 **Red Herring** by Rat
