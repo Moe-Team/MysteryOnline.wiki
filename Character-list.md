@@ -412,3 +412,26 @@ Chiester 00, Chiester 410, Chiester 45, Chiester 556, Amakusa Juuza, Ange Ushiro
 Black Battler, Homurakastel, Lambdadoka, Maid Rena, NATSUHI, World Eater George, Young Rosa, Young Genji
 
 ![Umineko OC series preview](https://i.imgur.com/nFAbZ3U.png)
+
+
+
+
+### Credits
+All Danganronpa 3 fan-sprites were made by [Bastart13](https://bastart13.tumblr.com/), it includes Miaya Gekkôgahara (except a few), Kizakura Koichi, Ruruka Ando, Seiko Kimura, Izayoi Sonosuke, Great Gozu, Munakata Kyousuke, Chisa Yukizome, Juuzo Sakakura, Mitarai Ryota, Daisaku Bandai, Culprit
+
+Santa Shikiba by Delirium Games
+
+Teruteru's Mom by [Dangan Requests](https://danganrequests.tumblr.com/) **/** Beta Kokichi by Nona-nightingale **/** Ryouko Otonashi by Lolitatwogami **/** Monomaid by DrMedicsGameSurgeryTeam
+
+Danganronpa Rebirth characters by Miwa
+
+Koshiki Miyuki by [TakafumiSakagami](https://www.deviantart.com/takafumisakagami/art/Koshiki-Miyuki-Sprite-690426608)
+
+Black Battler, Chéri Grand Bois Ludenberg, Young Rosa, Young Genji, Barbel, Leslie Hall, Junichi Yomogi, NATSUHI, World Eater George by Aecheritt
+
+Rato by Maru
+
+**Red Herring** by Rat
+
+
+If there is more please tell the Devs to add the credits where it's due.
