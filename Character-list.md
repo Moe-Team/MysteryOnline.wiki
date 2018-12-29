@@ -273,5 +273,121 @@ Milky
 
 ![Peropero series preview](https://i.imgur.com/uONdMhk.png)
 
+## Rance
+**There are 3 characters in this series:**
 
-(More to come, will finish later)
+Kenshin, Rance, Shizuka
+
+![Rance series preview](https://i.imgur.com/PrsJ6yM.png)
+
+## Re:Zero -Death or Kiss-
+**There is 1 character in this series:**
+
+Felix Argyle
+
+![Re:Zero series preview](https://i.imgur.com/qcpT5kg.png)
+
+## Remember11
+**There are 9 characters in this series:**
+
+Enomoto Naoya, Inubushi Keiko, Kali Utsumi, Kokoro Fuyukawa, Lin Mayuzumi, Satoru Yukidoh, Yomogi Junichi, Yomogi Seiji, Yuni Kusuda
+
+![R11 series preview](https://i.imgur.com/djTYCqP.png)
+
+## Rewrite
+**There are 4 characters in this series:**
+
+Akane Senri, Chibimoth, Kotori Kanbe, Shizuru Nakatsu
+
+![Rewrite series preview](https://i.imgur.com/ti2xSI8.png)
+
+## Rick & Morty: Pocket Mortys
+**There is 1 character in this series:**
+
+Rick
+
+![R&M series preview](https://i.imgur.com/NGVaF0k.png)
+
+## Root Double -Before Crime * After Days-
+**There are 4 characters in this series:**
+
+Ena Tsubakiyama, Jun Moribe, Kazami Tachibana, Watase Kasasagi
+
+![RD series preview](https://i.imgur.com/0mtRArA.png)
+
+## Rose Guns Days
+**There is 1 character in this series:**
+
+Meryl
+
+![RGD series preview](https://i.imgur.com/g9heofK.png)
+
+## Saya no Uta
+**There are 2 characters in this series:**
+
+Ryouko Tanbo, Saya
+
+![SnU series preview](https://i.imgur.com/hRb0RYW.png)
+
+## Shadowverse
+**There are 16 characters in this series:**
+
+Arisa, Balthazar, Erika, Eris, Isabelle, Losaria, Luna, Luna's Father, Luna's Mother, Princess, Purple-Haired Eld, Red-Haired Elf, Rowen, Thief, Trap, Uryas
+
+![Shadowverse series preview](https://i.imgur.com/rC3jX2U.png)
+
+## Shuffle!
+**There are 14 characters in this series:**
+
+Eustoma, Forbesii, Kaede Fuyo, Kareha, Lisianthus, Mayumi Thyme, Midoriba Itsuki, Momiji Fuyo, Nerine, Primula, Ruri Matsuri, Sage, Shigure Ama, Shigure Asa
+
+![Shuffle! series preview](https://i.imgur.com/6UkAxkQ.png)
+
+## Steins;Gate
+**There are 8 characters in this series:**
+
+Daru Hashida, Faris Nyannyan, Kurisu Makise, Mayuri Shiina, Okabe Rintarou, Shido, Suzuha Amane, Tennouji Yugo
+
+![S;G series preview](https://i.imgur.com/B0uoSKs.png)
+
+## Subarashiki Hibi
+**There are 28 characters in this series:**
+
+Akasaka Megu, Iinuma, Iwata Miu, Kitami Satoko, Kiyokawa Asumi, Magical Girl Riruru, Mamiya Hasaki, Mamiya Hiroo, Mamiya Sanami Kotomi, Mamiya Takuji, Minakami Toshio, Minakami Yuki, Mizuo Ayumi, Nishimura, Nobukatsu Kimura, Otonashi Ayana, Senagawa Yui, Shiroyama Tsubasa, Subahibi Gods, Tachibana Kimika, Takashima Zakuro, Tomosane Yuuki, Tsukikawa Usami, Wakatsuki Kagami, Wakatsuki Tsukasa, Yokoyama Kiyoshi, Yokoyama Yasuko
+
+![Subahibi series preview](https://i.imgur.com/73Wyrix.png)
+
+## The Fruit of Grisaia
+**There are 5 characters in this series:**
+
+Amane Suou, Asako Kusakabe, Marion Garland, Professor Dave, Tunafish Man
+
+![Grisaia series preview](https://i.imgur.com/5hdqA8J.png)
+
+## The House in Fata Morgana
+**There are 15 characters in this series:**
+
+Barnier, Ceren, Gratien, Imeon, Jacopo Bearzatti, Javi, Maria Campanella, Mell, Michel, Nellie, Odilon, Pauline, White-Haired Girl, The Merchant
+
+![Fat Morgan series preview](https://i.imgur.com/kFcu6d3.png)
+
+## True Love ~ Jun'ai Monogatari
+**There are 5 characters in this series:**
+
+Anze, Chiemi Fujimoto, Kazuhiko Miyoshi, Misako Sayama, Remi Himekawa
+
+![True Love series preview](https://i.imgur.com/6oanO5r.png)
+
+## Tsui no Sora
+**There are 9 characters in this series:**
+
+Ayana Otonashi, Ayumi Mizuo, Kiyoshi Yokoyama, Kotomi Wakatsuki, Mahou Shoujo Riruru, Takuji Mamiyan, Yasuko Yokoyama, Yukito Minakami, Zakuro Takashima
+
+![Tsui no Sora series preview](https://i.imgur.com/FVqktAp.png
+
+## Tsujidou-san no Jun'ai Road
+**There are 17 characters in this series:**
+
+Aketashi Yui, Azusa Inui, Ganaha You, Ayumi Houjou, Jitou Hirato, Kumiko Kasai, Kumino Hide, Maika Katoka, Makoto Tsujidou, Matsuda Minami, Mii Karasuma, Miou, Saeko Hase, Sagami Yamamoto, Tsujidou Ai, Van, Yoiko Mukouda
+
+![Tsujidou series preview](https://i.imgur.com/ZPxbx3y.png)
