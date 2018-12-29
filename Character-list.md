@@ -2,9 +2,9 @@ This page relates all the characters actually available on Mystery Online. It mi
 
 **Amount of characters available at the moment:** 497
 
-**Percentage of female characters:** TBC
+**Number of female characters:** 318 -- 63,98%
 
-**Percentage of male characters:** TBC
+**Number of male characters:** 179 --  36,02%
 
 
 ## Favorite
