@@ -419,21 +419,21 @@ Black Battler, Homurakastel, Lambdadoka, Maid Rena, NATSUHI, World Eater George,
 ### Credits
 All Danganronpa 3 fan-sprites were made by [Bastart13](https://bastart13.tumblr.com/), it includes Miaya Gekkôgahara (except a few), Kizakura Koichi, Ruruka Ando, Seiko Kimura, Izayoi Sonosuke, Great Gozu, Munakata Kyousuke, Chisa Yukizome, Juuzo Sakakura, Mitarai Ryota, Daisaku Bandai, Culprit
 
-Santa Shikiba by Delirium Games
+Santa Shikiba by **Delirium Games**
 
-Teruteru's Mom by [Dangan Requests](https://danganrequests.tumblr.com/) **/** Beta Kokichi by Nona-nightingale **/** Ryouko Otonashi by Lolitatwogami **/** Monomaid by DrMedicsGameSurgeryTeam
+Teruteru's Mom by [Dangan Requests](https://danganrequests.tumblr.com/) **/** Beta Kokichi by Nona-nightingale **/** Ryouko Otonashi by Lolitatwogami **/** Monomaid by **DrMedicsGameSurgeryTeam**
 
-Danganronpa Rebirth characters by Miwa
+Danganronpa Rebirth characters by **Miwa**
 
 Koshiki Miyuki by [TakafumiSakagami](https://www.deviantart.com/takafumisakagami/art/Koshiki-Miyuki-Sprite-690426608)
 
-Black Battler, Chéri Grand Bois Ludenberg, Young Rosa, Young Genji, Barbel, Leslie Hall, Junichi Yomogi, NATSUHI, World Eater George by Aecheritt
+Black Battler, Chéri Grand Bois Ludenberg, Young Rosa, Young Genji, Barbel, Leslie Hall, Junichi Yomogi, NATSUHI, World Eater George by **Aecheritt**
 
-Lambdadoka, Homurakastel, Wyn Mion, 553/Whit-kit by Wynry
+Lambdadoka, Homurakastel, Wyn Mion, 553/Whit-kit by **Wynry**
 
 Rato by Maru
 
-**Red Herring** by Rat
+**Red Herring** by **Rat**
 
 
 If there is more please tell the Devs to add the credits where it's due.
