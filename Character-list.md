@@ -1,3 +1,12 @@
+
+# Table of contents
+
+* [Introduction](#introduction)
+* [Character list](#character-list)
+* [Credits](#credits)
+
+# Introduction
+
 This page relates all the characters actually available on Mystery Online. It might feature VNs, JRPG, or other kind of sprites. They will be sorted by series (in alphabetical order). The categories/series are collapsed to begin with so you need to click on them to develop.
 
 **Amount of characters available at the moment:** 497
@@ -6,6 +15,7 @@ This page relates all the characters actually available on Mystery Online. It mi
 
 **Number of male characters:** 179 --  36,02%
 
+# Character list
 
 ## Favorite
 
@@ -414,9 +424,7 @@ Black Battler, Homurakastel, Lambdadoka, Maid Rena, NATSUHI, World Eater George,
 ![Umineko OC series preview](https://i.imgur.com/nFAbZ3U.png)
 
 
-
-
-### Credits
+# Credits
 All Danganronpa 3 fan-sprites were made by [Bastart13](https://bastart13.tumblr.com/), it includes Miaya Gekkôgahara (except a few), Kizakura Koichi, Ruruka Ando, Seiko Kimura, Izayoi Sonosuke, Great Gozu, Munakata Kyousuke, Chisa Yukizome, Juuzo Sakakura, Mitarai Ryota, Daisaku Bandai, Culprit
 
 Santa Shikiba by **Delirium Games**
