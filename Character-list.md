@@ -227,7 +227,7 @@ Ayamine Kei, Ebisu Minagi, Kamiyo Tatsumi, Kashiwagi Haruko, Marimo Jinguuji, Mi
 ## Mystic Messenger
 **There is 1 character in this series:**
 
-
+Jumin
 
 ![MysM series preview](https://i.imgur.com/hlJuZzU.png)
 
@@ -248,16 +248,16 @@ Lotus
 ## Noblesse Oblige
 **There are 5 characters in this series:**
 
-
+Ayase Ayana, Kamifu, Kirini Erisa, Tenkawa Yuria, Tougi Ryousuke
 
 ![Noblesse Oblige series preview](https://i.imgur.com/18Qv9GZ.png)
 
 ## OC
-**There are 6 characters in this series:**
+**There are 7 characters in this series:**
 
-Barbel, Leslie Hall, Narrator, Rato, Red Herring, Wynry Mion 
+553 / Whit-Kit, Barbel, Leslie Hall, Narrator, Rato, Red Herring, Wynry Mion 
 
-![OC series preview](https://i.imgur.com/Oz5hgDL.png)
+![OC series preview](/https://i.imgur.com/Oz5hgDL.png)
 
 ## Overlord
 **There is 1 character in this series:**
