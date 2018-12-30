@@ -36,6 +36,7 @@ Here are the links of the files:
 **Important fix!:** [here](https://mega.nz/#!EVFSmaiK!XwYgOmq1x1g3mgTBGhypvyOn1jio63R33nNeX3zpKO4)
 
 **Christmas pack (28/12/18):** [here](https://mega.nz/#!xJURxYhB!NgXn66gZR1NZJqt6V86axXfLlyKAL_0Kdr3YXvYWUUs)
+
 You should download them in this order, or else it might create some bugs so be careful. After you have downloaded this, you can put it in your character folder (which is in your Mystery Online folder) and extract it in the same manner as the build.
 
 
