@@ -1,15 +1,15 @@
-## Table of content
+# Table of content
 
-* [Introduction](##introduction)
-* [Installing the build](##first-step)
-* [Installing the assets](##second-step)
+* [Introduction](#introduction)
+* [Installing the build](#first-step)
+* [Installing the assets](#second-step)
 
-## Introduction
+# Introduction
 
 If you reached this article, you probably already know what Mystery Online, MO for short, is. The point of this article is to help you guys installing it step by step. If you follow scrupulously this guide, you should have a perfectly working client.
 Before we start, you might want to install an extraction program such as Winrar or 7zip, for this tutorial I'm using Winrar.
 
-## First step: installing the build
+# First step: installing the build
 
 The build is the base program, with this you can run the program pretty easily, with a limited access to characters and locations but it's not so bad.
 
@@ -19,7 +19,7 @@ Now that you downloaded the link, you will get a file called Win-MysteryOnline(.
 You can put it anywhere on your PC. Right-click on the file and click on "Extract here" to extract the folder Mystery Online.
 Now you can double click on MysteryOnlineLauncher.exe and it'll start up (it might take some time so be patient, it'll be faster the more you use it)
 
-## Second step: installing the assets
+# Second step: installing the assets
 
 Now, you can get a few assets, from Characters, to Locations, Music, etc. 
 You will have to download a file and paste it in the Mystery Online folder.
