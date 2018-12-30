@@ -439,7 +439,7 @@ Black Battler, Chéri Grand Bois Ludenberg, Young Rosa, Young Genji, Barbel, Les
 
 Lambdadoka, Homurakastel, Wyn Mion, 553/Whit-kit by **Wynry**
 
-Rato by Maru
+Rato by **Maru**
 
 **Red Herring** by **Rat**
 
