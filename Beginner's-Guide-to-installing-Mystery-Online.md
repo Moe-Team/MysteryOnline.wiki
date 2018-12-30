@@ -40,4 +40,18 @@ Here are the links of the files:
 You should download them in this order, or else it might create some bugs so be careful. After you have downloaded this, you can put it in your character folder (which is in your Mystery Online folder) and extract it in the same manner as the build.
 
 
+### Locations
+
+Locations are the places in which you're going to discuss and an important part of Mystery Online. These locations can be accessed via **right-click**, then **Location**. Know that each location is the equivalent of a different chatroom and you will not be able to talk to another user, unless you use OOC or PMs. This location contains **sublocations** that you can choose from just under the character preview. It doesn't do much except changing the background, but it means you won't be on the same background as other users if you change sublocation.
+
+Anyway, we have **11 locations** containing a variable amount of sublocations: **Courtroom** (Ace Attorney), **Danganronpa**, **Doom WAD - 8bitDM**, **Hakuryou** (Muv-Luv), **Hinamizawa** (Higurashi no naku koro ni), **LeMu** (Ever17), **Luna Beach** (Never7), **Morgana's Mansion** (The House in Fata Morgana), **Rokkenjima** (Umineko no naku koro ni), **Shelter** (Remember11) and **Shonan** (Tsujidou-san no Jun'ai Road)
+
+**Location pack 1:** [here](https://github.com/Moe-Team/MysteryOnline/wiki/Beginner's-Guide-to-installing-Mystery-Online)
+
+**Shelter:** [here](https://mega.nz/#!hcFxAA5S!mrxvW-kMkqm99Th7rdg8ILc5FF7HQp-cVZiNfhPBBHo)
+
+**Doom WAD - 8bitDM:** [here](https://cdn.discordapp.com/attachments/314466483189186562/522014316824756224/Doom_WAD_-_8BitDM.rar)
+
+You should download them in this order, or else it might create some bugs so be careful. After you have downloaded this, you can put it in your location folder (which is in your Mystery Online folder) and extract it in the same manner as the build.
+
 TBC
