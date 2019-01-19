@@ -26,7 +26,7 @@ Now you can double click on MysteryOnlineLauncher.exe and it'll start up (it mig
 Now, you can get a few assets, from Characters, to Locations, Music, etc. 
 You will have to download a file and paste it in the Mystery Online folder.
 
-### Characters
+## Characters
 
 You can find a list of available characters [here](https://github.com/Moe-Team/MysteryOnline/wiki/Character-list).
 Here are the links of the files:
@@ -42,7 +42,7 @@ Here are the links of the files:
 You should download them in this order, or else it might create some bugs so be careful. After you have downloaded this, you can put it in your character folder (which is in your Mystery Online folder) and extract it in the same manner as the build.
 
 
-### Locations
+## Locations
 
 Locations are the places in which you're going to discuss and an important part of Mystery Online. These locations can be accessed via **right-click**, then **Location**. Know that each location is the equivalent of a different chatroom and you will not be able to talk to another user, unless you use OOC or PMs. This location contains **sublocations** that you can choose from just under the character preview. It doesn't do much except changing the background, but it means you won't be on the same background as other users if you change sublocation.
 
@@ -58,7 +58,7 @@ Anyway, we have **11 locations** containing a variable amount of sublocations:
 
 You should download them in this order, or else it might create some bugs so be careful. After you have downloaded this, you can put it in your location folder (which is in your Mystery Online folder) and extract it in the same manner as the build.
 
-### Music list
+## Music list
 
 Mystery Online is quite the heavy program now that we've added all this, don't you agree? That's for this reason we tried to save some space with the songs. In fact, you only need a text file, great isn't it? 
 
@@ -66,7 +66,7 @@ Mystery Online is quite the heavy program now that we've added all this, don't y
 
 Just paste it in your Mystery Online folder and replace the previous one and you're good to go! If you're asked to overwrite, then please do.
 
-### Sound Effects
+## Sound Effects
 
 Now, what are we missing? The title kind of gave it away but that's exactly what we were missing: sound effects. Now, you already have a few sfx, mainly the blips and found.wav, but there are a whole lot sfx that can be added.
 
