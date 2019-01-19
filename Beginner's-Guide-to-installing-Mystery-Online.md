@@ -3,6 +3,7 @@
 * [Introduction](#introduction)
 * [Installing the build](#first-step-installing-the-build)
 * [Installing the assets](#second-step-installing-the-assets)
+* [](#)
 
 
 # Introduction
@@ -73,3 +74,7 @@ Now, what are we missing? The title kind of gave it away but that's exactly what
 **Sound effects:** [here](https://mega.nz/#!9Ek0VahY!MdK8DyTlB-GrrP9uV6yHYllVo7dYoFIu1X-y7KN3YgE)
 
 Extract it in the sounds folder, which is itself in the Mystery Online folder. If you're asked to overwrite, then please do.
+
+# Conclusion
+
+You now have everything in your possession, you can now enjoy Mystery Online to its fullest!
