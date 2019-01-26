@@ -71,7 +71,7 @@ Just paste it in your Mystery Online folder and replace the previous one and you
 
 Now, what are we missing? The title kind of gave it away but that's exactly what we were missing: sound effects. Now, you already have a few sfx, mainly the blips and found.wav, but there are a whole lot sfx that can be added.
 
-**Sound effects:** [here](https://mega.nz/#!9Ek0VahY!MdK8DyTlB-GrrP9uV6yHYllVo7dYoFIu1X-y7KN3YgE)
+**Sound effects:** [here](https://mega.nz/#!IElDjAgK!DteBGtwX_9-dKlxZtqMaUUG3sY7I6dsll6-8tXeyHvI)
 
 Extract it in the sounds folder, which is itself in the Mystery Online folder. If you're asked to overwrite, then please do.
 
