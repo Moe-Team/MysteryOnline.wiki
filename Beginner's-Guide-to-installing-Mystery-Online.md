@@ -16,7 +16,7 @@ Before we start, you might want to install an extraction program such as Winrar 
 
 The build is the base program, with this you can run the program pretty easily, with a limited access to characters and locations but it's not so bad.
 
-**Windows Build:** https://mega.nz/#!uvoG2SCD!4-Lr3pGhZ2fC_M1ryEI63Wh7jx_lhvLUo28PCg7tl-Y
+**Windows Build:** [here](https://mega.nz/#!uvoG2SCD!4-Lr3pGhZ2fC_M1ryEI63Wh7jx_lhvLUo28PCg7tl-Y)
 
 Now that you downloaded the link, you will get a file called Win-MysteryOnline(.rar)
 You can put it anywhere on your PC. Right-click on the file and click on "Extract here" to extract the folder Mystery Online.
@@ -39,6 +39,8 @@ Here are the links of the files:
 **FGO pack:** [here](https://www.dropbox.com/s/5v8dga9pqvwe6qw/FGO%20Charas.rar?dl=1)
 
 **Christmas pack (28/12/18):** [here](https://mega.nz/#!xJURxYhB!NgXn66gZR1NZJqt6V86axXfLlyKAL_0Kdr3YXvYWUUs)
+
+**Shuffle Update + Gilgamesh (FSN):** [here](https://mega.nz/#!Z2ZUDKrI!UVSI1--jPvh00Po5l9alBEScv1tqku8XhOK3sybZXz0)
 
 You should download them in this order, or else it might create some bugs so be careful. After you have downloaded this, you can put it in your character folder (which is in your Mystery Online folder) and extract it in the same manner as the build.
 
