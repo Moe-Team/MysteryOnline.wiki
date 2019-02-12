@@ -42,6 +42,8 @@ Here are the links of the files:
 
 **Shuffle Update + Gilgamesh (FSN):** [here](https://mega.nz/#!Z2ZUDKrI!UVSI1--jPvh00Po5l9alBEScv1tqku8XhOK3sybZXz0)
 
+**Valentine's pack (12/02/19):** [here](https://mega.nz/#!NJ8VRQQC!VWbSb9LTxfC1chTDuMqpAf-njTbXVWAtztw144kT8oQ)
+
 You should download them in this order, or else it might create some bugs so be careful. After you have downloaded this, you can put it in your character folder (which is in your Mystery Online folder) and extract it in the same manner as the build.
 
 
