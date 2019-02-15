@@ -44,6 +44,12 @@ Here are the links of the files:
 
 **Valentine's pack (12/02/19):** [here](https://mega.nz/#!NJ8VRQQC!VWbSb9LTxfC1chTDuMqpAf-njTbXVWAtztw144kT8oQ)
 
+**Extension of Valentine's pack:** [here](https://mega.nz/#!9c0WAACB!sWXMJf_9V-JQ3Pj8ccXCkdBN5Kq5HF9racX6pe2sZiw)
+
+**Shuffle Update #2:** [here](https://mega.nz/#!Y2xQUQBL!2Y_MCIo5r4tZa3jKZlNEk0I8YdTTnNTMaAUG3P1ruZk)
+
+** FGO Renewal pack:** [here](https://mega.nz/#!ujZl3AgJ!P94yEhpVPM2pDPyUZw424u7IpvFgnLL6wUCNdHHdLvo) (--> [Run this program](https://cdn.discordapp.com/attachments/314466483189186562/546113733957779476/FGO_Update.bat) in the character folder before applying this one)
+
 You should download them in this order, or else it might create some bugs so be careful. After you have downloaded this, you can put it in your character folder (which is in your Mystery Online folder) and extract it in the same manner as the build.
 
 
