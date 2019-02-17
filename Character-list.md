@@ -135,6 +135,12 @@ Ordana Oki, Rald Schwarz
 
 ![Full Service series preview](https://i.imgur.com/95yRLzo.png)
 
+## Furyou ni Hamerarete Jusei Suru Kyonyuu Okaa-san
+
+![FnH series preview](https://i.postimg.cc/7hZFSKk7/Mystery-Online-00b-MNm-WZGm.png)
+
+Kyouko, Shin
+
 ### G-Senjou no Maou / The Devil on the G-String
 **There are 4 characters in this series:**
 
@@ -309,7 +315,7 @@ Felix Argyle
 
 Enomoto Naoya, Inubushi Keiko, Kali Utsumi, Kokoro Fuyukawa, Lin Mayuzumi, Satoru Yukidoh, Yomogi Junichi, Yomogi Seiji, Yuni Kusuda
 
-![R11 series preview](https://i.imgur.com/djTYCqP.png)
+![R11 series preview](https://i.postimg.cc/ryv6DCHd/Mystery-Online-Slv-NJJA6bx.png)
 
 ## Rewrite
 **There are 6 characters in this series:**
@@ -354,9 +360,9 @@ Arisa, Balthazar, Erika, Eris, Isabelle, Losaria, Luna, Luna's Father, Luna's Mo
 ![Shadowverse series preview](https://i.imgur.com/rC3jX2U.png)
 
 ## Shuffle!
-**There are 14 characters in this series:**
+**There are 15 characters in this series:**
 
-Eustoma, Forbesii, Kaede Fuyo, Kareha, Lisianthus, Mayumi Thyme, Midoriba Itsuki, Momiji Fuyo, Nerine, Primula, Ruri Matsuri, Sage, Shigure Ama, Shigure Asa
+Eustoma, Forbesii, Kaede Fuyo, Kareha, Lisianthus, Mayumi Thyme, Midoriba Itsuki, Momiji Fuyo, Nerine, Primula, Ruri Matsuri, Sage, Shigure Ama, Shigure Asa, Tsuchimi Rin
 
 ![Shuffle! series preview](https://i.postimg.cc/BnKd58dh/Mystery-Online-H3w-YIJPd-O6.png)
 
@@ -375,9 +381,9 @@ Akasaka Megu, Iinuma, Iwata Miu, Kitami Satoko, Kiyokawa Asumi, Magical Girl Rir
 ![Subahibi series preview](https://i.imgur.com/LxsV1dk.png)
 
 ## The Fruit of Grisaia
-**There are 5 characters in this series:**
+**There are 23 characters in this series:**
 
-Amane Suou, Asako Kusakabe, Marion Garland, Professor Dave, Tunafish Man
+Amane Suou, Asako Kusakabe, Captain Agness Garrett, Chiara Farrell, Chizuru Tachibana, Edward Walker, Goddess, Heath Oslo, Ibuki Haruna, Kazami Kazuki, Kazami Satoko, Kazami Yuuji, Irisu Kiyotaka, Marion Garland, Nyanmel, Professor Dave, Ritsu Koide, Sachi's mom, Sakurai Mifuyu, Tunafish Man, Yamamoto, Sakaki Yumiko, Zoey Graham
 
 ![Grisaia series preview](https://i.postimg.cc/fL9KpXfF/Mystery-Online-etnf1h0-Puv.png)
 
@@ -403,9 +409,9 @@ Ayana Otonashi, Ayumi Mizuo, Kiyoshi Yokoyama, Kotomi Wakatsuki, Mahou Shoujo Ri
 ![Tsui no Sora series preview](https://i.imgur.com/FVqktAp.png)
 
 ## Tsujidou-san no Jun'ai Road
-**There are 17 characters in this series:**
+**There are 20 characters in this series:**
 
-Aketashi Yui, Azusa Inui, Ganaha You, Ayumi Houjou, Jitou Hirato, Kumiko Kasai, Kumino Hide, Maika Katoka, Makoto Tsujidou, Matsuda Minami, Mii Karasuma, Miou, Saeko Hase, Sagami Yamamoto, Tsujidou Ai, Van, Yoiko Mukouda
+Aketashi Yui, Azusa Inui, Ganaha You, Ayumi Houjou, Jitou Hirato, Katase Kochou, Kumiko Kasai, Kumino Hide, Maika Katoka, Maki Koshigoe, Makoto Tsujidou, Matsuda Minami, Mii Karasuma, Miou, Saeko Hase, Sagami Yamamoto, Tiara Ichijou, Tsujidou Ai, Van, Yoiko Mukouda
 
 ![Tsujidou series preview](https://i.postimg.cc/LhdVmsNX/Mystery-Online-kg-Uq-XMy-GSj.png)
 
