@@ -24,11 +24,11 @@ The first category you might find is called "Favorite" and when you try to devel
 ![Favourite preview](https://i.imgur.com/VCCSYQf.png)
 
 ### A Clockwork Ley-Line
-**There are 2 characters in this series:**
+**There are 4 characters in this series:**
 
-Fuhito Tsuzuraorizaka, Tsubaki Mibu
+Fuhito Tsuzuraorizaka, Furoyamachi Neko, Tsubaki Mibu, Ushio Shishigatani
 
-![Ley-Line series preview](https://i.imgur.com/USmGqDI.png)
+![Ley-Line series preview](https://i.postimg.cc/3NfP128q/Mystery-Online-59qw1-ANw6q.png)
 
 ### America
 **There is 1 character in this series:**
@@ -115,18 +115,18 @@ Coco Yagami, Kid, Myumyun, Sara Matsunaga, Sora Akanegasaki, Takeshi Kuranari, T
 ![Ever17 series preview](https://i.imgur.com/RjYR3N3.png)
 
 ### Fate/Grand Order 
-**There are 23 characters in this series:**
+**There are 58 characters in this series:**
 
-Altera, Amakusa Shirou, Archer, Artoria, Atalanta, Chloe Von Einzbern, Cu Chulainn, Ereshkigal, Euryale, Gilgamesh, Jeanne, Jeanne Alter, Jeanne Alter Summer ver., Lancelot, Mordred, Nero, Ozymandias, Ryogi Shiki, Siegfried, Ushiwakamaru, Vlad III, William Shakespeare, Zhuge Liang
+Abigail Williams, Altera, Amakusa Shirou, Artoria Pendragon, Artoria Pendragon Alter, Atalanta, BB, Bradamante, Charles-Henri Sanson, Chloe Von Einzbern, Cu Chulainn, Edmond Dantes, Elizabeth Bathory, Emiya, Ereshkigal, Euryale, Frankenstein, Gilgamesh, Gorgon, Hassan of Serenity, Helena Blavatsky, Ilyasviel von Einzbern, Irisviel von Einzbern, Ishtar, James Moriarty, Jeanne d'Arc, Jeanne d'Arc Alter, Lancelot, Marie-Antoinette, Medb, Medusa, Meltlilith, Miyamoto Musashi, Mordred, Mysterious Heroine X, Mysterious Heroine X Alter, Nero Claudius, Nitocris, Nobunaga Oda, Okita Souji, Okita Souji Alter, Osakabehime, Ozymandias, Queen of Sheba, Quetzalcoatl, Ryougi Shiki, Scathach, Scathach=Skadi, Sherlock Holmes, Siegfried, Sitonai, Tamamo no Mae, The Old Man of the Mountain, Tomoe Gozen, Ushiwakamaru, William Shakespeare, Yu Miaoyi, Zhuge Liang
 
-![Fate/Grand Order series preview](https://i.imgur.com/BUs5oNm.png)
+![Fate/Grand Order series preview](https://i.postimg.cc/rFLn6hb9/Mystery-Online-o-S9t-MNcsxy.png)
 
 ### Fate/Stay Night
-**There are 3 characters in this series:**
+**There are 5 characters in this series:**
 
-Illyasviel von Einzbern, Kid Gil, Rin Tohsaka
+Gilgamesh, Illyasviel von Einzbern, Kid Gil, Medusa, Rin Tohsaka
 
-![Fate/Stay Night series preview](https://i.imgur.com/hFad1lO.png)
+![Fate/Stay Night series preview](https://i.postimg.cc/pV0bPMfB/Mystery-Online-da-TJWh8f8x.png)
 
 ### Full Service
 **There are 2 characters in this series:**
@@ -150,11 +150,11 @@ Madd, Shiona, Tipi
 ![Harmonia series preview](https://i.imgur.com/AcIcDp5.png)
 
 ### Higurashi no naku koro ni
-**There are 15 characters in this series:**
+**There are 18 characters in this series:**
 
-Chie, Hairyun Yaesomuru Jeda, Hanyuu, Natsumi Kimiyoshi (1), Mion Sonazaki, Kimiyoshi Natsumi (2), Okonogi Tetsurou, Rena Ryuugu, Riku Furude, Satoshi Hôjo, Shion Sonozaki, Tamurahime, Akira Tôdo, Tomitake Jirô, Une
+Akane Sonozaki, Chie, Hairyun Yaesomuru Jeda, Hanyuu, Natsumi Kimiyoshi (1), Mion Sonazaki, Kimiyoshi Natsumi (2), Okonogi Tetsurou, Oryô Sonozaki, Rena Ryuugu, Riku Furude, Rina Mamiya, Satoshi Hôjo, Shion Sonozaki, Tamurahime, Akira Tôdo, Tomitake Jirô, Une
 
-![Higurashi no naku koro ni series preview](https://i.imgur.com/Ueg41ZW.png)
+![Higurashi no naku koro ni series preview](https://i.postimg.cc/25TTnr8c/Mystery-Online-Sc-H36dgc-GO.png)
 
 ### Hyperdimension Neptunia
 **There are 3 characters in this series:**
@@ -178,11 +178,18 @@ Lilly Satou, Miki Miura
 ![Katawa Shoujo series preview](https://i.imgur.com/C0NATcJ.png)
 
 ### Little Busters!
-**There are 7 characters in this series:**
+**There are 12 characters in this series:**
 
-A-chan, Dorj, Koshiki Miyuki, Kudryavka Noumi, Kyousuke Natsume, Sasami Sasasegawa, Saya Tokido
+A-chan, Dorj, Haruka Saigusa, Komari Kamikita, Koshiki Miyuki, Kudryavka Noumi, Kurugaya Yuiko, Mutsumi Suginami, Natsume Kyousuke, Natsume Rin, Sasami Sasasegawa, Saya Tokido
 
-![Little Busters! series preview](https://i.imgur.com/OLQ8tzw.png)
+![Little Busters! series preview](https://i.postimg.cc/yYwGN1k0/Mystery-Online-gn-Ni-Qd-MJG9.png)
+
+## Lucid9: Inciting Incident
+**There are 12 characters in this series:**
+
+Airi Hiraga, Akira Karube, Elizabeth Oshiro, Jirou Ryouta, Masato Kurogane, Misaki Kazehaya, Natsuki Tanaka, Officer Katsu, Rui Hayata, Shigure Enomoto, Yahiko Ikari, Yama Ishimoto
+
+![Lucid9 series preview](https://i.postimg.cc/fbWpGHVP/Mystery-Online-KCg-Zg-ADwr-W.png)
 
 ### Mahou Shoujo Madoka Magica
 
@@ -200,11 +207,11 @@ Aozaki Aoko, Aozaki Touko, Kumari Kojika, Lugh Beowulf, May Riddell Achelot, Pek
 ![Mahoyo series preview](https://i.imgur.com/Dnpq0Be.png)
 
 ### Maji de Watashi ni Koi Shinasai!! / Majikoi
-**There are 23 characters in this series:**
+**There are 24 characters in this series:**
 
-Benkei Musashibou, Black MJ, Caracal Gates, Gakuto Shimazu, Ishida Saburou, Jun Inoue, Kagekiyo Naoe, Kawakami Kazuko, Fushikawa, Kokoro, Cookie, Kuki Hideo, Kuki Monshiro, Kuki Tsubone, Kyougoku Hikoichi, Margit Eberbach, Momoyo Kawakami, Ryuuzouji Takamasa, Seiso Hazakura, Shimazu Reiko, Stacy Connor, Takae Tachibana, Touma Aoi, Umeko Kojima
+Benkei Musashibou, Black MJ, Caracal Gates, Gakuto Shimazu, Ishida Saburou, Jun Inoue, Kagekiyo Naoe, Kawakami Kazuko, Fushikawa, Kokoro, Cookie, Kuki Hideo, Kuki Monshiro, Kuki Tsubone, Kyougoku Hikoichi, Margit Eberbach, Momoyo Kawakami, Rinchuu, Ryuuzouji Takamasa, Seiso Hazakura, Shimazu Reiko, Stacy Connor, Takae Tachibana, Touma Aoi, Umeko Kojima
 
-![Majikoi series preview](https://i.imgur.com/V8PtHp2.png)
+![Majikoi series preview](https://i.postimg.cc/QMVSgv9j/Mystery-Online-x-OWvi-Mhp-Rb.png)
 
 ## Monster Girl Quest
 **There are 4 characters in this series:**
@@ -241,19 +248,19 @@ Jumin
 
 ![MysM series preview](https://i.imgur.com/hlJuZzU.png)
 
-## Never7
-**There are 6 characters in this series:**
+## Never7 -The End of Infinity-
+**There are 7 characters in this series:**
 
-Haruka, Izumi, Kurumi, Okuhiko, Saki, Yuka
+Haruka Higuchi, Izumi Morino, Kurumi Morino, Makoto Ishihara, Okuhiko Iida, Saki Asakura, Yuka Kawashima
 
-![N7 series preview](https://i.imgur.com/xz7tKrV.png)
+![N7 series preview](https://i.postimg.cc/Hk6ByTLS/Mystery-Online-u2ql22jyw6.png)
 
 ## Nine Hours, Nine Doors, Nine Persons
-**There is 1 character in this series:**
+**There are 2 character in this series:**
 
-Lotus
+Clover, Lotus
 
-![999 series preview](https://i.imgur.com/2SMoH9n.png)
+![999 series preview](https://i.postimg.cc/wT7Kv4FY/Mystery-Online-Fo2l-FYVwv0.png)
 
 ## Noblesse Oblige
 **There are 5 characters in this series:**
@@ -263,11 +270,11 @@ Ayase Ayana, Kamifu, Kirini Erisa, Tenkawa Yuria, Tougi Ryousuke
 ![Noblesse Oblige series preview](https://i.imgur.com/18Qv9GZ.png)
 
 ## OC
-**There are 7 characters in this series:**
+**There are 8 characters in this series:**
 
-553 / Whit-Kit, Barbel, Leslie Hall, Narrator, Rato, Red Herring, Wynry Mion 
+553 / Whit-Kit, Barbel, Leslie Hall, Narrator, Rato, Red Herring, Slayn, Wynry Mion 
 
-![OC series preview](https://i.imgur.com/ug3NcpD.png)
+![OC series preview](https://i.postimg.cc/J00FstN5/Mystery-Online-o-Ql-JD12f-En.png)
 
 ## Overlord
 **There is 1 character in this series:**
@@ -297,7 +304,7 @@ Felix Argyle
 
 ![Re:Zero series preview](https://i.imgur.com/qcpT5kg.png)
 
-## Remember11
+## Remember11 -The Age of Infinity-
 **There are 9 characters in this series:**
 
 Enomoto Naoya, Inubushi Keiko, Kali Utsumi, Kokoro Fuyukawa, Lin Mayuzumi, Satoru Yukidoh, Yomogi Junichi, Yomogi Seiji, Yuni Kusuda
@@ -305,11 +312,11 @@ Enomoto Naoya, Inubushi Keiko, Kali Utsumi, Kokoro Fuyukawa, Lin Mayuzumi, Sator
 ![R11 series preview](https://i.imgur.com/djTYCqP.png)
 
 ## Rewrite
-**There are 4 characters in this series:**
+**There are 6 characters in this series:**
 
-Akane Senri, Chibimoth, Kotori Kanbe, Shizuru Nakatsu
+Akane Senri, Chibimoth, Inoue Akira, Kotori Kanbe, Nishikujou Touka, Shizuru Nakatsu
 
-![Rewrite series preview](https://i.imgur.com/ti2xSI8.png)
+![Rewrite series preview](https://i.postimg.cc/NjcW4GBB/Mystery-Online-vj-Hyp-T77kl.png)
 
 ## Rick & Morty: Pocket Mortys
 **There is 1 character in this series:**
@@ -319,18 +326,18 @@ Rick
 ![R&M series preview](https://i.imgur.com/NGVaF0k.png)
 
 ## Root Double -Before Crime * After Days-
-**There are 4 characters in this series:**
+**There are 13 characters in this series:**
 
-Ena Tsubakiyama, Jun Moribe, Kazami Tachibana, Watase Kasasagi
+Ena Tsubakiyama, Jun Moribe, Kazami Tachibana, Mashiro Toba, Natsuhiko Miyoko, Natsuhiko Tenkawa, Rescue Squad, Sannomiya Louise Yui, Subject N, Ukita Kenji, Wataru Kasasagi, Watase Kasasagi, Yuuri Kotono
 
-![RD series preview](https://i.imgur.com/0mtRArA.png)
+![RD series preview](https://i.postimg.cc/m2qvF36z/Mystery-Online-66p6q-Olm-CG.png)
 
 ## Rose Guns Days
-**There is 1 character in this series:**
+**There are 2 character in this series:**
 
-Meryl
+Meryl, Stella
 
-![RGD series preview](https://i.imgur.com/g9heofK.png)
+![RGD series preview](https://i.postimg.cc/FKP8NjcH/Mystery-Online-YHZt-QYWCu-D.png)
 
 ## Saya no Uta
 **There are 2 characters in this series:**
@@ -351,7 +358,7 @@ Arisa, Balthazar, Erika, Eris, Isabelle, Losaria, Luna, Luna's Father, Luna's Mo
 
 Eustoma, Forbesii, Kaede Fuyo, Kareha, Lisianthus, Mayumi Thyme, Midoriba Itsuki, Momiji Fuyo, Nerine, Primula, Ruri Matsuri, Sage, Shigure Ama, Shigure Asa
 
-![Shuffle! series preview](https://i.imgur.com/6UkAxkQ.png)
+![Shuffle! series preview](https://i.postimg.cc/BnKd58dh/Mystery-Online-H3w-YIJPd-O6.png)
 
 ## Steins;Gate
 **There are 8 characters in this series:**
@@ -372,7 +379,7 @@ Akasaka Megu, Iinuma, Iwata Miu, Kitami Satoko, Kiyokawa Asumi, Magical Girl Rir
 
 Amane Suou, Asako Kusakabe, Marion Garland, Professor Dave, Tunafish Man
 
-![Grisaia series preview](https://i.imgur.com/5hdqA8J.png)
+![Grisaia series preview](https://i.postimg.cc/fL9KpXfF/Mystery-Online-etnf1h0-Puv.png)
 
 ## The House in Fata Morgana
 **There are 15 characters in this series:**
@@ -400,7 +407,7 @@ Ayana Otonashi, Ayumi Mizuo, Kiyoshi Yokoyama, Kotomi Wakatsuki, Mahou Shoujo Ri
 
 Aketashi Yui, Azusa Inui, Ganaha You, Ayumi Houjou, Jitou Hirato, Kumiko Kasai, Kumino Hide, Maika Katoka, Makoto Tsujidou, Matsuda Minami, Mii Karasuma, Miou, Saeko Hase, Sagami Yamamoto, Tsujidou Ai, Van, Yoiko Mukouda
 
-![Tsujidou series preview](https://i.imgur.com/ZPxbx3y.png)
+![Tsujidou series preview](https://i.postimg.cc/LhdVmsNX/Mystery-Online-kg-Uq-XMy-GSj.png)
 
 ## Tsukihime
 **There are 5 characters in this series:**
