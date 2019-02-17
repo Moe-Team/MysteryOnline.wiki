@@ -9,11 +9,21 @@
 
 This page relates all the characters actually available on Mystery Online. It might feature VNs, JRPG, or other kind of sprites. They will be sorted by series (in alphabetical order). The categories/series are collapsed to begin with so you need to click on them to develop.
 
-**Amount of characters available at the moment:** 497
+**Amount of characters available at the moment:** 595
 
-**Number of female characters:** 318 -- 63,98%
+**Number of female characters:** 391 -- 65,71 %
 
-**Number of male characters:** 179 --  36,02%
+**Number of male characters:** 190 -- 31,93 %
+
+**Number of undefined gender characters:** 14 -- 2,36 %
+
+---
+
+**Number of humans:** 539 -- 90,58%
+
+**Number of animals:** 23 -- 3,87%
+
+**Number of monsters/humanoids:** 33 -- 5,55%
 
 # Character list
 
