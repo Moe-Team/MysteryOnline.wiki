@@ -32,23 +32,7 @@ You will have to download a file and paste it in the Mystery Online folder.
 You can find a list of available characters [here](https://github.com/Moe-Team/MysteryOnline/wiki/Character-list).
 Here are the links of the files:
 
-**All the characters** (before Christmas pack): [here](https://mega.nz/#!S7IjFChR!2VJyly6ZMf1Vw3UulBsEwi_STjt-YTuiCc5j6u4_1RE)
-
-**Important fix!:** [here](https://mega.nz/#!EVFSmaiK!XwYgOmq1x1g3mgTBGhypvyOn1jio63R33nNeX3zpKO4)
-
-**FGO pack:** [here](https://www.dropbox.com/s/5v8dga9pqvwe6qw/FGO%20Charas.rar?dl=1)
-
-**Christmas pack (28/12/18):** [here](https://mega.nz/#!xJURxYhB!NgXn66gZR1NZJqt6V86axXfLlyKAL_0Kdr3YXvYWUUs)
-
-**Shuffle Update + Gilgamesh (FSN):** [here](https://mega.nz/#!Z2ZUDKrI!UVSI1--jPvh00Po5l9alBEScv1tqku8XhOK3sybZXz0)
-
-**Valentine's pack (12/02/19):** [here](https://mega.nz/#!NJ8VRQQC!VWbSb9LTxfC1chTDuMqpAf-njTbXVWAtztw144kT8oQ)
-
-**Extension of Valentine's pack:** [here](https://mega.nz/#!9c0WAACB!sWXMJf_9V-JQ3Pj8ccXCkdBN5Kq5HF9racX6pe2sZiw)
-
-**Shuffle Update #2:** [here](https://mega.nz/#!Y2xQUQBL!2Y_MCIo5r4tZa3jKZlNEk0I8YdTTnNTMaAUG3P1ruZk)
-
-**FGO Renewal pack:** [here](https://mega.nz/#!ujZl3AgJ!P94yEhpVPM2pDPyUZw424u7IpvFgnLL6wUCNdHHdLvo) (--> [Run this program](https://cdn.discordapp.com/attachments/314466483189186562/546113733957779476/FGO_Update.bat) in the character folder before applying this one)
+**All the characters** (2/18/2019): [here](https://mega.nz/#!27AxyS5Z!ZUMfXPOaIDRubinsrwsSLxmNoWicRAgiRptClxiUUEA)
 
 You should download them in this order, or else it might create some bugs so be careful. After you have downloaded this, you can put it in your character folder (which is in your Mystery Online folder) and extract it in the same manner as the build.
 
