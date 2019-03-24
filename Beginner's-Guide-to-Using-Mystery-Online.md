@@ -1,7 +1,7 @@
 # Table of content
 
 * [Introduction](#introduction)
-* [Login Screen](#login_screen)
+* [Login Screen](#login screen)
 
 # Introduction
 
