@@ -32,7 +32,7 @@ You will have to download a file and paste it in the Mystery Online folder.
 You can find a list of available characters [here](https://github.com/Moe-Team/MysteryOnline/wiki/Character-list).
 Here are the links of the files:
 
-**All the characters** (2/18/2019): [here](https://mega.nz/#!27AxyS5Z!ZUMfXPOaIDRubinsrwsSLxmNoWicRAgiRptClxiUUEA)
+**All the characters** (04/07/2019): [here](https://mega.nz/#!3vZkjagA!XoOX2naoxNcKE9ieSJPH51JS-sO7yfNNjWkFLWsZS64)
 
 You should download them in this order, or else it might create some bugs so be careful. After you have downloaded this, you can put it in your character folder (which is in your Mystery Online folder) and extract it in the same manner as the build.
 
