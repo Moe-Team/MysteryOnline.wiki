@@ -43,13 +43,15 @@ Locations are the places in which you're going to discuss and an important part 
 
 Anyway, we have **11 locations** containing a variable amount of sublocations: 
 
-**Courtroom** (Ace Attorney), **Danganronpa**, **Doom WAD - 8bitDM**, **Hakuryou** (Muv-Luv), **Hinamizawa** (Higurashi no naku koro ni), **LeMu** (Ever17), **Luna Beach** (Never7), **Morgana's Mansion** (The House in Fata Morgana), **Rokkenjima** (Umineko no naku koro ni), **Shelter** (Remember11) and **Shonan** (Tsujidou-san no Jun'ai Road)
+**Courtroom** (Ace Attorney), **Danganronpa**, **Doom WAD - 8bitDM**, **Hakuryou** (Muv-Luv), **Hinamizawa** (Higurashi no naku koro ni), **LeMu** (Ever17), **Luna Beach** (Never7), **Morgana's Mansion** (The House in Fata Morgana), **Rokkenjima** (Umineko no naku koro ni), **Shelter** (Remember11) **Verbena** (Shuffle!) and **Shonan** (Tsujidou-san no Jun'ai Road)
 
 **Location pack 1:** [here](https://mega.nz/#!fipDmCpY!cdvuhI-3groyAnMGp-D6odS7o3rlV0tzguvPknpm_L0)
 
 **Shelter:** [here](https://mega.nz/#!hcFxAA5S!mrxvW-kMkqm99Th7rdg8ILc5FF7HQp-cVZiNfhPBBHo)
 
 **Doom WAD - 8bitDM:** [here](https://cdn.discordapp.com/attachments/314466483189186562/522014316824756224/Doom_WAD_-_8BitDM.rar)
+
+**Verbena:** [here](https://mega.nz/#!Z6pXwYJJ!2n-HCwJwN19HQytPXXT5OCM3xR9n7IYBOseB5-6CU4U)
 
 You should download them in this order, or else it might create some bugs so be careful. After you have downloaded this, you can put it in your location folder (which is in your Mystery Online folder) and extract it in the same manner as the build.
 
