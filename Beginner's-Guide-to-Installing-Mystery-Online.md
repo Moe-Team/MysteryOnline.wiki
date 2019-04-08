@@ -22,7 +22,7 @@ Now that you downloaded the link, you will get a file called Win-MysteryOnline(.
 You can put it anywhere on your PC. Right-click on the file and click on "Extract here" to extract the folder Mystery Online.
 Now you can double click on Launcher.exe and it'll start up (it might take some time so be patient, it'll be faster the more you use it)
 
-If having trouble witht he Windows build, try the universal build [here](https://mega.nz/#!nrAQhaBD!Bp71pclZ5Bs-6gMtv3QkSS_p7sWD2ZUfLnccjN-Mu0E)
+If having trouble witht he Windows build, try the **Universal Build** [here](https://mega.nz/#!nrAQhaBD!Bp71pclZ5Bs-6gMtv3QkSS_p7sWD2ZUfLnccjN-Mu0E)
 
 # Second step: installing the assets
 
