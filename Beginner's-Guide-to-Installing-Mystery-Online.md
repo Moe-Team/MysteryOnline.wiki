@@ -36,7 +36,9 @@ Here are the links of the files:
 
 **All the characters** (04/07/2019): [here](https://mega.nz/#!3vZkjagA!XoOX2naoxNcKE9ieSJPH51JS-sO7yfNNjWkFLWsZS64)
 
+
 **Character pack - Bancho's Birthday Edition** (11/04/2019): [here](https://mega.nz/#!4VMyUSpS!DzokCLROFLmVltZkkAn_NACe_Coiwym_ZVpObmSyCi0)
+
 
 You should download them in this order, or else it might create some bugs so be careful. After you have downloaded this, you can put it in your character folder (which is in your Mystery Online folder) and extract it in the same manner as the build.
 
