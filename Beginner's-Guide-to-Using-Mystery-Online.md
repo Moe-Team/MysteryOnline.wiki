@@ -30,7 +30,7 @@ After that, look at the categories and choose the series of your liking. Click o
 
 ![Login menu character open](https://i.postimg.cc/J48Dfv6Z/2-Main-Menu-Characters-Open.png)
 
-In the example screenshot, I opened the series 'Ever17 ~ The Out of Infinity'. Next you want to choose a character. Click on the character of your liking and it should be highlighted and displaying a name: this is the name of the character you chose.
+In the example screenshot, I opened the series 'Ever17  -The Out of Infinity-'. Next you want to choose a character. Click on the character of your liking and it should be highlighted and displaying a name: this is the name of the character you chose.
 
 ![Login menu character open select](https://i.postimg.cc/3NXyyFRk/4-Main-Menu-Characters-Select.png)
 
