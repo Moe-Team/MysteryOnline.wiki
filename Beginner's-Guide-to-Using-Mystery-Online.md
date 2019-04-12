@@ -54,23 +54,23 @@ After clicking on Settings, the screen will turn mostly black and you will see d
 ![Display Tab](https://i.postimg.cc/TPwxYVN9/5-Main-Menu-Settings-Display.png)
 
 
-When you click on 'Resolution', you should have two options: 1920x1080 or 1366x768. Choose whichever, or keep the default one, it's up to you.
+When you click on **'Resolution'**, you should have two options: 1920x1080 or 1366x768. Choose whichever, or keep the default one, it's up to you.
 
 
 ![Display Tab - Resolution](https://i.postimg.cc/pT5tK2H5/6-Main-Menu-Settings-Resolution.png)
 
-Now, you can choose to turn on or off the RPG Mode. In MO, whenever you talk, a name is displaying at the top of the textbox. That way when you talk it will be your username when the RPG Mode is turned off, otherwise, it will be the character's name when the RPG Mode is on. 
+Now, you can choose to turn on or off the **RPG Mode**. In MO, whenever you talk, a name is displaying at the top of the textbox. That way when you talk it will be your username when the RPG Mode is turned off, otherwise, it will be the character's name when the RPG Mode is on. 
 
 
 ![Display Tab - RPG](https://i.postimg.cc/5ypp0CRB/8-9-RPG-mode.png)
 
-You can now click on 'Display' and it will open numerous other tabs: Sound, Other, Favorites. 
+You can now click on **'Display'** and it will open numerous other tabs: Sound, Other, Favorites. 
 
 
 ![Tabs](https://i.postimg.cc/qBnTRMw9/7-Main-Menu-Settings-Open-tabs.png)
 
 
-Let's go to Sound for now. 
+Let's go to **Sound** for now. 
 
 
 ![Sound](https://i.postimg.cc/zXr1RZP3/7-Main-Menu-Settings-Sound.png)
@@ -79,7 +79,7 @@ Let's go to Sound for now.
 In this tab, you can change the volumes of the sounds, by default, it should all be to 100. To change the volume, just click on the number on the right and type the numerical value of your choice. You can actually do that in game, in a much more easier way. That's it for the Sound tab.
 
 
-Now let's go to Other.
+Now let's go to **Other**.
 
 
 ![Other](https://i.postimg.cc/Gm3wqPRC/7-Main-Menu-Settings-Other.png)
