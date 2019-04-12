@@ -38,7 +38,8 @@ In the example screenshot, I chose 'Myumyun'. If you want to confirm the charact
 
 You now know how to choose a character! Congrats.
 
-##Rules & Help
+
+## Rules & Help
 
 - Rules will give you a set of rules. No worries, Mystery Online is quite handoff, but those are common decency rules for everyone's enjoyment. It shouldn't pose a problem to you, as a general rule.
 
