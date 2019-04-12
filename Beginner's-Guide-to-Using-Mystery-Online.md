@@ -20,7 +20,7 @@ After choosing your name, you can directly log in by clicking the 'Log in' butto
 
 ## Characters
 
-Next, you will need a character to discuss (connecting without using any works, but in that case you will not be able to discuss in the main chat. Though you will be able to use OOC and Private Messages (PMs). To choose a character, click on 'Choose character' (in case it wasn't obvious). A window should appear:
+Next, you will need a character to discuss (connecting without using any works, but in that case you will have RedHerring by default). To choose a character, click on 'Choose character' (in case it wasn't obvious). A window should appear:
 
 ![Login menu characters](https://i.postimg.cc/JnBH8LCc/3-Main-Menu-Characters.png)
 
