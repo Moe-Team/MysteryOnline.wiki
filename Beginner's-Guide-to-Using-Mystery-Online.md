@@ -2,7 +2,7 @@
 
 * [Introduction](#introduction)
 * [Login Screen](#login-screen)
-* [Mystery Online](#mystery_online)
+* [Mystery Online](#mystery-online)
 
 # Introduction
 
