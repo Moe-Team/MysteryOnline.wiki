@@ -48,7 +48,7 @@ You now know how to choose a character! Congrats.
 
 ## Settings
 
-After clicking on Settings, the screen will turn mostly black and you will see different options there. At the top you can see 'Display'. This spot indicates the tab you're in, in the settings, as there are multiple tabs. In this tab, you have two options: Resolution and RPG Mode.
+After clicking on Settings, the screen will turn mostly black and you will see different options there. At the top you can see 'Display'. This spot indicates the tab you're in, in the settings, as there are multiple tabs. In this tab, you have two options: **Resolution and RPG Mode**.
 
 
 ![Display Tab](https://i.postimg.cc/TPwxYVN9/5-Main-Menu-Settings-Display.png)
