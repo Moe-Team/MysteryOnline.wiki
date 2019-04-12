@@ -7,6 +7,7 @@
 
 Now that you have installed it, and added all the necessary assets, you can finally play it! Or not? You don't actually need a wiki to understand how MO work as it is a bit intuitive, but in case you have trouble understanding how it all works, this wiki is for you.
 While Mystery Online is quite kid-friendly, it can be difficult to know everything there is to know about it, but fear not! This wiki article is here just for this sake. We will go step-by-step so it's not difficult even for the most inexperienced person with computers. Anyway, let's start!
+We're currently on version 1.1.0b
 
 # Login screen
 
@@ -47,3 +48,82 @@ You now know how to choose a character! Congrats.
 
 ## Settings
 
+After clicking on Settings, the screen will turn mostly black and you will see different options there. At the top you can see 'Display'. This spot indicates the tab you're in, in the settings, as there are multiple tabs. In this tab, you have two options: Resolution and RPG Mode.
+
+
+![Display Tab](https://i.postimg.cc/TPwxYVN9/5-Main-Menu-Settings-Display.png)
+
+
+When you click on 'Resolution', you should have two options: 1920x1080 or 1366x768. Choose whichever, or keep the default one, it's up to you.
+
+
+![Display Tab - Resolution](https://i.postimg.cc/pT5tK2H5/6-Main-Menu-Settings-Resolution.png)
+
+Now, you can choose to turn on or off the RPG Mode. In MO, whenever you talk, a name is displaying at the top of the textbox. That way when you talk it will be your username when the RPG Mode is turned off, otherwise, it will be the character's name when the RPG Mode is on. 
+
+
+![Display Tab - RPG](https://i.postimg.cc/5ypp0CRB/8-9-RPG-mode.png)
+
+You can now click on 'Display' and it will open numerous other tabs: Sound, Other, Favorites. 
+
+
+![Tabs](https://i.postimg.cc/qBnTRMw9/7-Main-Menu-Settings-Open-tabs.png)
+
+
+Let's go to Sound for now. 
+
+
+![Sound](https://i.postimg.cc/zXr1RZP3/7-Main-Menu-Settings-Sound.png)
+
+
+In this tab, you can change the volumes of the sounds, by default, it should all be to 100. To change the volume, just click on the number on the right and type the numerical value of your choice. You can actually do that in game, in a much more easier way. That's it for the Sound tab.
+
+
+Now let's go to Other.
+
+
+![Other](https://i.postimg.cc/Gm3wqPRC/7-Main-Menu-Settings-Other.png)
+
+
+First thing is the **OOC notification delay**. In the game there's a place where we can type messages throughout all locations, and it's where you want to post the links when talking about something. The OOC tab (we'll see later) will light up to show a message has been sent and a sound effect will be heard (Tuturu). This setting will let you choose the delay before you hear the sfx when multiple messages are sent in OOC in a row so it avoids disturbance.
+
+Next we have the **Auto log/OOC scrolling*. When on, whenever a message is sent on MO, the logs will immediately display the last message. If you want to read the logs without being redirected to the bottom at each message, you should turn that off!
+
+**Instant Text Display** does exactly what it says. Usually, your messages will appear gradually as you talk but we have had issues with performances and sometimes it would lag when someone writes long sentences (looking at you, Seiichi). To solve this issue, turning this on will display the text instantly. Neat, right?
+
+
+**Spoiler Mode/NSFW Mode**: When turned on, every spoilers and sexual content will be hidden. It is advised to always keep the spoiler mode on, you can choose whatever suits you best with NSFW mode. About the spoiler mode, we have another function that whitelists VNs/Games that you already played and now the spoilers of, so you could see this content without the fear of spoiling anyone who hasn't played it yet.
+
+
+**Sprite Tooltips**: When turned on, you will see the character display on the side (and additionally, in the preview window) to check if it's the sprite you want to display. Turning it off means you can only check with the preview window.
+
+
+**Whitelist Series:** This is what I told you about earlier. Clicking on this will open a new window filled with hundreds of games (that are on MO, obviously). 
+
+
+![Whitelist](https://i.postimg.cc/fyzWmVwW/Whitelist.png)
+
+
+So here, clicking on series will make you able to see every spoiler content from these games, even if spoiler mode is activated, it creates an exception. If you have read Ever17 -The Out of Infinity-, clicking on the series will make you able to see the spoilers. 
+
+
+Now let's change tabs and go to Favorites!
+
+![Favorites](https://i.postimg.cc/SRWFtDjy/7-Main-Menu-Settings-Favorites.png)
+
+
+So Favorites has two similar functions to the whitelisting.
+
+* **Favorite your characters**: This way your favorite characters will be displayed at the top of the character list and you won't need to just look for them in the middle of all those series.
+
+* **Favorite your sfx**: Same thing basically, but with sound effects.
+
+
+![Favorite Chars](https://i.postimg.cc/8cZpHT5R/Fav-Char.png)
+
+
+![Favorite SFX](https://i.postimg.cc/2jGSm7w1/Fav-Sfx.png)
+
+
+
+You can now close the Settings screen by clicking on the top right-hand corner (where it's written Close, duh). You can now **log in**!!
