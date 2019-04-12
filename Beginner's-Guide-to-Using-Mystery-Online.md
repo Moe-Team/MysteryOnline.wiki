@@ -2,6 +2,7 @@
 
 * [Introduction](#introduction)
 * [Login Screen](#login-screen)
+* [Mystery Online](#mystery_online)
 
 # Introduction
 
@@ -127,3 +128,5 @@ So Favorites has two similar functions to the whitelisting.
 
 
 You can now close the Settings screen by clicking on the top right-hand corner (where it's written Close, duh). You can now **log in**!!
+
+# Mystery Online
