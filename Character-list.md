@@ -228,7 +228,7 @@ Itsumi Ichinose, Kokoro Kokonoe, Masato Masagawa, Teacher Rawmeat
 ### Little Busters!
 **There are 12 characters in this series:**
 
-A-chan, Dorj, Haruka Saigusa, Komari Kamikita, Koshiki Miyuki, Kudryavka Noumi, Kurugaya Yuiko, Mutsumi Suginami, Natsume Kyousuke, Natsume Rin, Sasami Sasasegawa, Saya Tokido
+[A-chan](https://drive.google.com/open?id=1P82alO4SlnACe-tPW-OXM8xxezDpGj3F), [Dorj](https://drive.google.com/open?id=1-Iemd4E98HBhzPzCcUu3fjJH_q-wTShz), [Haruka Saigusa](https://drive.google.com/open?id=1h4C2rHFhKk9KPRhQ2twAz376YOmXdtgn), [Komari Kamikita](https://drive.google.com/open?id=13_dDhkAT1B3g50up39iBGKm44rT50RGY), [Koshiki Miyuki](https://drive.google.com/open?id=1ItsTKkFzn-UwY_I3J7DSMdeZ9eDedacH), [Kudryavka Noumi](https://drive.google.com/open?id=1flmXll29-yvuknOT8z9is1Th_kcdJvUl), [Kurugaya Yuiko](https://drive.google.com/open?id=1ABeTbg5ZbqKJJskmEqST3QQ_DPGivhOP), [Mutsumi Suginami](https://drive.google.com/open?id=19tJ-u5DWT1mVf0IHl28ui-we4mgegl9p), [Natsume Kyousuke](https://drive.google.com/open?id=1IPXVB9GvMktywy20moHSqeTGgoeo-v5O), [Natsume Rin](https://drive.google.com/open?id=1PGIFR7GyCmKSkcNc4TsbS5bcYE2hvYK-), [Sasami Sasasegawa](https://drive.google.com/open?id=1DEUidUstEHnJUgNQuXBh4wMN01Z4X6du), [Saya Tokido](https://drive.google.com/open?id=1qGDF4-zgKLlS0_uoC6RMsWAB5SR8Oozr)
 
 ![Little Busters! series preview](https://i.postimg.cc/yYwGN1k0/Mystery-Online-gn-Ni-Qd-MJG9.png)
 
