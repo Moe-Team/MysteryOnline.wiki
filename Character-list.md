@@ -54,6 +54,14 @@ Mahiru-Shishou, Tamara Ylianttila
 
 ![Anejouki Naoko series preview](https://i.imgur.com/NgBGNBu.png)
 
+## Angel Beats!
+**There are 2 characters in this series:**
+
+[Otonashi Yuzuru](https://drive.google.com/open?id=1_CPzshLHedX8XXVatekq6Qw2tJf6k0lJ), [TK](https://drive.google.com/open?id=1mRcUammHO3DgIXHkZtyKwe0avdX3NeMC)
+
+
+![Angel Beats! preview](https://i.postimg.cc/rw0QBwcF/Angel-Beats.png)
+
 ### Berseria
 **There is 1 character in this series:**
 
@@ -92,9 +100,9 @@ Abe anon, Araki Mataemon, Chikara Kuranosuke, Classmate Akasaka, Fuwa Kazuemon, 
 ### Danganronpa
 **There are 92 characters in this series:**
 
-Aisaka Misuzu, Akane Owari, Angie Yonaga, Asahina Aoi, Asahina Yuta, Ayumu Fujimori, Beta Kokichi, Celestia Ludenberg, Chéri Grand Bois Ludenberg, Chiaki Nanami, Chihiro Fujisaki, Chisa Yukizome, Culprit-kun, Daisaku Bandai, Fukawa Toko, Fuyuhiko Kazuryuu, Gekkogahara Miaya, Gonta Gokuhara, Great Gozu, Gundham Tanaka, Hagakure Yasuhiro, Haiji Towa, Hajime Hinata, Hanamura Mother, Hanamura Teruteru, Hifumi Yamada, Himiko Yumeno, Hiroko Hagakure, Ibuki Mioda, Izayoi Sonosuke, Jataro Kemuri, Junko Enoshima, Juzo Sakakura, K1-B0, [Kaede Akamatsu](https://drive.google.com/open?id=1qytUklxxxe9pGM74a1Z4tIi2R4yHR--Q), Kaito Momota, Kazuichi Soda, Kirigiri Kyouko, Kirumi Tojo, Kiyotaka Ishimaru, Kizukura Koichi, Koga Mitsunari, Kokichi Ouma, Korekiyo Shingetsu, Kotoko Utsugi, Kurokuma, Kuwata Leon, Koizumi Mahiru, Maika Kagura, Maizono Sayaka, Maki Harukawa, Masaru Daimon, Mikan Tsumiki, Mitarai Ryota, Miu Iruma, Monaca Towa, Mondo Oowada, Monodam, Monokid, Monophania, Monosuke, Monotaro, Monokuma, Monokuma Kids, Monokuma Maid, Monomi, Munakata Kyosuke, Naegi Komaru, Naegi Makoto, Nagisa Shingetsu, Nagito Komaedo, Nekomaru Nidai, Otonashi Ryoko, Peko Pekoyama, Rantaro Amami, Ruruka Ando, Ryoma Hoshi, Saionji Hiyoko, Sakura Oogami, Santa Shikiba, Seiko Kimura, Seishi Yodogawa, Shirokuma, Shuichi Saihara, Sonia Nevermind, Taichi Fujisaki, Tenko Chabashira, Todoroki Aruma, Togami Byakuya, Tsumugi Shirogane, Twogami Byakuya
+Aisaka Misuzu, Akane Owari, Angie Yonaga, Asahina Aoi, Asahina Yuta, Ayumu Fujimori, Beta Kokichi, Celestia Ludenberg, Chéri Grand Bois Ludenberg, Chiaki Nanami, Chihiro Fujisaki, Chisa Yukizome, Culprit-kun, Daisaku Bandai, Fukawa Toko, Fuyuhiko Kazuryuu, Gekkogahara Miaya, Gonta Gokuhara, Great Gozu, Gundham Tanaka, Hagakure Yasuhiro, Haiji Towa, Hajime Hinata, Hanamura Mother, Hanamura Teruteru, Hifumi Yamada, Himiko Yumeno, Hiroko Hagakure, Ibuki Mioda, Izayoi Sonosuke, Jataro Kemuri, Junko Enoshima, Juzo Sakakura, K1-B0, [Kaede Akamatsu](https://drive.google.com/open?id=1qytUklxxxe9pGM74a1Z4tIi2R4yHR--Q), Kaito Momota, Kazuichi Soda, Kirigiri Kyouko, Kirumi Tojo, Kiyotaka Ishimaru, Kizukura Koichi, Koga Mitsunari, Kokichi Ouma, Korekiyo Shingetsu, Kotoko Utsugi, Kurokuma, Kuwata Leon, Koizumi Mahiru, Maika Kagura, Maizono Sayaka, Maki Harukawa, Masaru Daimon, Mikan Tsumiki, Mitarai Ryota, Miu Iruma, Monaca Towa, Mondo Oowada, Monodam, Monokid, Monophania, Monosuke, Monotaro, Monokuma, Monokuma Kids, Monokuma Maid, Monomi, Munakata Kyosuke, Naegi Komaru, Naegi Makoto, Nagisa Shingetsu, Nagito Komaedo, Nekomaru Nidai, Otonashi Ryoko, Peko Pekoyama, Rantaro Amami, Reserve Student Sato, Ruruka Ando, Ryoma Hoshi, Saionji Hiyoko, Sakura Oogami, Santa Shikiba, Seiko Kimura, Seishi Yodogawa, Shirokuma, Shuichi Saihara, Sonia Nevermind, Taichi Fujisaki, Tengan Kazuo, Tenko Chabashira, Todoroki Aruma, Togami Byakuya, Tsumugi Shirogane, Twogami Byakuya
 
-![Danganronpa series preview](https://i.imgur.com/waQFGvT.png)
+![Danganronpa series preview](https://i.postimg.cc/Z5dxfsFW/Danganronpa.png)
 
 ### Doki Doki Literature Club
 **There are 5 characters in this series:**
@@ -117,12 +125,19 @@ Barro Roan
 
 ![Evenicle series preview](https://i.imgur.com/Itsul6R.png)
 
-### Ever17
+### Ever17 -The Out of Infinity-
 **There are 8 characters in this series:**
 
 Coco Yagami, Kid, Myumyun, Sara Matsunaga, [Sora Akanegasaki](https://drive.google.com/open?id=1jFk1IHP-IjeXIfI0mgX0RBkUQp8mLGGc), Takeshi Kuranari, [Tsugumi Komachi](https://drive.google.com/open?id=19a4wHf2aXD40-OcYFbZm563kpDH4Dh_K), [Yubiseiharuka Tanaka](https://drive.google.com/open?id=1HIBXJBwkMwYIsuPjDzs4SdgMXOaFHX5I)
 
-![Ever17 series preview](https://i.imgur.com/RjYR3N3.png)
+![Ever17 series preview](https://i.postimg.cc/V6Y9kfyt/Ever17.png)
+
+### Fatal Twelve
+**There are 4 characters in this series:**
+
+Alan Scorpion, Goddess Parca, Man in the Dream, Miharu Mishima, Odette Malencon
+
+![Fatal12 series preview](https://i.postimg.cc/vT2tKpNV/Fatal-Twelve.png)
 
 ### Fate/Grand Order 
 **There are 58 characters in this series:**
@@ -168,9 +183,9 @@ Aizawa Eiichi, Usami Haru, Azai Kanon, Shiratori Mizuha
 ### Higurashi no naku koro ni
 **There are 18 characters in this series:**
 
-Akane Sonozaki, Chie, Hairyun Yaesomuru Jeda, Hanyuu, Natsumi Kimiyoshi (1), Mion Sonazaki, Kimiyoshi Natsumi (2), Okonogi Tetsurou, Oryô Sonozaki, [Rena Ryuugu](https://drive.google.com/open?id=1LbdaVRBQAJPPTWAveRuEii8IpjvDX7ps), Riku Furude, Rina Mamiya, Satoshi Hôjo, Shion Sonozaki, Tamurahime, Akira Tôdo, Tomitake Jirô, Une
+Akane Sonozaki, Chie, Hairyun Yaesomuru Jeda, Hanyuu, Mion Sonazaki, Kimiyoshi Natsumi, Okonogi Tetsurou, Oryô Sonozaki, Ouka Furude, [Rena Ryuugu](https://drive.google.com/open?id=1LbdaVRBQAJPPTWAveRuEii8IpjvDX7ps), Riku Furude, Rina Mamiya, Satoshi Hôjo, Shion Sonozaki, Tamurahime, Akira Tôdo, Tomitake Jirô, Une
 
-![Higurashi no naku koro ni series preview](https://i.postimg.cc/25TTnr8c/Mystery-Online-Sc-H36dgc-GO.png)
+![Higurashi no naku koro ni series preview](https://i.postimg.cc/prrDKsLX/Higurashi.png)
 
 ### Hyperdimension Neptunia
 **There are 3 characters in this series:**
@@ -178,6 +193,13 @@ Akane Sonozaki, Chie, Hairyun Yaesomuru Jeda, Hanyuu, Natsumi Kimiyoshi (1), Mio
 Doggo people, Kurome Ankokuboshi, Uzume Tennouboshi
 
 ![Hyperdimension Neptunia series preview](https://i.imgur.com/sPm62N7.png)
+
+### ISLAND
+**There are 2 characters in this series:**
+
+Kurutsu Karen, Tarou Harisu
+
+![ISLAND series preview](https://i.postimg.cc/HLb3LvVq/ISLAND.png)
 
 ### Kara no Shoujo
 **There is 1 character in this series:**
@@ -192,6 +214,13 @@ Reiji Tokisaka
 Lilly Satou, Miki Miura
 
 ![Katawa Shoujo series preview](https://i.imgur.com/C0NATcJ.png)
+
+### Kokoro Kokonoe
+**There are 4 characters in this series:**
+
+Itsumi Ichinose, Kokoro Kokonoe, Masato Masagawa, Teacher Rawmeat
+
+![Kokoro Kokonoe series preview](https://i.postimg.cc/gJDDVwy4/Kokonoe-Kokoro.png)
 
 ### Little Busters!
 **There are 12 characters in this series:**
@@ -225,9 +254,9 @@ Aozaki Aoko, Aozaki Touko, Kumari Kojika, Lugh Beowulf, May Riddell Achelot, Pek
 ### Maji de Watashi ni Koi Shinasai!! / Majikoi
 **There are 24 characters in this series:**
 
-[Benkei Musashibou](https://drive.google.com/open?id=1x0ravUpK3GMyuWpsTsfTrIfbBvHt3kN6), Black MJ, Caracal Gates, Gakuto Shimazu, Ishida Saburou, Jun Inoue, Kagekiyo Naoe, Kawakami Kazuko, Fushikawa, Kokoro, Cookie, Kuki Hideo, Kuki Monshiro, Kuki Tsubone, Kyougoku Hikoichi, Margit Eberbach, Momoyo Kawakami, Rinchuu, Ryuuzouji Takamasa, Seiso Hazakura, Shimazu Reiko, Stacy Connor, Takae Tachibana, Touma Aoi, Umeko Kojima
+[Benkei Musashibou](https://drive.google.com/open?id=1x0ravUpK3GMyuWpsTsfTrIfbBvHt3kN6), Black MJ, Caracal Gates, Gakuto Shimazu, Ishida Saburou, Jun Inoue, Kagekiyo Naoe, Kawakami Kazuko, Kawakami Momoyo, Kiriyama Koi, Kiriyama Marple, Fushikawa, Kokoro, Cookie, Kuki Hideo, Kuki Monshiro, Kuki Tsubone, Kyougoku Hikoichi, Lin Chong, Margit Eberbach, Ryuuzouji Takamasa, Seiso Hazakura, [Shi Wengong](https://drive.google.com/open?id=1i2ybpCSUQI54H107ppOVFXjdQ_bxNjCH), Shimazu Reiko, Stacy Connor, Takae Tachibana, Touma Aoi, Umeko Kojima, [Urura](https://drive.google.com/open?id=16nGITb5UCyJTMo8w6DeUlcGq02AnjYfk)
 
-![Majikoi series preview](https://i.postimg.cc/QMVSgv9j/Mystery-Online-x-OWvi-Mhp-Rb.png)
+![Majikoi series preview](https://i.postimg.cc/HsJwxvN6/Maji-de-Watashi-ni.png)
 
 ## Monster Girl Quest
 **There are 4 characters in this series:**
@@ -253,9 +282,9 @@ Chubby, Nanaka Ranko, Ruru
 ## Muv-Luv
 **There are 13 characters in this series:**
 
-Ayamine Kei, Ebisu Minagi, Kamiyo Tatsumi, Kashiwagi Haruko, Marimo Jinguuji, Mitsurugi Meiya, Sumika Kagami, Takeru Shirogane, Tamase Miki, Tomoe Yukino, Tsukuyomi Mana, Yashiro Kasumi, Yuuko Kouzuki
+Ayamine Kei, Chizuru Sakaki, Ebisu Minagi, Gohda Jouji, Homura Manami, Kamiyo Tatsumi, Kashiwagi Haruko, Marimo Jinguuji, Meiya Mitsurugi, Mikoto Yoroi, Munakata Misae, Nao Akagi, Paul Radhabinod, Rin Nanase, Ruitare Destroyer-Class, Sanada Saki, Sumika Kagami, Suzumiya Haruka, Tae Tsukiji, Takeru Shirogane, Tamase Miki, Tomoe Yukino, Tsukuyomi Mana, Yashiro Kasumi, Yokohama TSF Guard 3, Yuuhi Koubuin, Yuuko Kouzuki
 
-![Muv-Luv series preview](https://i.imgur.com/ViMrmqi.png)
+![Muv-Luv series preview](https://i.postimg.cc/66bVBxM7/Muv-Luv.png)
 
 ## Mystic Messenger
 **There is 1 character in this series:**
@@ -267,9 +296,9 @@ Jumin
 ## Never7 -The End of Infinity-
 **There are 7 characters in this series:**
 
-Haruka Higuchi, Izumi Morino, Kurumi Morino, Makoto Ishihara, Okuhiko Iida, Saki Asakura, Yuka Kawashima
+Haruka Higuchi, Makoto Ishihara, Morino Izumi, Morino Kurumi, Okuhiko Iida, Saki Asakura, Yuka Kawashima
 
-![N7 series preview](https://i.postimg.cc/Hk6ByTLS/Mystery-Online-u2ql22jyw6.png)
+![N7 series preview](https://i.postimg.cc/R01Qm3Y9/Never7.png)
 
 ## Nine Hours, Nine Doors, Nine Persons
 **There are 2 character in this series:**
@@ -295,7 +324,7 @@ Ayase Ayana, Kamifu, Kirini Erisa, Tenkawa Yuria, Tougi Ryousuke
 ## Overlord
 **There is 1 character in this series:**
 
-Entoma
+Entoma Vasilissa Zeta
 
 ![OL series preview](https://i.imgur.com/uamjTIj.png)
 
@@ -379,9 +408,9 @@ Eustoma, Forbesii, Kaede Fuyo, Kareha, Lisianthus, Mayumi Thyme, Midoriba Itsuki
 ## Steins;Gate
 **There are 8 characters in this series:**
 
-Daru Hashida, Faris Nyannyan, Kurisu Makise, Mayuri Shiina, Okabe Rintarou, Shido, Suzuha Amane, Tennouji Yugo
+Akiha Rumiho, Hashida Itaru, Kurisu Makise, Mayuri Shiina, Okabe Rintarou, Suzuha Amane, Shido, Tennouji Yugo
 
-![S;G series preview](https://i.imgur.com/B0uoSKs.png)
+![S;G series preview](https://i.postimg.cc/4Nn5cxYb/Steins-Gate.png)
 
 ## Subarashiki Hibi
 **There are 28 characters in this series:**
@@ -391,11 +420,11 @@ Akasaka Megu, Iinuma, Iwata Miu, Kitami Satoko, Kiyokawa Asumi, Magical Girl Rir
 ![Subahibi series preview](https://i.imgur.com/LxsV1dk.png)
 
 ## The Fruit of Grisaia
-**There are 23 characters in this series:**
+**There are 24 characters in this series:**
 
-Amane Suou, Asako Kusakabe, Captain Agness Garrett, Chiara Farrell, Chizuru Tachibana, Edward Walker, Goddess, Heath Oslo, Ibuki Haruna, Kazami Kazuki, Kazami Satoko, Kazami Yuuji, Irisu Kiyotaka, Marion Garland, Nyanmel, Professor Dave, Ritsu Koide, Sachi's mom, Sakurai Mifuyu, Tunafish Man, Yamamoto, Sakaki Yumiko, [Zoey Graham](https://drive.google.com/open?id=1G-lm_twXB3iNeTqxLh1fh2G-oXfL0XpK)
+Amane Suou, Asako Kusakabe, Captain Agness Garrett, Chiara Farrell, Chizuru Tachibana, Edward Walker, Goddess, Heath Oslo, Ibuki Haruna, Kazami Kazuki, Kazami Satoko, Kazami Yuuji, Irisu Kiyotaka, Marion Garland, Mother of Sachi, Nyanmel, Professor Dave, Ritsu Koide, Sakuma Minori, Sakurai Mifuyu, Tunafish Man, Yamamoto, Sakaki Yumiko, [Zoey Graham](https://drive.google.com/open?id=1G-lm_twXB3iNeTqxLh1fh2G-oXfL0XpK)
 
-![Grisaia series preview](https://i.postimg.cc/fL9KpXfF/Mystery-Online-etnf1h0-Puv.png)
+![Grisaia series preview](https://i.postimg.cc/J49bBcVM/Grisaia.png)
 
 ## The House in Fata Morgana
 **There are 15 characters in this series:**
@@ -435,20 +464,20 @@ Arcueid Brunestud, Ciel, Kohaku, Len, Tohno Shiki
 ## Umineko no naku koro ni
 **There are 48 characters in this series:**
 
-Chiester 00, Chiester 410, Chiester 45, Chiester 556, Amakusa Juuza, Ange Ushiromiya, Battler Ushiromiya, GM Battler, Beatrice, Beatrice the Elder, Bernkastel, Clair Vaux Bernardus, Cornelia, Dlanor, Eva, EVA, Feathering Augustus Aurora, Erika Furudo, Gaap, George Ushiromiya, Gertrude, Goat-kun, Gohda Toshiro, Hideyoshi Ushiromiya, Ikuko Hachijo, Jessica Ushiromiya, Kanon, Kasumi Sumadera, Kinzo Ushiromiya, Krauss Ushiromiya, Kumasawa Chiyo, Kyrie Ushiromiya, Lambdadelta, Lion Ushiromiya, Maria Ushiromiya, Nanjo Terumasa, Natsuhi Ushiromiya, Okonogi Tetsuro, Ronove, Rosa Ushiromiya, Rudolf Ushiromiya, Sabakichi Kumasawa, Sakutarou, Shannon, Lucifer, Leviathan, Satan, Belphegor, Mammon, Beelzebub, Asmodeus, Tohya Hachijo, Willard H. Wright, MARIA, Young Ange
+Chiester 00, Chiester 410, Chiester 45, Chiester 556, Amakusa Juuza, Ange Ushiromiya, Battler Ushiromiya, GM Battler, Beatrice, Beatrice the Elder, Bernkastel, Clair Vaux Bernardus, Cornelia, Dlanor A. Knox, Erika Furudo, Eva Ushiromiya, Evatrice, Featherine Augustus Aurora, Gaap, George Ushiromiya, Gertrude, Goat-kun, Gohda Toshiro, Hideyoshi Ushiromiya, Ikuko Hachijo, Jessica Ushiromiya, Kanon, Kasumi Sumadera, Kinzo Ushiromiya, Krauss Ushiromiya, Kumasawa Chiyo, Kyrie Ushiromiya, Lambdadelta, Lion Ushiromiya, Maria Ushiromiya, Nanjo Terumasa, Natsuhi Ushiromiya, Okonogi Tetsuro, Ronove, Rosa Ushiromiya, Rudolf Ushiromiya, Sabakichi Kumasawa, Sakutarou, Shannon, Lucifer, Leviathan, Satan, Belphegor, Mammon, Beelzebub, Asmodeus, Tohya Hachijo, [Virgilia](https://drive.google.com/open?id=1KHO_P_NVGpN5KuFwl9huqYGvtpTrVsi-), Willard H. Wright, MARIA, Young Ange
 
-![Umineko series preview](https://i.imgur.com/c7vOvUF.png)
+![Umineko series preview](https://i.postimg.cc/3wZp6syx/Umineko.png)
 
 ## Umineko OC
 **There are 8 characters in this series:**
 
-Black Battler, Homurakastel, Lambdadoka, Maid Rena, NATSUHI, World Eater George, Young Rosa, Young Genji
+Black Battler, Homurakastel, Lambdadoka, Maid Rena, NATSUHI, World Eater George, Young Genji, Young Rosa
 
-![Umineko OC series preview](https://i.imgur.com/nFAbZ3U.png)
+![Umineko OC series preview](https://i.postimg.cc/MTd7cCxF/Umineko-OC.png)
 
 
 # Credits
-All Danganronpa 3 fan-sprites were made by [Bastart13](https://bastart13.tumblr.com/), it includes Miaya Gekkôgahara (except a few), Kizakura Koichi, Ruruka Ando, Seiko Kimura, Izayoi Sonosuke, Great Gozu, Munakata Kyousuke, Chisa Yukizome, Juuzo Sakakura, Mitarai Ryota, Daisaku Bandai, Culprit
+All Danganronpa 3 fan-sprites were made by [Bastart13](https://bastart13.tumblr.com/), it includes Miaya Gekkôgahara (except a few), Kizakura Koichi, Ruruka Ando, Seiko Kimura, Izayoi Sonosuke, Great Gozu, Munakata Kyousuke, Chisa Yukizome, Juuzo Sakakura, Mitarai Ryota, Daisaku Bandai, Culprit, Tengan Kazuo, Reserve Student Sato
 
 Santa Shikiba by **Delirium Games**
 
