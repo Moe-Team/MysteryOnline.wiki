@@ -320,7 +320,7 @@ Ayase Ayana, Kamifu, Kirini Erisa, Tenkawa Yuria, Tougi Ryousuke
 ## OC
 **There are 8 characters in this series:**
 
-553 / Whit-Kit, [Barbel](https://drive.google.com/open?id=13E-0ALJIMHxjxClX98Xh6s9G980PruM9), Leslie Hall, Narrator, Rato, Red Herring, Slayn, Wynry Mion 
+[553 / Whit-Kit](https://drive.google.com/open?id=1t4YIOAQ4U1wKLVdiBAfU6WEgojPEUzUX), [Barbel](https://drive.google.com/open?id=13E-0ALJIMHxjxClX98Xh6s9G980PruM9), Leslie Hall, Narrator, Rato, Red Herring, Slayn, Wynry Mion 
 
 ![OC series preview](https://i.postimg.cc/J00FstN5/Mystery-Online-o-Ql-JD12f-En.png)
 
@@ -467,7 +467,7 @@ Arcueid Brunestud, Ciel, Kohaku, Len, Tohno Shiki
 ## Umineko no naku koro ni
 **There are 48 characters in this series:**
 
-Chiester 00, Chiester 410, Chiester 45, Chiester 556, Amakusa Juuza, Ange Ushiromiya, Battler Ushiromiya, GM Battler, Beatrice, Beatrice the Elder, Bernkastel, Clair Vaux Bernardus, Cornelia, Dlanor A. Knox, Erika Furudo, Eva Ushiromiya, Evatrice, Featherine Augustus Aurora, Gaap, George Ushiromiya, Gertrude, Goat-kun, Gohda Toshiro, Hideyoshi Ushiromiya, Ikuko Hachijo, Jessica Ushiromiya, Kanon, Kasumi Sumadera, Kinzo Ushiromiya, Krauss Ushiromiya, Kumasawa Chiyo, Kyrie Ushiromiya, Lambdadelta, Lion Ushiromiya, Maria Ushiromiya, Nanjo Terumasa, Natsuhi Ushiromiya, Okonogi Tetsuro, Ronove, Rosa Ushiromiya, Rudolf Ushiromiya, Sabakichi Kumasawa, Sakutarou, Shannon, Lucifer, Leviathan, Satan, Belphegor, Mammon, Beelzebub, Asmodeus, Tohya Hachijo, [Virgilia](https://drive.google.com/open?id=1KHO_P_NVGpN5KuFwl9huqYGvtpTrVsi-), Willard H. Wright, MARIA, Young Ange
+[Chiester 00](https://drive.google.com/open?id=1ug_b3H4IDiIJOBSZtPuRH9aj7JjnItLY), [Chiester 410](https://drive.google.com/open?id=1_D3uySP1oDMOXPEGewACge4pBqQd1I_i), [Chiester 45](https://drive.google.com/open?id=1VmuZ71IqLEDF0Xq8wD05RoNsvDPgOozf), [Chiester 556](https://drive.google.com/open?id=1CMJ9C3Aafv34RWu68iPL-UpKuxXjymgW), Amakusa Juuza, Ange Ushiromiya, Battler Ushiromiya, GM Battler, Beatrice, Beatrice the Elder, Bernkastel, Clair Vaux Bernardus, Cornelia, Dlanor A. Knox, Erika Furudo, Eva Ushiromiya, Evatrice, Featherine Augustus Aurora, Gaap, George Ushiromiya, Gertrude, Goat-kun, Gohda Toshiro, Hideyoshi Ushiromiya, Ikuko Hachijo, Jessica Ushiromiya, Kanon, Kasumi Sumadera, Kinzo Ushiromiya, Krauss Ushiromiya, Kumasawa Chiyo, Kyrie Ushiromiya, Lambdadelta, Lion Ushiromiya, Maria Ushiromiya, Nanjo Terumasa, Natsuhi Ushiromiya, Okonogi Tetsuro, Ronove, Rosa Ushiromiya, Rudolf Ushiromiya, Sabakichi Kumasawa, Sakutarou, Shannon, Lucifer, Leviathan, Satan, Belphegor, Mammon, Beelzebub, Asmodeus, Tohya Hachijo, [Virgilia](https://drive.google.com/open?id=1KHO_P_NVGpN5KuFwl9huqYGvtpTrVsi-), Willard H. Wright, MARIA, Young Ange
 
 ![Umineko series preview](https://i.postimg.cc/3wZp6syx/Umineko.png)
 
