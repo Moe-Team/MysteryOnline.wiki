@@ -110,7 +110,7 @@ Aisaka Misuzu, Akane Owari, Angie Yonaga, Asahina Aoi, Asahina Yuta, Ayumu Fujim
 ### Doki Doki Literature Club
 **There are 5 characters in this series:**
 
-MC, Monika, Natsuki, Sayori, Yuri
+[MC](https://drive.google.com/open?id=17lKtQ7acMogX09NrnrAiLD5C2tRLB1BP), [Monika](https://drive.google.com/open?id=1caLaRxoI4nzB3br2dhHTYJBW05tRa6q0), [Natsuki](https://drive.google.com/open?id=15dNPO2kheNuTZExr979uiaHWGEJn6UhJ), [Sayori](https://drive.google.com/open?id=1MwM8feYKPdIWJBZBAwAhdH5ZCZ6x2mJ_), [Yuri](https://drive.google.com/open?id=12kVCx3nlDPXfogvkHbV1fZh_hpzqCgqn)
 
 ![Doki Doki Literature Club series preview](https://i.imgur.com/0929953.png)
 
@@ -271,7 +271,7 @@ Alice, Granberia, La Croix, Tamamo
 ## Monster Musume
 **There is 1 character in this series:**
 
-Miia
+[Miia](https://drive.google.com/open?id=1dS0C4m76iDIS6_Tr40SvV0-8kF8CqGGw)
 
 ![MM series preview](https://i.imgur.com/q8LXZdC.png)
 
