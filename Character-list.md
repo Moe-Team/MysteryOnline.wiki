@@ -9,21 +9,21 @@
 
 This page relates all the characters actually available on Mystery Online. It might feature VNs, JRPG, or other kind of sprites. They will be sorted by series (in alphabetical order). The categories/series are collapsed to begin with so you need to click on them to develop.
 
-**Amount of characters available at the moment:** 595
+**Amount of characters available at the moment:** 630
 
-**Number of female characters:** 391 -- 65,71 %
+**Number of female characters:** TBC
 
-**Number of male characters:** 190 -- 31,93 %
+**Number of male characters:** TBC
 
-**Number of undefined gender characters:** 14 -- 2,36 %
+**Number of undefined gender characters:** 14 -- 2,36 % (TBC)
 
 ---
 
-**Number of humans:** 539 -- 90,58%
+**Number of humans:** TBC
 
-**Number of animals:** 23 -- 3,87%
+**Number of animals:** 23 -- 
 
-**Number of monsters/humanoids:** 33 -- 5,55%
+**Number of monsters/humanoids:** TBC
 
 # Character list
 
@@ -183,7 +183,7 @@ Aizawa Eiichi, Usami Haru, Azai Kanon, Shiratori Mizuha
 ### Higurashi no naku koro ni
 **There are 18 characters in this series:**
 
-Akane Sonozaki, Chie, Hairyun Yaesomuru Jeda, Hanyuu, Mion Sonazaki, Kimiyoshi Natsumi, Okonogi Tetsurou, Oryô Sonozaki, Ouka Furude, [Rena Ryuugu](https://drive.google.com/open?id=1LbdaVRBQAJPPTWAveRuEii8IpjvDX7ps), Riku Furude, Rina Mamiya, Satoshi Hôjo, Shion Sonozaki, Tamurahime, Akira Tôdo, Tomitake Jirô, Une
+Akane Sonozaki, Chie, Hairyun Yaesomuru Jeda, Hanyuu, Mion Sonazaki, Kimiyoshi Natsumi, Okonogi Tetsurou, Oryô Sonozaki, [Ouka Furude](https://drive.google.com/open?id=17dg18CUHYfPcogzuuKgr5TRUPcWKff19), [Rena Ryuugu](https://drive.google.com/open?id=1LbdaVRBQAJPPTWAveRuEii8IpjvDX7ps), Riku Furude, Rina Mamiya, Satoshi Hôjo, Shion Sonozaki, Tamurahime, Akira Tôdo, Tomitake Jirô, Une
 
 ![Higurashi no naku koro ni series preview](https://i.postimg.cc/prrDKsLX/Higurashi.png)
 
@@ -197,7 +197,7 @@ Doggo people, Kurome Ankokuboshi, Uzume Tennouboshi
 ### ISLAND
 **There are 2 characters in this series:**
 
-Kurutsu Karen, Tarou Harisu
+[Kurutsu Karen](https://drive.google.com/open?id=1IgbZQlCCosxhrMzKdlvaqiE0yXFAi5kn), Tarou Harisu
 
 ![ISLAND series preview](https://i.postimg.cc/HLb3LvVq/ISLAND.png)
 
@@ -282,7 +282,7 @@ Chubby, Nanaka Ranko, Ruru
 ## Muv-Luv
 **There are 13 characters in this series:**
 
-Ayamine Kei, Chizuru Sakaki, Ebisu Minagi, Gohda Jouji, Homura Manami, Kamiyo Tatsumi, Kashiwagi Haruko, Marimo Jinguuji, Meiya Mitsurugi, Mikoto Yoroi, Munakata Misae, Nao Akagi, Paul Radhabinod, Rin Nanase, Ruitare Destroyer-Class, Sanada Saki, Sumika Kagami, Suzumiya Haruka, Tae Tsukiji, Takeru Shirogane, Tamase Miki, Tomoe Yukino, Tsukuyomi Mana, Yashiro Kasumi, Yokohama TSF Guard 3, Yuuhi Koubuin, Yuuko Kouzuki
+Ayamine Kei, Chizuru Sakaki, Ebisu Minagi, Gohda Jouji, Homura Manami, Kamiyo Tatsumi, Kashiwagi Haruko, Marimo Jinguuji, Meiya Mitsurugi, Mikoto Yoroi, Munakata Misae, Nao Akagi, Paul Radhabinod, [Rin Nanase](https://drive.google.com/open?id=1VZ7jQvokFKzxfHnBE1CTg77eUNHVLryE), Ruitare Destroyer-Class, Sanada Saki, Sumika Kagami, Suzumiya Haruka, Tae Tsukiji, Takeru Shirogane, Tamase Miki, Tomoe Yukino, Tsukuyomi Mana, Yashiro Kasumi, Yokohama TSF Guard 3, [Yuuhi Koubuin](https://drive.google.com/open?id=1xg6S_bbYtOH8aw4B-HpipI7R9rOF_fvX), Yuuko Kouzuki
 
 ![Muv-Luv series preview](https://i.postimg.cc/66bVBxM7/Muv-Luv.png)
 
