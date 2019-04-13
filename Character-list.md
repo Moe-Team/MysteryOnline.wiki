@@ -225,7 +225,7 @@ Aozaki Aoko, Aozaki Touko, Kumari Kojika, Lugh Beowulf, May Riddell Achelot, Pek
 ### Maji de Watashi ni Koi Shinasai!! / Majikoi
 **There are 24 characters in this series:**
 
-Benkei Musashibou, Black MJ, Caracal Gates, Gakuto Shimazu, Ishida Saburou, Jun Inoue, Kagekiyo Naoe, Kawakami Kazuko, Fushikawa, Kokoro, Cookie, Kuki Hideo, Kuki Monshiro, Kuki Tsubone, Kyougoku Hikoichi, Margit Eberbach, Momoyo Kawakami, Rinchuu, Ryuuzouji Takamasa, Seiso Hazakura, Shimazu Reiko, Stacy Connor, Takae Tachibana, Touma Aoi, Umeko Kojima
+[Benkei Musashibou](https://drive.google.com/open?id=1x0ravUpK3GMyuWpsTsfTrIfbBvHt3kN6), Black MJ, Caracal Gates, Gakuto Shimazu, Ishida Saburou, Jun Inoue, Kagekiyo Naoe, Kawakami Kazuko, Fushikawa, Kokoro, Cookie, Kuki Hideo, Kuki Monshiro, Kuki Tsubone, Kyougoku Hikoichi, Margit Eberbach, Momoyo Kawakami, Rinchuu, Ryuuzouji Takamasa, Seiso Hazakura, Shimazu Reiko, Stacy Connor, Takae Tachibana, Touma Aoi, Umeko Kojima
 
 ![Majikoi series preview](https://i.postimg.cc/QMVSgv9j/Mystery-Online-x-OWvi-Mhp-Rb.png)
 
