@@ -57,7 +57,7 @@ Mahiru-Shishou, Tamara Ylianttila
 ### Berseria
 **There is 1 character in this series:**
 
-Velvet Crowe
+[Velvet Crowe](https://drive.google.com/open?id=1vHfdBwHMQneu7xpPmFLVMbGeC_Nzgag3)
 
 ![Tales of Berseria series preview](https://i.imgur.com/acc1e3f.png)
 
@@ -85,14 +85,14 @@ Angela Hughs, Ava Dolores Cunningham, Bear, Gato, Perro
 ### Chusingura46+1
 **There are 6 characters in this series:**
 
-Abe anon, Araki Mataemon, Chikara Kuranosuke, Classmate Akasaka, Fuwa Kazuemon, Zack
+Abe anon, Araki Mataemon, Chikara Kuranosuke, Classmate Akasaka, Fuwa Kazuemon, [Zack](https://drive.google.com/open?id=1HwKG_-vFOzEjXwR08meC962Z8lqijQmi)
 
 ![Chusingura46+1 series preview](https://i.imgur.com/MsWe9l6.png)
 
 ### Danganronpa
 **There are 92 characters in this series:**
 
-Aisaka Misuzu, Akane Owari, Angie Yonaga, Asahina Aoi, Asahina Yuta, Ayumu Fujimori, Beta Kokichi, Celestia Ludenberg, Chéri Grand Bois Ludenberg, Chiaki Nanami, Chihiro Fujisaki, Chisa Yukizome, Culprit-kun, Daisaku Bandai, Fukawa Toko, Fuyuhiko Kazuryuu, Gekkogahara Miaya, Gonta Gokuhara, Great Gozu, Gundham Tanaka, Hagakure Yasuhiro, Haiji Towa, Hajime Hinata, Hanamura Mother, Hanamura Teruteru, Hifumi Yamada, Himiko Yumeno, Hiroko Hagakure, Ibuki Mioda, Izayoi Sonosuke, Jataro Kemuri, Junko Enoshima, Juzo Sakakura, K1-B0, Kaede Akamatsu, Kaito Momota, Kazuichi Soda, Kirigiri Kyouko, Kirumi Tojo, Kiyotaka Ishimaru, Kizukura Koichi, Koga Mitsunari, Kokichi Ouma, Korekiyo Shingetsu, Kotoko Utsugi, Kurokuma, Kuwata Leon, Koizumi Mahiru, Maika Kagura, Maizono Sayaka, Maki Harukawa, Masaru Daimon, Mikan Tsumiki, Mitarai Ryota, Miu Iruma, Monaca Towa, Mondo Oowada, Monodam, Monokid, Monophania, Monosuke, Monotaro, Monokuma, Monokuma Kids, Monokuma Maid, Monomi, Munakata Kyosuke, Naegi Komaru, Naegi Makoto, Nagisa Shingetsu, Nagito Komaedo, Nekomaru Nidai, Otonashi Ryoko, Peko Pekoyama, Rantaro Amami, Ruruka Ando, Ryoma Hoshi, Saionji Hiyoko, Sakura Oogami, Santa Shikiba, Seiko Kimura, Seishi Yodogawa, Shirokuma, Shuichi Saihara, Sonia Nevermind, Taichi Fujisaki, Tenko Chabashira, Todoroki Aruma, Togami Byakuya, Tsumugi Shirogane, Twogami Byakuya
+Aisaka Misuzu, Akane Owari, Angie Yonaga, Asahina Aoi, Asahina Yuta, Ayumu Fujimori, Beta Kokichi, Celestia Ludenberg, Chéri Grand Bois Ludenberg, Chiaki Nanami, Chihiro Fujisaki, Chisa Yukizome, Culprit-kun, Daisaku Bandai, Fukawa Toko, Fuyuhiko Kazuryuu, Gekkogahara Miaya, Gonta Gokuhara, Great Gozu, Gundham Tanaka, Hagakure Yasuhiro, Haiji Towa, Hajime Hinata, Hanamura Mother, Hanamura Teruteru, Hifumi Yamada, Himiko Yumeno, Hiroko Hagakure, Ibuki Mioda, Izayoi Sonosuke, Jataro Kemuri, Junko Enoshima, Juzo Sakakura, K1-B0, [Kaede Akamatsu](https://drive.google.com/open?id=1qytUklxxxe9pGM74a1Z4tIi2R4yHR--Q), Kaito Momota, Kazuichi Soda, Kirigiri Kyouko, Kirumi Tojo, Kiyotaka Ishimaru, Kizukura Koichi, Koga Mitsunari, Kokichi Ouma, Korekiyo Shingetsu, Kotoko Utsugi, Kurokuma, Kuwata Leon, Koizumi Mahiru, Maika Kagura, Maizono Sayaka, Maki Harukawa, Masaru Daimon, Mikan Tsumiki, Mitarai Ryota, Miu Iruma, Monaca Towa, Mondo Oowada, Monodam, Monokid, Monophania, Monosuke, Monotaro, Monokuma, Monokuma Kids, Monokuma Maid, Monomi, Munakata Kyosuke, Naegi Komaru, Naegi Makoto, Nagisa Shingetsu, Nagito Komaedo, Nekomaru Nidai, Otonashi Ryoko, Peko Pekoyama, Rantaro Amami, Ruruka Ando, Ryoma Hoshi, Saionji Hiyoko, Sakura Oogami, Santa Shikiba, Seiko Kimura, Seishi Yodogawa, Shirokuma, Shuichi Saihara, Sonia Nevermind, Taichi Fujisaki, Tenko Chabashira, Todoroki Aruma, Togami Byakuya, Tsumugi Shirogane, Twogami Byakuya
 
 ![Danganronpa series preview](https://i.imgur.com/waQFGvT.png)
 
@@ -120,14 +120,14 @@ Barro Roan
 ### Ever17
 **There are 8 characters in this series:**
 
-Coco Yagami, Kid, Myumyun, Sara Matsunaga, Sora Akanegasaki, Takeshi Kuranari, Tsugumi Komachi, Tanaka You
+Coco Yagami, Kid, Myumyun, Sara Matsunaga, [Sora Akanegasaki](https://drive.google.com/open?id=1jFk1IHP-IjeXIfI0mgX0RBkUQp8mLGGc), Takeshi Kuranari, [Tsugumi Komachi](https://drive.google.com/open?id=19a4wHf2aXD40-OcYFbZm563kpDH4Dh_K), [Yubiseiharuka Tanaka](https://drive.google.com/open?id=1HIBXJBwkMwYIsuPjDzs4SdgMXOaFHX5I)
 
 ![Ever17 series preview](https://i.imgur.com/RjYR3N3.png)
 
 ### Fate/Grand Order 
 **There are 58 characters in this series:**
 
-Abigail Williams, Altera, Amakusa Shirou, Artoria Pendragon, Artoria Pendragon Alter, Atalanta, BB, Bradamante, Charles-Henri Sanson, Chloe Von Einzbern, Cu Chulainn, Edmond Dantes, Elizabeth Bathory, Emiya, Ereshkigal, Euryale, Frankenstein, Gilgamesh, Gorgon, Hassan of Serenity, Helena Blavatsky, Ilyasviel von Einzbern, Irisviel von Einzbern, Ishtar, James Moriarty, Jeanne d'Arc, Jeanne d'Arc Alter, Lancelot, Marie-Antoinette, Medb, Medusa, Meltlilith, Miyamoto Musashi, Mordred, Mysterious Heroine X, Mysterious Heroine X Alter, Nero Claudius, Nitocris, Nobunaga Oda, Okita Souji, Okita Souji Alter, Osakabehime, Ozymandias, Queen of Sheba, Quetzalcoatl, Ryougi Shiki, Scathach, Scathach=Skadi, Sherlock Holmes, Siegfried, Sitonai, Tamamo no Mae, The Old Man of the Mountain, Tomoe Gozen, Ushiwakamaru, William Shakespeare, Yu Miaoyi, Zhuge Liang
+Abigail Williams, Altera, Amakusa Shirou, Artoria Pendragon, Artoria Pendragon Alter, Atalanta, BB, Bradamante, Charles-Henri Sanson, Chloe Von Einzbern, Cu Chulainn, Edmond Dantes, Elizabeth Bathory, Emiya, Ereshkigal, Euryale, Frankenstein, Gilgamesh, Gorgon, Hassan of Serenity, Helena Blavatsky, Ilyasviel von Einzbern, Irisviel von Einzbern, Ishtar, James Moriarty, Jeanne d'Arc, Jeanne d'Arc Alter, Lancelot, Marie-Antoinette, Medb, Medusa, Meltlilith, Miyamoto Musashi, Mordred, Mysterious Heroine X, Mysterious Heroine X Alter, Nero Claudius, Nitocris, Nobunaga Oda, Okita Souji, Okita Souji Alter, Osakabehime, Ozymandias, Queen of Sheba, Quetzalcoatl, Ryougi Shiki, Scathach, Scathach=Skadi, Sherlock Holmes, Siegfried, Sitonai, Tamamo no Mae, The Old Man of the Mountain, Tomoe Gozen, Ushiwakamaru, William Shakespeare, Yu Miaoyi, [Zhuge Liang](https://drive.google.com/open?id=179yTkWE2RzA9LPJns_4TfzoU9O4lMc6y)
 
 ![Fate/Grand Order series preview](https://i.postimg.cc/rFLn6hb9/Mystery-Online-o-S9t-MNcsxy.png)
 
@@ -161,14 +161,14 @@ Aizawa Eiichi, Usami Haru, Azai Kanon, Shiratori Mizuha
 ### Harmonia
 **There are 3 characters in this series:**
 
-Madd, Shiona, Tipi
+[Madd](https://drive.google.com/open?id=1EkzDsczX0xRxcOoyCtDhHsQmSWuz8YIQ), [Shiona](https://drive.google.com/open?id=1PGI1DldHuCSIQWJwSz0zBaBrznokrLJ6), [Tipi](https://drive.google.com/open?id=1HUp6Ex8n4JE7V0fGZvn7Vc9S6H5z2U7L)
 
 ![Harmonia series preview](https://i.imgur.com/AcIcDp5.png)
 
 ### Higurashi no naku koro ni
 **There are 18 characters in this series:**
 
-Akane Sonozaki, Chie, Hairyun Yaesomuru Jeda, Hanyuu, Natsumi Kimiyoshi (1), Mion Sonazaki, Kimiyoshi Natsumi (2), Okonogi Tetsurou, Oryô Sonozaki, Rena Ryuugu, Riku Furude, Rina Mamiya, Satoshi Hôjo, Shion Sonozaki, Tamurahime, Akira Tôdo, Tomitake Jirô, Une
+Akane Sonozaki, Chie, Hairyun Yaesomuru Jeda, Hanyuu, Natsumi Kimiyoshi (1), Mion Sonazaki, Kimiyoshi Natsumi (2), Okonogi Tetsurou, Oryô Sonozaki, [Rena Ryuugu](https://drive.google.com/open?id=1LbdaVRBQAJPPTWAveRuEii8IpjvDX7ps), Riku Furude, Rina Mamiya, Satoshi Hôjo, Shion Sonozaki, Tamurahime, Akira Tôdo, Tomitake Jirô, Une
 
 ![Higurashi no naku koro ni series preview](https://i.postimg.cc/25TTnr8c/Mystery-Online-Sc-H36dgc-GO.png)
 
@@ -274,7 +274,7 @@ Haruka Higuchi, Izumi Morino, Kurumi Morino, Makoto Ishihara, Okuhiko Iida, Saki
 ## Nine Hours, Nine Doors, Nine Persons
 **There are 2 character in this series:**
 
-Clover, Lotus
+[Clover](https://drive.google.com/open?id=1-yQ_g4Ai66gztsM2RyVqxZdXWFPOTHVy), [Lotus](https://drive.google.com/open?id=1ux6Os4nehZfGkfBukfPp7m6BZ0xCXdAK)
 
 ![999 series preview](https://i.postimg.cc/wT7Kv4FY/Mystery-Online-Fo2l-FYVwv0.png)
 
@@ -288,7 +288,7 @@ Ayase Ayana, Kamifu, Kirini Erisa, Tenkawa Yuria, Tougi Ryousuke
 ## OC
 **There are 8 characters in this series:**
 
-553 / Whit-Kit, Barbel, Leslie Hall, Narrator, Rato, Red Herring, Slayn, Wynry Mion 
+553 / Whit-Kit, [Barbel](https://drive.google.com/open?id=13E-0ALJIMHxjxClX98Xh6s9G980PruM9), Leslie Hall, Narrator, Rato, Red Herring, Slayn, Wynry Mion 
 
 ![OC series preview](https://i.postimg.cc/J00FstN5/Mystery-Online-o-Ql-JD12f-En.png)
 
@@ -393,7 +393,7 @@ Akasaka Megu, Iinuma, Iwata Miu, Kitami Satoko, Kiyokawa Asumi, Magical Girl Rir
 ## The Fruit of Grisaia
 **There are 23 characters in this series:**
 
-Amane Suou, Asako Kusakabe, Captain Agness Garrett, Chiara Farrell, Chizuru Tachibana, Edward Walker, Goddess, Heath Oslo, Ibuki Haruna, Kazami Kazuki, Kazami Satoko, Kazami Yuuji, Irisu Kiyotaka, Marion Garland, Nyanmel, Professor Dave, Ritsu Koide, Sachi's mom, Sakurai Mifuyu, Tunafish Man, Yamamoto, Sakaki Yumiko, Zoey Graham
+Amane Suou, Asako Kusakabe, Captain Agness Garrett, Chiara Farrell, Chizuru Tachibana, Edward Walker, Goddess, Heath Oslo, Ibuki Haruna, Kazami Kazuki, Kazami Satoko, Kazami Yuuji, Irisu Kiyotaka, Marion Garland, Nyanmel, Professor Dave, Ritsu Koide, Sachi's mom, Sakurai Mifuyu, Tunafish Man, Yamamoto, Sakaki Yumiko, [Zoey Graham](https://drive.google.com/open?id=1G-lm_twXB3iNeTqxLh1fh2G-oXfL0XpK)
 
 ![Grisaia series preview](https://i.postimg.cc/fL9KpXfF/Mystery-Online-etnf1h0-Puv.png)
 
@@ -414,7 +414,7 @@ Anze, Chiemi Fujimoto, Kazuhiko Miyoshi, Misako Sayama, Remi Himekawa
 ## Tsui no Sora
 **There are 9 characters in this series:**
 
-Ayana Otonashi, Ayumi Mizuo, Kiyoshi Yokoyama, Kotomi Wakatsuki, Mahou Shoujo Riruru, Takuji Mamiyan, Yasuko Yokoyama, Yukito Minakami, Zakuro Takashima
+Ayana Otonashi, Ayumi Mizuo, Kiyoshi Yokoyama, Kotomi Wakatsuki, Mahou Shoujo Riruru, Takuji Mamiyan, Yasuko Yokoyama, Yukito Minakami, [Zakuro Takashima](https://drive.google.com/open?id=1Mq0-yl5KJhae3lyXiGJnWVFSdXb-iDuK)
 
 ![Tsui no Sora series preview](https://i.imgur.com/FVqktAp.png)
 
