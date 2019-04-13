@@ -328,14 +328,14 @@ Ayase Ayana, Kamifu, Kirini Erisa, Tenkawa Yuria, Tougi Ryousuke
 ## Overlord
 **There is 1 character in this series:**
 
-Entoma Vasilissa Zeta
+[Entoma Vasilissa Zeta](https://drive.google.com/open?id=1beXuMw1LA-yDKVfEA-40kaDth0sy_Jw2)
 
 ![OL series preview](https://i.imgur.com/uamjTIj.png)
 
 ## Peropero ☆ Teacher
 **There is 1 character in this series:**
 
-Milky
+[Milky](https://drive.google.com/open?id=1xC92iY9tpAdu3bo5PnOcxpv39C-p08Yb)
 
 ![Peropero series preview](https://i.imgur.com/uONdMhk.png)
 
