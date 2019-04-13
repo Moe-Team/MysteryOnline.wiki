@@ -96,7 +96,7 @@ Angela Hughs, Ava Dolores Cunningham, Bear, Gato, Perro
 ### Chusingura46+1
 **There are 6 characters in this series:**
 
-Abe anon, Araki Mataemon, Chikara Kuranosuke, Classmate Akasaka, Fuwa Kazuemon, [Zack](https://drive.google.com/open?id=1HwKG_-vFOzEjXwR08meC962Z8lqijQmi)
+[Abe anon](https://drive.google.com/open?id=1d640CbkqLrUGGN_EvOXHJP5xUiyN4sX6), [Araki Mataemon](https://drive.google.com/open?id=1tP9pORDJmDZCHmRjlWM2WatdTtgqKdK0), [Chikara Kuranosuke](https://drive.google.com/open?id=1rNQfI6CsHOa9jHGTHl0ZTTWpMJPkE2JP), [Classmate Akasaka](https://drive.google.com/open?id=1pOI0zuk0NeTh2gjzdoog0wPz7Lx4NJ0c), [Fuwa Kazuemon](https://drive.google.com/open?id=1Pcz75hRdrzicW5vlxs-NysAnZFApnosi), [Zack](https://drive.google.com/open?id=1HwKG_-vFOzEjXwR08meC962Z8lqijQmi)
 
 ![Chusingura46+1 series preview](https://i.imgur.com/MsWe9l6.png)
 
