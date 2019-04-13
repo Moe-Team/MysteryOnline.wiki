@@ -235,7 +235,7 @@ Itsumi Ichinose, Kokoro Kokonoe, Masato Masagawa, Teacher Rawmeat
 ## Lucid9: Inciting Incident
 **There are 12 characters in this series:**
 
-Airi Hiraga, Akira Karube, Elizabeth Oshiro, Jirou Ryouta, Masato Kurogane, Misaki Kazehaya, Natsuki Tanaka, Officer Katsu, Rui Hayata, Shigure Enomoto, Yahiko Ikari, Yama Ishimoto
+[Airi Hiraga](https://drive.google.com/open?id=1QaQlL0kCrbUsRZb_s6OQqHm4vgoLJApd), [Akira Karube](https://drive.google.com/open?id=1l57y8nYIJvHfxkGET3mGWeE8nHW_XhAA), [Elizabeth Oshiro](https://drive.google.com/open?id=1xtHUOykK3mM6apLPhvKZceXjw3lk6xq_), [Jirou Ryouta](https://drive.google.com/open?id=1vjkdQ0Dibpj828UPFGqngtayw24a5rKT), [Masato Kurogane](https://drive.google.com/open?id=1MI5hdMX798HD31rPalr-oc7P-7v0ai5G), [Misaki Kazehaya](https://drive.google.com/open?id=1kVv6z_KR9Dp31CzM1z1Lwrn65OEh0jMt), [Natsuki Tanaka](https://drive.google.com/open?id=1e1c5ghWNgzX1cxzVyF-v-GjTM72Jg-IT), [Officer Katsu](https://drive.google.com/open?id=1kV6hyUdM9Up3Q1WvAj6jZc8PjdlLkVNI), [Rui Hayata](https://drive.google.com/open?id=18OCoqwDMQtI3SjDMG9rjcMpEyLmg_Qps), [Shigure Enomoto](https://drive.google.com/open?id=1jd8KokEvP9vCdLEeukJmVapF9MAAVhqm), [Yahiko Ikari](https://drive.google.com/open?id=142_6EB_DAs_bP9O0jwtsiQcE4NRDMTfx), [Yama Ishimoto](https://drive.google.com/open?id=1DVXca9CUOA2TLI7KgmkdKU1j3yAMTpGs)
 
 ![Lucid9 series preview](https://i.postimg.cc/fbWpGHVP/Mystery-Online-KCg-Zg-ADwr-W.png)
 
