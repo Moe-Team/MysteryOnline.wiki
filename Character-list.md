@@ -39,21 +39,21 @@ The first category you might find is called "Favorite" and when you try to devel
 ### A Clockwork Ley-Line
 **There are 4 characters in this series:**
 
-Fuhito Tsuzuraorizaka, Furoyamachi Neko, Tsubaki Mibu, Ushio Shishigatani
+[Fuhito Tsuzuraorizaka](https://drive.google.com/open?id=1ZIxFoEP5XPgq7jW_pEDKQxjdwZsH7HcR), [Furoyamachi Neko](https://drive.google.com/open?id=1um82GNBI00h7dVydPLMt2Tw8ng9rYnPj), [Tsubaki Mibu](https://drive.google.com/open?id=1E5eLysY_UfBzi7RNhqTCqSigUFAT_KNl), [Ushio Shishigatani](https://drive.google.com/open?id=1Mt5vRndFgm8GYBu6Uq12pbDI8OEWy6et)
 
 ![Ley-Line series preview](https://i.postimg.cc/3NfP128q/Mystery-Online-59qw1-ANw6q.png)
 
 ### America
 **There is 1 character in this series:**
 
-Donald Trump
+[Donald Trump](https://drive.google.com/open?id=1ZqfVQIzfIIXEuVltO-4Eomt84UF5WNPy)
 
 ![America series preview](https://i.imgur.com/zyxOt01.png)
 
 ### Anekouji Naoko to Gin'iro no Shinigami
 **There are 2 characters in this series:**
 
-Mahiru-Shishou, Tamara Ylianttila
+[Miharu-Shishou](https://drive.google.com/open?id=1ZWfRjO7dNlqT8OdHNdz00eV9rGujAbk2), [Tamara Ylianttila](https://drive.google.com/open?id=1CBkFM_uNaJXCj7jAel3pfKf8WDsIh0Id)
 
 ![Anejouki Naoko series preview](https://i.imgur.com/NgBGNBu.png)
 
@@ -75,7 +75,7 @@ Mahiru-Shishou, Tamara Ylianttila
 ### Bocchi Musume X Produce Keikaku. / Fashioning Little Miss Lonesome
 **There is 1 character in this series:**
 
-Saito Shinjou
+[Saito Shinjou](https://drive.google.com/open?id=1IkzQUrWQkOnk1J4ypHzvRLp3vuOgX4sW)
 
 ![Fashioning Little Miss Lonesome preview](https://i.imgur.com/VaBezvS.png)
 
@@ -89,7 +89,7 @@ Alesia, Ayaka, Darx, Ekate, Elizabeth, Flat, Forzelotte, Izana, Margaret, Mary A
 ### Choices: Stories You Play
 **There are 5 characters in this series:**
 
-Angela Hughs, Ava Dolores Cunningham, Bear, Gato, Perro
+[Angela Hughs](https://drive.google.com/open?id=15Ih58Fd1u0b8ydEIpHVGqa5BdNclythp), [Ava Dolores Cunningham](https://drive.google.com/open?id=1xkg4FCvoTjZ5BhPsTe5O91cU8tK2Qs-s), [Bear](https://drive.google.com/open?id=137xZrIoVzhkdXPvz0TcBNdLo5u6zOecK), [Gato](https://drive.google.com/open?id=1i4jl_qx64GvlxjdJsMyfUU6GrVsDz1Jt), [Perro](https://drive.google.com/open?id=1HNymIVtg2hJH7USHmy5gwMDm3aU7QfZ6)
 
 ![Choices: Stories You Play series preview](https://i.imgur.com/Of5hIk5.png)
 
@@ -103,7 +103,7 @@ Angela Hughs, Ava Dolores Cunningham, Bear, Gato, Perro
 ### Danganronpa
 **There are 92 characters in this series:**
 
-Aisaka Misuzu, Akane Owari, Angie Yonaga, Asahina Aoi, Asahina Yuta, Ayumu Fujimori, Beta Kokichi, Celestia Ludenberg, Chéri Grand Bois Ludenberg, Chiaki Nanami, Chihiro Fujisaki, Chisa Yukizome, Culprit-kun, Daisaku Bandai, Fukawa Toko, Fuyuhiko Kazuryuu, Gekkogahara Miaya, Gonta Gokuhara, Great Gozu, Gundham Tanaka, Hagakure Yasuhiro, Haiji Towa, Hajime Hinata, Hanamura Mother, Hanamura Teruteru, Hifumi Yamada, Himiko Yumeno, Hiroko Hagakure, Ibuki Mioda, Izayoi Sonosuke, Jataro Kemuri, Junko Enoshima, Juzo Sakakura, K1-B0, [Kaede Akamatsu](https://drive.google.com/open?id=1qytUklxxxe9pGM74a1Z4tIi2R4yHR--Q), Kaito Momota, Kazuichi Soda, Kirigiri Kyouko, Kirumi Tojo, Kiyotaka Ishimaru, Kizukura Koichi, Koga Mitsunari, Kokichi Ouma, Korekiyo Shingetsu, Kotoko Utsugi, Kurokuma, Kuwata Leon, Koizumi Mahiru, Maika Kagura, Maizono Sayaka, Maki Harukawa, Masaru Daimon, Mikan Tsumiki, Mitarai Ryota, Miu Iruma, Monaca Towa, Mondo Oowada, Monodam, Monokid, Monophania, Monosuke, Monotaro, Monokuma, Monokuma Kids, Monokuma Maid, Monomi, Munakata Kyosuke, Naegi Komaru, Naegi Makoto, Nagisa Shingetsu, Nagito Komaedo, Nekomaru Nidai, Otonashi Ryoko, Peko Pekoyama, Rantaro Amami, Reserve Student Sato, Ruruka Ando, Ryoma Hoshi, Saionji Hiyoko, Sakura Oogami, Santa Shikiba, Seiko Kimura, Seishi Yodogawa, Shirokuma, Shuichi Saihara, Sonia Nevermind, Taichi Fujisaki, Tengan Kazuo, Tenko Chabashira, Todoroki Aruma, Togami Byakuya, Tsumugi Shirogane, Twogami Byakuya
+[Aisaka Misuzu](https://drive.google.com/open?id=1QWMEIIga4kNOWmV80H67I56fUG-rX371), [Akane Owari](https://drive.google.com/open?id=1uFwtllJZ4KZPdcsqRPaxLHG1EU8rXOnl), [Angie Yonaga](https://drive.google.com/open?id=13RGjOi_4WdtEdMr-pBaq3gLmtlwyO-_5), [Asahina Aoi](https://drive.google.com/open?id=1JXfmKi_nAAAQze61t0GqXXuFCU_Gwk4z), [Asahina Yuta](https://drive.google.com/open?id=1NNp3fCQ50FsbvmSeqVMedbsOY728EIyY), Ayumu Fujimori, Beta Kokichi, Celestia Ludenberg, [Chéri Grand Bois Ludenberg](https://drive.google.com/open?id=1Hs2i3Esm6QXofy27wCq1CtpAa8dA9_Ek), [Chiaki Nanami](https://drive.google.com/open?id=17wvenC4BTAq93UtRsHqT70ApZi6rIYNL), Chihiro Fujisaki, Chisa Yukizome, Culprit-kun, Daisaku Bandai, [Fukawa Touko](https://drive.google.com/open?id=1DxiYkDY2jITSZbYnitekdmZJNX-G32wL), Fuyuhiko Kazuryuu, Gekkogahara Miaya, Gonta Gokuhara, Great Gozu, Gundham Tanaka, Hagakure Yasuhiro, Haiji Towa, Hajime Hinata, Hanamura Mother, Hanamura Teruteru, Hifumi Yamada, Himiko Yumeno, Hiroko Hagakure, [Ibuki Mioda](https://drive.google.com/open?id=13bfafGB8CJfOf6XLPJR8UfhJP5tIq9ZU), Izayoi Sonosuke, Jataro Kemuri, Junko Enoshima, Juzo Sakakura, K1-B0, [Kaede Akamatsu](https://drive.google.com/open?id=1qytUklxxxe9pGM74a1Z4tIi2R4yHR--Q), Kaito Momota, Kazuichi Soda, Kirigiri Kyouko, [Kirumi Tojo](https://drive.google.com/open?id=181ur_-4HZ8TErO3vmFxvCAR0muiFOXVi), Kiyotaka Ishimaru, Kizukura Koichi, Koga Mitsunari, Kokichi Ouma, Korekiyo Shingetsu, Kotoko Utsugi, Kurokuma, Kuwata Leon, Koizumi Mahiru, Maika Kagura, [Maizono Sayaka](https://drive.google.com/open?id=100ErRpmbqczwbVV2cM6h3w7aYAnGO1n7), Maki Harukawa, Masaru Daimon, Mikan Tsumiki, Mitarai Ryota, [Miu Iruma](https://drive.google.com/open?id=16diuRtHY-3Oh9N6uYP4ImjUWcHBblbp2), [Monaca Towa](https://drive.google.com/open?id=19OvUWLBtozer5RbpQ3UxuPJguqJLSaQV), [Mondo Oowada](https://drive.google.com/open?id=11ZLsdOg4qk6pSZvtiI78F7tkStJxK-hi), [Monodam](https://drive.google.com/open?id=15cYFfY4JTKi-zmFBNUeeOBB0jToBBwoV), [Monokid](https://drive.google.com/open?id=1x1XExjqSVtwg15r_JjC469K-A4Jp2mlo), [Monophanie](https://drive.google.com/open?id=1LgtErM5tJou2tP-JxfVNzgOTMq0u9sa8), [Monosuke](https://drive.google.com/open?id=1I3zZSl2H3vPPWsmvd6SuulzWXWi2jQo0), [Monotaro](https://drive.google.com/open?id=1lUk-sMdgpkIOJSci18gLuhQaSXk4sLjZ), [Monokuma](https://drive.google.com/open?id=1yy4xao_oLzigv-7Of0_Lr3BchVVyjpPU), Monokuma Kids, Monokuma Maid, Monomi, Munakata Kyosuke, Naegi Komaru, Naegi Makoto, Nagisa Shingetsu, Nagito Komaedo, Nekomaru Nidai, Otonashi Ryoko, Peko Pekoyama, Rantaro Amami, Reserve Student Sato, Ruruka Ando, Ryoma Hoshi, [Saionji Hiyoko](https://drive.google.com/open?id=1JTI2tNuQGskPyh7UsX3NZUxFxuz0k_Oa), Sakura Oogami, Santa Shikiba, Seiko Kimura, Seishi Yodogawa, Shirokuma, [Shuichi Saihara](), Sonia Nevermind, Taichi Fujisaki, Tengan Kazuo, Tenko Chabashira, Todoroki Aruma, Togami Byakuya, Tsumugi Shirogane, Twogami Byakuya
 
 ![Danganronpa series preview](https://i.postimg.cc/Z5dxfsFW/Danganronpa.png)
 
@@ -138,7 +138,7 @@ Coco Yagami, Kid, Myumyun, Sara Matsunaga, [Sora Akanegasaki](https://drive.goog
 ### Fatal Twelve
 **There are 4 characters in this series:**
 
-Alan Scorpion, Goddess Parca, Man in the Dream, Miharu Mishima, Odette Malencon
+[Alan Scorpion](https://drive.google.com/open?id=1ddi_sxM8M5nVtLDOuo8XZ_qlU1eu8DhM), [Goddess Parca](https://drive.google.com/open?id=1LbqtTuHNosV0v6zT6ypPpbbUOjnmdeiB), [Man in the Dream](https://drive.google.com/open?id=1CZQxdlbW5WLuajthZMwbd3tM_FAxDngN), [Miharu Mishima](https://drive.google.com/open?id=1lF-cWaZB7sUS9JGwN0N5D8F930twXVXY), [Odette Malencon](https://drive.google.com/open?id=1V3dkdGatZywQPlLMuSMM1VUJZWy68RNb)
 
 ![Fatal12 series preview](https://i.postimg.cc/vT2tKpNV/Fatal-Twelve.png)
 
@@ -165,9 +165,10 @@ Ordana Oki, Rald Schwarz
 
 ## Furyou ni Hamerarete Jusei Suru Kyonyuu Okaa-san
 
-![FnH series preview](https://i.postimg.cc/7hZFSKk7/Mystery-Online-00b-MNm-WZGm.png)
+[Kyouko](https://drive.google.com/open?id=1Iagqqpz8ZnM15I2EW7ccwqyaZfMdqQ6_), [Shin](https://drive.google.com/open?id=1rHsDRh4eC8q1PDB-1xtK8BpLiJ5BBHar)
 
-Kyouko, Shin
+
+![FnH series preview](https://i.postimg.cc/7hZFSKk7/Mystery-Online-00b-MNm-WZGm.png)
 
 ### G-Senjou no Maou / The Devil on the G-String
 **There are 4 characters in this series:**
@@ -299,7 +300,7 @@ Jumin
 ## Never7 -The End of Infinity-
 **There are 7 characters in this series:**
 
-Haruka Higuchi, Makoto Ishihara, Morino Izumi, Morino Kurumi, Okuhiko Iida, Saki Asakura, Yuka Kawashima
+[Haruka Higuchi](https://drive.google.com/open?id=1miM1tF2HEG97dckq8d3CtDOoa0xYrc1H), [Makoto Ishihara](https://drive.google.com/open?id=1AnPWX_Qq8xK8UrBYsSw7q4gqgtH-7ZPV), [Morino Izumi](https://drive.google.com/open?id=1e4YOxbyozmmII0xOFVGNCCVmEV-UU1s-), [Morino Kurumi](https://drive.google.com/open?id=14GkbMsaLyA1ftRePeZWP4VHxMbJhzJuU), [Okuhiko Iida](https://drive.google.com/open?id=1uPnbtBH1nxeWH_xAaBG4iNtDpfgKFV0K), [Saki Asakura](https://drive.google.com/open?id=14Ui95IPCu1NmAU39m0455sEcjCeZQBNF), [Yuuka Kawashima](https://drive.google.com/open?id=1-lQASqU-QX2N_8j8IAKhpTLVamuBPYsJ)
 
 ![N7 series preview](https://i.postimg.cc/R01Qm3Y9/Never7.png)
 
@@ -390,7 +391,7 @@ Meryl, Stella
 ## Saya no Uta
 **There are 2 characters in this series:**
 
-Ryouko Tanbo, Saya
+[Ryouko Tanbo](https://drive.google.com/open?id=19BZ1BhbmiKIyFOjyMho-0VaDF8IP84JD), [Saya](https://drive.google.com/open?id=1_EjH4TJrk_JEsMk17n0f4oemUWh8Ei8v)
 
 ![SnU series preview](https://i.imgur.com/hRb0RYW.png)
 
