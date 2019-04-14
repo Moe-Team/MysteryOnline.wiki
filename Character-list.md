@@ -201,7 +201,7 @@ Doggo people, Kurome Ankokuboshi, Uzume Tennouboshi
 ### ISLAND
 **There are 2 characters in this series:**
 
-[Kurutsu Karen](https://drive.google.com/open?id=1IgbZQlCCosxhrMzKdlvaqiE0yXFAi5kn), Tarou Harisu
+[Kurutsu Karen](https://drive.google.com/open?id=1IgbZQlCCosxhrMzKdlvaqiE0yXFAi5kn), [Tarou Harisu](https://drive.google.com/open?id=1qRw3jOOb2Xa9Gz0J2K9-L9gxoq1XmQZC)
 
 ![ISLAND series preview](https://i.postimg.cc/HLb3LvVq/ISLAND.png)
 
