@@ -82,7 +82,7 @@ The first category you might find is called "Favorite" and when you try to devel
 ### Bunny Black
 **There are 16 characters in this series:**
 
-Alesia, Ayaka, Darx, Ekate, Elizabeth, Flat, Forzelotte, Izana, Margaret, Mary Alice, Meryl (BB), Rakia, Sharp, Shia, Slimia, Toyo
+[Alesia](https://drive.google.com/open?id=1Wmi0dhFspBgCSJUWH0snV3iyvRajlO0H), [Ayaka](https://drive.google.com/open?id=15sTkDxKYTirq7kft4uTNisjUeRtoCFI9), [Darx](https://drive.google.com/open?id=179_ehcghFi2qCYS1m4kG0kUQPrCoe27A), [Ekate](https://drive.google.com/open?id=1-HNhSZ5NBfbwcNTYq4n1urt4OSCuXXKw), [Elizabeth](https://drive.google.com/open?id=1A-kYEwY3cpy2QY058VWNmF6G2dewhGrZ), [Flat](https://drive.google.com/open?id=1eK5MYYyB4qdc3_a9c-5eU_ZkAsAxLCVc), [Forzelotte](https://drive.google.com/open?id=1TPfHdlEz5ux0jrQ6Q3QfmY1PTvKbPJSw), [Izana](https://drive.google.com/open?id=1YTIy81dPHidvGYC-dD8ED0X5J6gp1dE0), [Margaret](https://drive.google.com/open?id=1xutPNoM0MGWMAcSjKFIEL1kC0yQ5aEXL), [Mary Alice](https://drive.google.com/open?id=1EQCsxmcjsOJlaM0IsFETpKa6nAanyplQ), [Meryl (BB)](https://drive.google.com/open?id=14Zxay0VkT-4nYo8GaiOloSrOOsSKZYCk), [Rakia](https://drive.google.com/open?id=1-oDxfOy-9Bv00gbJmCAKPutqMqs4hy2h), [Sharp](https://drive.google.com/open?id=1-g6An35nF1DCi-8XIXM8CZu1NiASQavP), [Shia](https://drive.google.com/open?id=1rHsDRh4eC8q1PDB-1xtK8BpLiJ5BBHar), [Slimia](https://drive.google.com/open?id=1_aZkeGcyUJqxHwR3qkYmDYVnv_6UWue2), [Toyo](https://drive.google.com/open?id=1sXIzqAIbboWv_dQ49zri4LDZwG3UGX_C)
 
 ![Bunny Black series preview](https://i.imgur.com/EOvznc2.png)
 
@@ -384,7 +384,7 @@ Ena Tsubakiyama, Jun Moribe, Kazami Tachibana, Mashiro Toba, Natsuhiko Miyoko, N
 ## Rose Guns Days
 **There are 2 character in this series:**
 
-Meryl, Stella
+[Meryl](https://drive.google.com/open?id=1havfqWX-ezhBTKi135qnEXokNZdgO4zN), [Stella](https://drive.google.com/open?id=1BVu9JzE9Gg5h2_EA69VMrU5goQ3VT3_M)
 
 ![RGD series preview](https://i.postimg.cc/FKP8NjcH/Mystery-Online-YHZt-QYWCu-D.png)
 
