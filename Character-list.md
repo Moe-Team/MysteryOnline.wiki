@@ -124,7 +124,7 @@ Hokari Kanae, Natsuki Aoi, Nemu Manaka, Rinne Byakuya
 ### Evenicle
 **There is 1 character in this series:**
 
-Barro Roan
+[Barro Roan](https://drive.google.com/open?id=13Phu5-5UIoNnwEedBenC3HSlSHP58cU0)
 
 ![Evenicle series preview](https://i.imgur.com/Itsul6R.png)
 
@@ -286,14 +286,14 @@ Chubby, Nanaka Ranko, Ruru
 ## Muv-Luv
 **There are 13 characters in this series:**
 
-Ayamine Kei, Chizuru Sakaki, Ebisu Minagi, Gohda Jouji, Homura Manami, Kamiyo Tatsumi, Kashiwagi Haruko, Marimo Jinguuji, Meiya Mitsurugi, Mikoto Yoroi, Munakata Misae, Nao Akagi, Paul Radhabinod, [Rin Nanase](https://drive.google.com/open?id=1VZ7jQvokFKzxfHnBE1CTg77eUNHVLryE), Ruitare Destroyer-Class, Sanada Saki, Sumika Kagami, Suzumiya Haruka, Tae Tsukiji, Takeru Shirogane, Tamase Miki, Tomoe Yukino, Tsukuyomi Mana, Yashiro Kasumi, Yokohama TSF Guard 3, [Yuuhi Koubuin](https://drive.google.com/open?id=1xg6S_bbYtOH8aw4B-HpipI7R9rOF_fvX), Yuuko Kouzuki
+Ayamine Kei, Chizuru Sakaki, Ebisu Minagi, Gohda Jouji, Homura Manami, Kamiyo Tatsumi, Kashiwagi Haruko, Marimo Jinguuji, Meiya Mitsurugi, Mikoto Yoroi, Munakata Misae, Nao Akagi, Paul Radhabinod, [Rin Nanase](https://drive.google.com/open?id=1VZ7jQvokFKzxfHnBE1CTg77eUNHVLryE), Ruitare Destroyer-Class, Sanada Saki, Sumika Kagami, [Suzumiya Haruka](https://drive.google.com/open?id=1QEHOoiS_CZmm7jolsFbn5_EVdHhHm-Fk), Tae Tsukiji, Takeru Shirogane, Tamase Miki, Tomoe Yukino, [Tsukuyomi Mana](https://drive.google.com/open?id=1y60_g1z_apjq6MzVyz1xr7dNBMvFzF10), [Yashiro Kasumi](https://drive.google.com/open?id=1hZTsthNaHsJ-7RHNXN_HL5YAg4xGIxri), [Yokohama TSF Guard 3](https://drive.google.com/open?id=1BiLD0erW9SAJDX2GxWaC_2SKMUzw0RNU), [Yuuhi Koubuin](https://drive.google.com/open?id=1xg6S_bbYtOH8aw4B-HpipI7R9rOF_fvX), [Yuuko Kouzuki](https://drive.google.com/open?id=1NkiIYMu5QUXaoQnc1t6l71e8gWCZB3I8)
 
 ![Muv-Luv series preview](https://i.postimg.cc/66bVBxM7/Muv-Luv.png)
 
 ## Mystic Messenger
 **There is 1 character in this series:**
 
-Jumin
+[Han Jumin](https://drive.google.com/open?id=1EKryiqi8XoTckHZYcUwfm7Rr5QBW2xwx)
 
 ![MysM series preview](https://i.imgur.com/hlJuZzU.png)
 
@@ -342,14 +342,14 @@ Ayase Ayana, Kamifu, Kirini Erisa, Tenkawa Yuria, Tougi Ryousuke
 ## Rance
 **There are 3 characters in this series:**
 
-Kenshin, Rance, Shizuka
+[Kenshin](https://drive.google.com/open?id=1_Z1On9Gl8PzpgfQlTP_z8L6jql0kkDdi), [Rance](https://drive.google.com/open?id=1t_kKv1ZEa_TwJ2DrmmRIiIgimxfSAxrv), [Shizuka](https://drive.google.com/open?id=1DClFIGoRxBZAH09nf2gL8coFcxtz7grN)
 
 ![Rance series preview](https://i.imgur.com/PrsJ6yM.png)
 
 ## Re:Zero -Death or Kiss-
 **There is 1 character in this series:**
 
-Felix Argyle
+[Felix Argyle](https://drive.google.com/open?id=115a6ruw1ICqaojndMD7DBBNYdv9BTrTP)
 
 ![Re:Zero series preview](https://i.imgur.com/qcpT5kg.png)
 
