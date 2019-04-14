@@ -152,7 +152,7 @@ Abigail Williams, Altera, Amakusa Shirou, Artoria Pendragon, Artoria Pendragon A
 ### Fate/Stay Night
 **There are 5 characters in this series:**
 
-Gilgamesh, Illyasviel von Einzbern, Kid Gil, Medusa, Rin Tohsaka
+[Gilgamesh](https://drive.google.com/open?id=18M1f5QPECqfvA3v7PSd-KtVodCouD6g0), [Illyasviel von Einzbern](https://drive.google.com/open?id=1cElbzwS391P4nONvmgPEqgrHAgwi6gB0), [Kid Gil](https://drive.google.com/open?id=1X22fn4w0C25lfFsumuZfdu9sPS4YGGFw), [Medusa](https://drive.google.com/open?id=1Uu4-oAet0LnRQhLoBJIgB3iaDH0Y2FEP), [Rin Tohsaka](https://drive.google.com/open?id=14pz1TuEzxL8ZtVuOoiW1TAbUA5A_qWYp)
 
 ![Fate/Stay Night series preview](https://i.postimg.cc/pV0bPMfB/Mystery-Online-da-TJWh8f8x.png)
 
@@ -251,7 +251,7 @@ Homura Akemi, Kyouko Sakura (MS), Kyouko Sakura (casual), Kyouko Sakura (seifuku
 ### Mahoutsukai no Yoru
 **There are 7 characters in this series:**
 
-Aozaki Aoko, Aozaki Touko, Kumari Kojika, Lugh Beowulf, May Riddell Achelot, Peko, Ritsuka Suse
+[Aozaki Aoko](https://drive.google.com/open?id=1pUjPMYQjscvrbo5QvMaX1myditVx-l1l), [Aozaki Touko](https://drive.google.com/open?id=1CvIDuqFh-dH7Ng0L8pV36HcJhaMixkUo), [Kumari Kojika](https://drive.google.com/open?id=1YO2TQd0BFKyffD_RPIdoJlKUiJOcnVO3), [Lugh Beowulf](https://drive.google.com/open?id=1oYIByIzN7n53HihCGglo5xzxZURPbjSc), [May Riddell Achelot](https://drive.google.com/open?id=1jRZgqMK3BDkjcRzn0D6ZSXkZFv-si3e1), [Robin](), [Ritsuka Suse](https://drive.google.com/open?id=1Bs3h9dIeO9uVd8SYvvOA_GKXYmgvRzxm)
 
 ![Mahoyo series preview](https://i.imgur.com/Dnpq0Be.png)
 
