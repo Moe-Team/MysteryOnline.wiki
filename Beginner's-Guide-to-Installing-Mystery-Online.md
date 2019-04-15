@@ -47,9 +47,9 @@ You should download them in this order, or else it might create some bugs so be 
 
 Locations are the places in which you're going to discuss and an important part of Mystery Online. These locations can be accessed via **right-click**, then **Location**. Know that each location is the equivalent of a different chatroom and you will not be able to talk to another user, unless you use OOC or PMs. This location contains **sublocations** that you can choose from just under the character preview. It doesn't do much except changing the background, but it means you won't be on the same background as other users if you change sublocation.
 
-Anyway, we have **11 locations** containing a variable amount of sublocations: 
+Anyway, we have **13 locations** containing a variable amount of sublocations: 
 
-**Courtroom** (Ace Attorney), **Danganronpa**, **Doom WAD - 8bitDM**, **Hakuryou** (Muv-Luv), **Hinamizawa** (Higurashi no naku koro ni), **LeMu** (Ever17), **Luna Beach** (Never7), **Morgana's Mansion** (The House in Fata Morgana), **Rokkenjima** (Umineko no naku koro ni), **Shelter** (Remember11) **Verbena** (Shuffle!) and **Shonan** (Tsujidou-san no Jun'ai Road)
+**Chaldea** (FGO), **Courtroom** (Ace Attorney), **Danganronpa**, **Doom WAD - 8bitDM**, **Hakuryou** (Muv-Luv), **Hinamizawa** (Higurashi no naku koro ni), **LeMu** (Ever17), **Luna Beach** (Never7), **Morgana's Mansion** (The House in Fata Morgana), **Rokkenjima** (Umineko no naku koro ni), **Shelter** (Remember11) **Verbena** (Shuffle!) and **Shonan** (Tsujidou-san no Jun'ai Road)
 
 **Location pack:** [here](https://mega.nz/#!e6YzmKra!n2WeJkNMHKk9C2GbGsqri4EhvV0mVmz2SbWd4GZ6gg4)
 
