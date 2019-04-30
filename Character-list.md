@@ -187,7 +187,7 @@ Aizawa Eiichi, Usami Haru, Azai Kanon, Shiratori Mizuha
 ### Higurashi no naku koro ni
 **There are 18 characters in this series:**
 
-Akane Sonozaki, Chie, Hairyun Yaesomuru Jeda, Hanyuu, Mion Sonazaki, Kimiyoshi Natsumi, Okonogi Tetsurou, Oryô Sonozaki, [Ouka Furude](https://drive.google.com/open?id=17dg18CUHYfPcogzuuKgr5TRUPcWKff19), [Rena Ryuugu](https://drive.google.com/open?id=1LbdaVRBQAJPPTWAveRuEii8IpjvDX7ps), Riku Furude, Rina Mamiya, Satoshi Hôjo, Shion Sonozaki, Tamurahime, Akira Tôdo, Tomitake Jirô, Une
+Akane Sonozaki, Chie, Hairyun Yaesomuru Jeda, Hanyuu, Mion Sonazaki, [Natsumi Kimiyoshi](https://drive.google.com/open?id=1hepcpnYQ3TeHAiDUW-EuYJ9y4qxRL7x5), Okonogi Tetsurou, Oryô Sonozaki, [Ouka Furude](https://drive.google.com/open?id=17dg18CUHYfPcogzuuKgr5TRUPcWKff19), [Rena Ryuugu](https://drive.google.com/open?id=1LbdaVRBQAJPPTWAveRuEii8IpjvDX7ps), Riku Furude, Rina Mamiya, Satoshi Hôjo, Shion Sonozaki, Tamurahime, Akira Tôdo, Tomitake Jirô, Une
 
 ![Higurashi no naku koro ni series preview](https://i.postimg.cc/prrDKsLX/Higurashi.png)
 
