@@ -117,7 +117,7 @@ The first category you might find is called "Favorite" and when you try to devel
 ### Euphoria
 **There are 4 characters in this series:**
 
-Hokari Kanae, Natsuki Aoi, Nemu Manaka, Rinne Byakuya
+[Kanae Hokari](https://drive.google.com/open?id=1TZpp7JZQ4r1VnL4DQpiBrvFc80VRDhX-), [Natsuki Aoi](https://drive.google.com/open?id=1GnnGqip3qf-4rIccbhKWmL1WUweDnebG), [Nemu Manaka](https://drive.google.com/open?id=1Micl_L-T7T576YYIJKeQcSQPRtVuP3xN), [Rinne Byakuya](https://drive.google.com/open?id=1DRqaM3sfoI_edAPmoidCbwNbiEHWE79g)
 
 ![Euphoria series preview](https://i.imgur.com/rXNH3JS.png)
 
@@ -286,7 +286,7 @@ Chubby, Nanaka Ranko, Ruru
 ## Muv-Luv
 **There are 13 characters in this series:**
 
-Ayamine Kei, Chizuru Sakaki, Ebisu Minagi, Gohda Jouji, Homura Manami, Kamiyo Tatsumi, Kashiwagi Haruko, Marimo Jinguuji, Meiya Mitsurugi, Mikoto Yoroi, Munakata Misae, Nao Akagi, Paul Radhabinod, [Rin Nanase](https://drive.google.com/open?id=1VZ7jQvokFKzxfHnBE1CTg77eUNHVLryE), Ruitare Destroyer-Class, Sanada Saki, Sumika Kagami, [Suzumiya Haruka](https://drive.google.com/open?id=1QEHOoiS_CZmm7jolsFbn5_EVdHhHm-Fk), Tae Tsukiji, Takeru Shirogane, Tamase Miki, Tomoe Yukino, [Tsukuyomi Mana](https://drive.google.com/open?id=1y60_g1z_apjq6MzVyz1xr7dNBMvFzF10), [Yashiro Kasumi](https://drive.google.com/open?id=1hZTsthNaHsJ-7RHNXN_HL5YAg4xGIxri), [Yokohama TSF Guard 3](https://drive.google.com/open?id=1BiLD0erW9SAJDX2GxWaC_2SKMUzw0RNU), [Yuuhi Koubuin](https://drive.google.com/open?id=1xg6S_bbYtOH8aw4B-HpipI7R9rOF_fvX), [Yuuko Kouzuki](https://drive.google.com/open?id=1NkiIYMu5QUXaoQnc1t6l71e8gWCZB3I8)
+Ayamine Kei, Chizuru Sakaki, Ebisu Minagi, Gohda Jouji, [Homura Manami](https://drive.google.com/open?id=1G1p5QSTPoSXWMv9TcWmgj2wdf_V_rzV7), Kamiyo Tatsumi, Kashiwagi Haruko, Marimo Jinguuji, Meiya Mitsurugi, Mikoto Yoroi, Munakata Misae, Nao Akagi, Paul Radhabinod, [Rin Nanase](https://drive.google.com/open?id=1VZ7jQvokFKzxfHnBE1CTg77eUNHVLryE), Ruitare Destroyer-Class, Sanada Saki, Sumika Kagami, [Suzumiya Haruka](https://drive.google.com/open?id=1QEHOoiS_CZmm7jolsFbn5_EVdHhHm-Fk), Tae Tsukiji, Takeru Shirogane, Tamase Miki, Tomoe Yukino, [Tsukuyomi Mana](https://drive.google.com/open?id=1y60_g1z_apjq6MzVyz1xr7dNBMvFzF10), [Yashiro Kasumi](https://drive.google.com/open?id=1hZTsthNaHsJ-7RHNXN_HL5YAg4xGIxri), [Yokohama TSF Guard 3](https://drive.google.com/open?id=1BiLD0erW9SAJDX2GxWaC_2SKMUzw0RNU), [Yuuhi Koubuin](https://drive.google.com/open?id=1xg6S_bbYtOH8aw4B-HpipI7R9rOF_fvX), [Yuuko Kouzuki](https://drive.google.com/open?id=1NkiIYMu5QUXaoQnc1t6l71e8gWCZB3I8)
 
 ![Muv-Luv series preview](https://i.postimg.cc/66bVBxM7/Muv-Luv.png)
 
