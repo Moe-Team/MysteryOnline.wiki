@@ -131,7 +131,7 @@ The first category you might find is called "Favorite" and when you try to devel
 ### Ever17 -The Out of Infinity-
 **There are 8 characters in this series:**
 
-Coco Yagami, Kid, [Myumyun](https://drive.google.com/open?id=1eYcAwM3c5VETr5PYsJn29CtZunwq8KiK), [Sara Matsunaga](https://drive.google.com/open?id=1iCViL59_T9koTEvpCDSpFRSD6OR8bDFm), [Sora Akanegasaki](https://drive.google.com/open?id=1jFk1IHP-IjeXIfI0mgX0RBkUQp8mLGGc), Takeshi Kuranari, [Tsugumi Komachi](https://drive.google.com/open?id=19a4wHf2aXD40-OcYFbZm563kpDH4Dh_K), [Yubiseiharuka Tanaka](https://drive.google.com/open?id=1HIBXJBwkMwYIsuPjDzs4SdgMXOaFHX5I)
+Coco Yagami, Kid, [Myumyun](https://drive.google.com/open?id=1eYcAwM3c5VETr5PYsJn29CtZunwq8KiK), [Sara Matsunaga](https://drive.google.com/open?id=1iCViL59_T9koTEvpCDSpFRSD6OR8bDFm), [Sora Akanegasaki](https://drive.google.com/open?id=1jFk1IHP-IjeXIfI0mgX0RBkUQp8mLGGc), [Takeshi Kuranari](https://drive.google.com/open?id=1vXkIh61UK4H82uV8RLlJkk7XZVh33ULw), [Tsugumi Komachi](https://drive.google.com/open?id=19a4wHf2aXD40-OcYFbZm563kpDH4Dh_K), [Yubiseiharuka Tanaka](https://drive.google.com/open?id=1HIBXJBwkMwYIsuPjDzs4SdgMXOaFHX5I)
 
 ![Ever17 series preview](https://i.postimg.cc/V6Y9kfyt/Ever17.png)
 
