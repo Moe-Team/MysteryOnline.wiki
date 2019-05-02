@@ -187,7 +187,7 @@ Aizawa Eiichi, Usami Haru, Azai Kanon, Shiratori Mizuha
 ### Higurashi no naku koro ni
 **There are 18 characters in this series:**
 
-Akane Sonozaki, Chie, Hairyun Yaesomuru Jeda, Hanyuu, Mion Sonazaki, [Natsumi Kimiyoshi](https://drive.google.com/open?id=1hepcpnYQ3TeHAiDUW-EuYJ9y4qxRL7x5), Okonogi Tetsurou, Oryô Sonozaki, [Ouka Furude](https://drive.google.com/open?id=17dg18CUHYfPcogzuuKgr5TRUPcWKff19), [Rena Ryuugu](https://drive.google.com/open?id=1LbdaVRBQAJPPTWAveRuEii8IpjvDX7ps), Riku Furude, Rina Mamiya, Satoshi Hôjo, Shion Sonozaki, Tamurahime, Akira Tôdo, Tomitake Jirô, Une
+[Akane Sonozaki](https://drive.google.com/open?id=1Akohgz6sRMSfkHWb8PnvDSWMeveIknty), [Chie Rumiko](https://drive.google.com/open?id=17H1hhBzp3pcQHrYz9BN0a5udLfLQWZ-b), [Hairyun Yaesomuru Jeda](https://drive.google.com/open?id=1L7vXOsECcfWeXDWl1NMVL_Cy12H-l2lw), [Hanyuu](https://drive.google.com/open?id=19oguiy_guj8pJwepkWMeJbDj3yizQUUU), [Mion Sonazaki](https://drive.google.com/open?id=106Hk1buEIVbnAbJwUmQLUXEfyx--ePg6), [Natsumi Kimiyoshi](https://drive.google.com/open?id=1hepcpnYQ3TeHAiDUW-EuYJ9y4qxRL7x5), [Okonogi Tetsurou](https://drive.google.com/open?id=1qPrQTo4zSX8Ju3ORm6iwh9BdgVMrkuEg), [Oryô Sonozaki](https://drive.google.com/open?id=1WQlc01SSTwk3azYxJWYoSm4N14543n4e), [Ouka Furude](https://drive.google.com/open?id=17dg18CUHYfPcogzuuKgr5TRUPcWKff19), [Rena Ryuugu](https://drive.google.com/open?id=1LbdaVRBQAJPPTWAveRuEii8IpjvDX7ps), [Riku Furude](https://drive.google.com/open?id=1nY53UIOkDDI2a_tdj5sjFBlzRNDrRsJe), [Rina Mamiya](https://drive.google.com/open?id=1V2Hs9Qr0PnH7F_NmNcUy8h-kiVlpc99x), [Satoshi Hôjo](https://drive.google.com/open?id=15RXsr-NOkwXu9o5EOAMYTGZflD617BMy), [Shion Sonozaki](https://drive.google.com/open?id=1RbPqEqfEF-A1sZVi57HLTQaGwIpypUZA), [Tamurahime](https://drive.google.com/open?id=1TVhVbKBkc7h7L7ntE_JbW4zkhaBlORMa), [Akira Tôdo](https://drive.google.com/open?id=1RVXkF4qk0XPGThJ_goGTWwcxZujrCO7Z), [Tomitake Jirô](https://drive.google.com/open?id=1Sx7KgpCTGzhFz_Lnj9K40zcH16UlG70l), [Une](https://drive.google.com/open?id=1hWE3QuZJrXjfhlo4Q_CWN7pO9uaZFeOO)
 
 ![Higurashi no naku koro ni series preview](https://i.postimg.cc/prrDKsLX/Higurashi.png)
 
@@ -215,7 +215,7 @@ Reiji Tokisaka
 ### Katawa Shoujo
 **There are 2 characters in this series:**
 
-Lilly Satou, Miki Miura
+[Lilly Satou](https://drive.google.com/open?id=1BZUbJk1lhr6pHlfP-VcYAiU49TSFcL7y), [Miki Miura](https://drive.google.com/open?id=18LFhydGU6H7hk-6UEhoKILGEDJHNHJzG)
 
 ![Katawa Shoujo series preview](https://i.imgur.com/C0NATcJ.png)
 
