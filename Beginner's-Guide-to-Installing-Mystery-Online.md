@@ -16,13 +16,13 @@ Before we start, you might want to install an extraction program such as Winrar 
 
 The build is the base program, with this you can run the program pretty easily, with a limited access to characters and locations but it's not so bad.
 
-**Windows Build(4/8/2019):** [here](https://mega.nz/#!mnIQyCjb!kNzdb2BcMp-KUBnwPbfrgnVIN_abAISa2S6GLLLrawg)
+**Windows Build(5/14/2019):** [here](https://mega.nz/#!W3ZXDKBY!1lbf21p481YbPdhyWNReiwPbUIxM-Jw3pM6SeuRbOeo)
 
 Now that you downloaded the link, you will get a file called Win-MysteryOnline(.rar)
 You can put it anywhere on your PC. Right-click on the file and click on "Extract here" to extract the folder Mystery Online.
 Now you can double click on Launcher.exe and it'll start up (it might take some time so be patient, it'll be faster the more you use it)
 
-If having trouble witht he Windows build, try the **Universal Build(4/8/2019):** [here](https://mega.nz/#!nrAQhaBD!Bp71pclZ5Bs-6gMtv3QkSS_p7sWD2ZUfLnccjN-Mu0E)
+If having trouble witht he Windows build, try the **Universal Build(5/14/2019):** [here](https://mega.nz/#!PqAF2IiJ!FRBpLoqCY_7mw0XGSZRygAOo1PdkReod-RgXqmRqX_U)
 
 # Second step: installing the assets
 
