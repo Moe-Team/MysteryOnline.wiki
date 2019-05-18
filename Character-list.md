@@ -258,7 +258,7 @@ Doggo people, Kurome Ankokuboshi, Uzume Tennouboshi
 ### Maji de Watashi ni Koi Shinasai!! / Majikoi
 **There are 24 characters in this series:**
 
-[Benkei Musashibou](https://drive.google.com/open?id=1x0ravUpK3GMyuWpsTsfTrIfbBvHt3kN6), Black MJ, Caracal Gates, Gakuto Shimazu, Ishida Saburou, Jun Inoue, Kagekiyo Naoe, Kawakami Kazuko, Kawakami Momoyo, Kiriyama Koi, Kiriyama Marple, Fushikawa, Kokoro, Cookie, Kuki Hideo, Kuki Monshiro, Kuki Tsubone, Kyougoku Hikoichi, Lin Chong, Margit Eberbach, Ryuuzouji Takamasa, Seiso Hazakura, [Shi Wengong](https://drive.google.com/open?id=1i2ybpCSUQI54H107ppOVFXjdQ_bxNjCH), Shimazu Reiko, Stacy Connor, Takae Tachibana, Touma Aoi, Umeko Kojima, [Urura](https://drive.google.com/open?id=16nGITb5UCyJTMo8w6DeUlcGq02AnjYfk)
+[Benkei Musashibou](https://drive.google.com/open?id=1x0ravUpK3GMyuWpsTsfTrIfbBvHt3kN6), Black MJ, Caracal Gates, Gakuto Shimazu, Ishida Saburou, Jun Inoue, Kagekiyo Naoe, [Kawakami Kazuko](https://drive.google.com/open?id=1B5EmEBiv-s_LXUd8ZoRtc1b0oWLp6I9s), [Kawakami Momoyo](https://drive.google.com/open?id=1taDNB07MAeq9PNOkWoO_JBK-4dyG9IS3), Kiriyama Koi, Kiriyama Marple, Fushikawa, Kokoro, Cookie, Kuki Hideo, Kuki Monshiro, Kuki Tsubone, Kyougoku Hikoichi, Lin Chong, Margit Eberbach, Ryuuzouji Takamasa, Seiso Hazakura, [Shi Wengong](https://drive.google.com/open?id=1i2ybpCSUQI54H107ppOVFXjdQ_bxNjCH), Shimazu Reiko, Stacy Connor, Takae Tachibana, Touma Aoi, Umeko Kojima, [Urura](https://drive.google.com/open?id=16nGITb5UCyJTMo8w6DeUlcGq02AnjYfk)
 
 ![Majikoi series preview](https://i.postimg.cc/HsJwxvN6/Maji-de-Watashi-ni.png)
 
