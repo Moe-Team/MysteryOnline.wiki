@@ -208,7 +208,7 @@ Doggo people, Kurome Ankokuboshi, Uzume Tennouboshi
 ### Kara no Shoujo
 **There is 1 character in this series:**
 
-Reiji Tokisaka
+[Reiji Tokisaka](https://drive.google.com/open?id=1QeBVmDjn2AZkDRHyEww4BTGLzonJF16b)
 
 ![Kara no Shoujo series preview](https://i.imgur.com/SU77aIs.png)
 
@@ -222,7 +222,7 @@ Reiji Tokisaka
 ### Kokoro Kokonoe
 **There are 4 characters in this series:**
 
-Itsumi Ichinose, Kokoro Kokonoe, Masato Masagawa, Teacher Rawmeat
+[Itsumi Ichinose](https://drive.google.com/open?id=1DWrfSHq1D1uDyPuBu1BUtMd-z5bcA7kS), [Kokoro Kokonoe](https://drive.google.com/open?id=1bO2pP6TAY7yRFO-Lk1ir2Hs2ckIUf7gX), [Masato Masagawa](https://drive.google.com/open?id=1BAi2UM_pNPEJ356zEPOPaRwjd24nMdxf), [Teacher Rawmeat](https://drive.google.com/open?id=1HrBxQPkrDjcfbGvYgGJ3qB02-1pzuyMF)
 
 ![Kokoro Kokonoe series preview](https://i.postimg.cc/gJDDVwy4/Kokonoe-Kokoro.png)
 
@@ -244,7 +244,7 @@ Itsumi Ichinose, Kokoro Kokonoe, Masato Masagawa, Teacher Rawmeat
 
 **There are 6 characters in this series:**
 
-Homura Akemi, Kyouko Sakura (MS), Kyouko Sakura (casual), Kyouko Sakura (seifuku), Mami Tomoe (MS), Mami Tomoe (seifuku)
+[Homura Akemi](https://drive.google.com/open?id=1w8RrI1G3dElEXVVWfZQ7A6r4Bd6qE8qQ), [Kyouko Sakura (MS)](https://drive.google.com/open?id=1NHsui8_V5Q9ntm9o5ak8L9lLsUZk45QO), [Kyouko Sakura (casual)](https://drive.google.com/open?id=1r5LfR5McA4dgvoDkPEDHp4ZtOu52xoqn), [Kyouko Sakura (seifuku)](https://drive.google.com/open?id=1SCraZWkm-c6WxfR7skNP0riTZKDkTcsX), [Mami Tomoe (MS)](https://drive.google.com/open?id=1un3zg0-OunT5PieVPSo_UUm-KXqydSTF), [Mami Tomoe (seifuku)](https://drive.google.com/open?id=1P8rlBmDEp0HXa56Z9i3HslFeUSDf9WYN)
 
 ![Mahou Shoujo Madoka Magica series preview](https://i.imgur.com/pmNnoMy.png)
 
@@ -265,7 +265,7 @@ Homura Akemi, Kyouko Sakura (MS), Kyouko Sakura (casual), Kyouko Sakura (seifuku
 ## Monster Girl Quest
 **There are 4 characters in this series:**
 
-Alice, Granberia, La Croix, Tamamo
+[Alicefeeze Fatalburn](https://drive.google.com/open?id=1W2ihd1ty0_ufyO4etjzn9II1VllKldfF), [Granberia](https://drive.google.com/open?id=1onypcO1YonEnSnBdfjh9r7nOKeqCUNoB), [La Croix](https://drive.google.com/open?id=1plwo2XCA8bwzZspi7TM4PHEJnT0hi89Z), [Tamamo]()
 
 ![MGQ series preview](https://i.imgur.com/froOuj7.png)
 
