@@ -286,7 +286,7 @@ Chubby, Nanaka Ranko, Ruru
 ## Muv-Luv
 **There are 27 characters in this series:**
 
-[Ayamine Kei](https://drive.google.com/open?id=1-2viHn9km3pIrfvuE06jLif24YDOCdLw), [Chizuru Sakaki](https://drive.google.com/open?id=15upMczjKVMo0PDZLHKQm7SRpQ8I8s22m), Ebisu Minagi, [Gohda Jouji](https://drive.google.com/open?id=11AwqSEWP2g7ZAGOx7HaJmEwGUdKBHVEa), [Homura Manami](https://drive.google.com/open?id=1G1p5QSTPoSXWMv9TcWmgj2wdf_V_rzV7), Kamiyo Tatsumi, Kashiwagi Haruko, Marimo Jinguuji, Meiya Mitsurugi, Mikoto Yoroi, Munakata Misae, Nao Akagi, Paul Radhabinod, [Rin Nanase](https://drive.google.com/open?id=1VZ7jQvokFKzxfHnBE1CTg77eUNHVLryE), Ruitare Destroyer-Class, Sanada Saki, Sumika Kagami, [Suzumiya Haruka](https://drive.google.com/open?id=1QEHOoiS_CZmm7jolsFbn5_EVdHhHm-Fk), Tae Tsukiji, Takeru Shirogane, Tamase Miki, Tomoe Yukino, [Tsukuyomi Mana](https://drive.google.com/open?id=1y60_g1z_apjq6MzVyz1xr7dNBMvFzF10), [Yashiro Kasumi](https://drive.google.com/open?id=1hZTsthNaHsJ-7RHNXN_HL5YAg4xGIxri), [Yokohama TSF Guard 3](https://drive.google.com/open?id=1BiLD0erW9SAJDX2GxWaC_2SKMUzw0RNU), [Yuuhi Koubuin](https://drive.google.com/open?id=1YXNDMkP9QO9om75k0bFhXHOXIPSC7XOw), [Yuuko Kouzuki](https://drive.google.com/open?id=1NkiIYMu5QUXaoQnc1t6l71e8gWCZB3I8)
+[Ayamine Kei](https://drive.google.com/open?id=1-2viHn9km3pIrfvuE06jLif24YDOCdLw), [Chizuru Sakaki](https://drive.google.com/open?id=15upMczjKVMo0PDZLHKQm7SRpQ8I8s22m), [Ebisu Minagi](https://drive.google.com/open?id=1PluXOc4RFQt6yWh3U1Mg-ObZULjMDFOF), [Gohda Jouji](https://drive.google.com/open?id=11AwqSEWP2g7ZAGOx7HaJmEwGUdKBHVEa), [Homura Manami](https://drive.google.com/open?id=1G1p5QSTPoSXWMv9TcWmgj2wdf_V_rzV7), Kamiyo Tatsumi, Kashiwagi Haruko, Marimo Jinguuji, Meiya Mitsurugi, Mikoto Yoroi, Munakata Misae, Nao Akagi, Paul Radhabinod, [Rin Nanase](https://drive.google.com/open?id=1VZ7jQvokFKzxfHnBE1CTg77eUNHVLryE), Ruitare Destroyer-Class, Sanada Saki, Sumika Kagami, [Suzumiya Haruka](https://drive.google.com/open?id=1QEHOoiS_CZmm7jolsFbn5_EVdHhHm-Fk), Tae Tsukiji, Takeru Shirogane, Tamase Miki, Tomoe Yukino, [Tsukuyomi Mana](https://drive.google.com/open?id=1y60_g1z_apjq6MzVyz1xr7dNBMvFzF10), [Yashiro Kasumi](https://drive.google.com/open?id=1hZTsthNaHsJ-7RHNXN_HL5YAg4xGIxri), [Yokohama TSF Guard 3](https://drive.google.com/open?id=1BiLD0erW9SAJDX2GxWaC_2SKMUzw0RNU), [Yuuhi Koubuin](https://drive.google.com/open?id=1YXNDMkP9QO9om75k0bFhXHOXIPSC7XOw), [Yuuko Kouzuki](https://drive.google.com/open?id=1NkiIYMu5QUXaoQnc1t6l71e8gWCZB3I8)
 
 ![Muv-Luv series preview](https://i.postimg.cc/66bVBxM7/Muv-Luv.png)
 
@@ -356,7 +356,7 @@ Ayase Ayana, Kamifu, Kirini Erisa, Tenkawa Yuria, Tougi Ryousuke
 ## Remember11 -The Age of Infinity-
 **There are 9 characters in this series:**
 
-Enomoto Naoya, Inubushi Keiko, Kali Utsumi, Kokoro Fuyukawa, Lin Mayuzumi, Satoru Yukidoh, Yomogi Junichi, Yomogi Seiji, Yuni Kusuda
+[Enomoto Naoya](https://drive.google.com/open?id=1aHH-phoDjNoMaB1TL_23feu7PST8iv6W), [Inubushi Keiko](https://drive.google.com/open?id=1T4E_h1_3oTMeV8WgriK_qVAoukMDYlw5), [Kali Utsumi](https://drive.google.com/open?id=1eroOHOB1--9oJcxgiRwJpc0lir532lKt), [Kokoro Fuyukawa](https://drive.google.com/open?id=1gIt3CX_5sBUp4iEzohjvZ24LWVMGzeLK), [Lin Mayuzumi](https://drive.google.com/open?id=11nkbecRx02Ko7JABkQ3RL_j9ZktSVL__), [Satoru Yukidoh](https://drive.google.com/open?id=1bmQe7NIfGMh3jwddxzsuFK8IkGrzC3Tr), [Yomogi Junichi](https://drive.google.com/open?id=1QuFeqgpv_avTEiZgNCtyaETri2yHzFRW), [Yomogi Seiji](https://drive.google.com/open?id=1Cvvqd93FWDSXB2QVklk5hgxROpDiuvs-), [Yuni Kusuda](https://drive.google.com/open?id=11vsaFzJyVqOc-0vu9K3no5Jpc1od8MUx)
 
 ![R11 series preview](https://i.postimg.cc/ryv6DCHd/Mystery-Online-Slv-NJJA6bx.png)
 
@@ -370,7 +370,7 @@ Akane Senri, Chibimoth, Inoue Akira, Kotori Kanbe, Nishikujou Touka, Shizuru Nak
 ## Rick & Morty: Pocket Mortys
 **There is 1 character in this series:**
 
-Rick
+[Rick](https://drive.google.com/open?id=1OPZiz9vEGhTv83RwT6_dbTkVquj_b25R)
 
 ![R&M series preview](https://i.imgur.com/NGVaF0k.png)
 
