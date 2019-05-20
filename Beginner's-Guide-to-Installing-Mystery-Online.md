@@ -59,7 +59,7 @@ You should download them in this order, or else it might create some bugs so be 
 
 Mystery Online is quite the heavy program now that we've added all this, don't you agree? That's for this reason we tried to save some space with the songs. In fact, you only need a text file, great isn't it? 
 
-**Latest music list:** [here](https://cdn.discordapp.com/attachments/375740291140943873/566064325492736000/musiclist.txt)
+**Latest music list:** [here](https://cdn.discordapp.com/attachments/375740291140943873/579829981870555156/musiclist.txt)
 
 Just paste it in your Mystery Online folder and replace the previous one and you're good to go! If you're asked to overwrite, then please do.
 
