@@ -489,7 +489,7 @@ Teruteru's Mom by [Dangan Requests](https://danganrequests.tumblr.com/) **/** Be
 
 Danganronpa Rebirth characters by **Miwa**
 
-Koshiki Miyuki by [TakafumiSakagami](https://www.deviantart.com/takafumisakagami/art/Koshiki-Miyuki-Sprite-690426608)
+Koshiki Miyuki and Mutsumi Suginami by [TakafumiSakagami](https://www.deviantart.com/takafumisakagami)
 
 Black Battler, Chéri Grand Bois Ludenberg, Young Rosa, Young Genji, Barbel, Leslie Hall, Junichi Yomogi, NATSUHI, World Eater George by **Aecheritt**
 
