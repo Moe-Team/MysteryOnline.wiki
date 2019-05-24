@@ -499,6 +499,6 @@ Rato by **Maru**
 
 **Red Herring** by **Rat**
 
-Several edits, like Mion's fansprites (not Wyn-Mion), Shannon merge sprites, Lambdadelta with huge boobs, Magical Chef Gohda by **M-anon**
+Several edits, like Mion's fansprites (base sprites were made by TheGuraGuraMan/TheGoldenSmurf), Shannon merge sprites, Lambdadelta with huge boobs, Magical Chef Gohda by **M-anon**
 
 If there is more please tell the Devs to add the credits where it's due.
