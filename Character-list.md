@@ -461,7 +461,7 @@ Aketashi Yui, Azusa Inui, Ganaha You, Ayumi Houjou, Jitou Hirato, Katase Kochou,
 ## Tsukihime
 **There are 5 characters in this series:**
 
-Arcueid Brunestud, Ciel, Kohaku, Len, Tohno Shiki
+Arcueid Brunestud, Ciel, Kohaku, [Len](https://drive.google.com/open?id=1621m21uwuUQ2ZfyBolEvNcQ8FotcbwK5), Tohno Shiki
 
 ![Tsukihime series preview](https://i.imgur.com/QHBzHPK.png)
 
