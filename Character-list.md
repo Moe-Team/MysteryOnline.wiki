@@ -363,7 +363,7 @@ Ayase Ayana, Kamifu, Kirini Erisa, Tenkawa Yuria, Tougi Ryousuke
 ## Rewrite
 **There are 6 characters in this series:**
 
-Akane Senri, Chibimoth, Inoue Akira, Kotori Kanbe, Nishikujou Touka, Shizuru Nakatsu
+[Akane Senri](https://drive.google.com/open?id=1NrZ77jsJ1nk2FC1xBvWUteo8T6k_rcZg), [Chibimoth](https://drive.google.com/open?id=13kCVQFfW1J9xnjTuLRp1wFjJypM--XSc), [Inoue Akira](https://drive.google.com/open?id=1cbNC3e40K7EraO_7GgsIwecEmJuQF4jh), [Kotori Kanbe](https://drive.google.com/open?id=19C90J27svoba3MwmExuuePYuPnZze0dk), [Nishikujou Touka](https://drive.google.com/open?id=1DxKWZNM_HDukEzis35CsrtV05_J4AQG5), [Shizuru Nakatsu](https://drive.google.com/open?id=1lb5Dxxbi9pABPQMzY82zo5Qqt1MMbxmJ)
 
 ![Rewrite series preview](https://i.postimg.cc/NjcW4GBB/Mystery-Online-vj-Hyp-T77kl.png)
 
