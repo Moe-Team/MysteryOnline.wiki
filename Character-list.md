@@ -215,7 +215,7 @@ Doggo people, Kurome Ankokuboshi, Uzume Tennouboshi
 ### Katawa Shoujo
 **There are 2 characters in this series:**
 
-[Lilly Satou](https://drive.google.com/open?id=1BZUbJk1lhr6pHlfP-VcYAiU49TSFcL7y), [Miki Miura](https://drive.google.com/open?id=18LFhydGU6H7hk-6UEhoKILGEDJHNHJzG)
+[Lilly Satou](https://drive.google.com/open?id=1BZUbJk1lhr6pHlfP-VcYAiU49TSFcL7y), [Miki Miura](https://drive.google.com/open?id=1GRFt7djs0GoDM4V9yoq3kcJqPuxNj_I5)
 
 ![Katawa Shoujo series preview](https://i.imgur.com/C0NATcJ.png)
 
