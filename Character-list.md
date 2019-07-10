@@ -26,7 +26,7 @@ This page relates all the characters actually available on Mystery Online. It mi
 **Number of monsters/humanoids:** TBC
 
 
-This list corresponds to the latest pack: Character pack - Bancho's Birthday Edition (11/04/2019)
+This list corresponds to the pack: Character pack - Bancho's Birthday Edition (11/04/2019)
 
 # Character list
 
