@@ -39,6 +39,10 @@ Here are the links of the files:
 
 **Character pack - Bancho's Birthday Edition** (11/04/2019)**(included in the latest complete pack)**: [here](https://mega.nz/#!4VMyUSpS!DzokCLROFLmVltZkkAn_NACe_Coiwym_ZVpObmSyCi0) {/!\ Before applying this pack, please download this [.bat](https://cdn.discordapp.com/attachments/431463843185819648/565988158630527002/Remover.bat) and run it inside the character folder, it is very important!}
 
+**Character pack - Mainstream Edition** (10/07/2019): [here](https://mega.nz/#!AY8Q1aRD!OqnHDR1dxLpSlPyoO_OvDnPLykE-Gp4aLXr5BtxstUQ)
+{/!\ Before applying this pack, please delete the character "Beatrice the Elder" from your character folder}
+
+
 
 You should download them in this order, or else it might create some bugs so be careful. After you have downloaded this, you can put it in your character folder (which is in your Mystery Online folder) and extract it in the same manner as the build.
 
