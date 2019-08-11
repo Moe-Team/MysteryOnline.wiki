@@ -384,7 +384,7 @@ Ena Tsubakiyama, Jun Moribe, Kazami Tachibana, Mashiro Toba, Natsuhiko Miyoko, N
 ## Rose Guns Days
 **There are 2 character in this series:**
 
-[Maiougi Stella](https://drive.google.com/open?id=1tafl3YFqK1zjQk7Ne_awl9fIUO7u1A0M) ,[Meryl Tanashi](https://drive.google.com/open?id=1IBij8D_ne0lf1znZs4_RBQggZGtm8hl4)
+[Maiougi Stella](https://drive.google.com/open?id=1tafl3YFqK1zjQk7Ne_awl9fIUO7u1A0M), [Meryl Tanashi](https://drive.google.com/open?id=1IBij8D_ne0lf1znZs4_RBQggZGtm8hl4)
 
 ![RGD series preview](https://i.postimg.cc/FKP8NjcH/Mystery-Online-YHZt-QYWCu-D.png)
 
