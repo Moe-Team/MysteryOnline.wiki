@@ -321,7 +321,7 @@ Ayase Ayana, Kamifu, Kirini Erisa, Tenkawa Yuria, Tougi Ryousuke
 ## OC
 **There are 8 characters in this series:**
 
-[553 / Whit-Kit](https://drive.google.com/open?id=1t4YIOAQ4U1wKLVdiBAfU6WEgojPEUzUX), [Barbel](https://drive.google.com/open?id=13E-0ALJIMHxjxClX98Xh6s9G980PruM9), Leslie Hall, Narrator, Rato, Red Herring, Slayn, Wynry Mion 
+[553 / Whit-Kit](https://drive.google.com/open?id=1y6A2H5Qp9esvcgwUyDSdGPeFrOzMQ0wr), [Barbel](https://drive.google.com/open?id=13E-0ALJIMHxjxClX98Xh6s9G980PruM9), Leslie Hall, Narrator, Rato, Red Herring, Slayn, Wynry Mion 
 
 ![OC series preview](https://i.postimg.cc/J00FstN5/Mystery-Online-o-Ql-JD12f-En.png)
 
@@ -342,7 +342,7 @@ Ayase Ayana, Kamifu, Kirini Erisa, Tenkawa Yuria, Tougi Ryousuke
 ## Rance
 **There are 3 characters in this series:**
 
-[Kenshin](https://drive.google.com/open?id=1_Z1On9Gl8PzpgfQlTP_z8L6jql0kkDdi), [Rance](https://drive.google.com/open?id=1t_kKv1ZEa_TwJ2DrmmRIiIgimxfSAxrv), [Shizuka](https://drive.google.com/open?id=1DClFIGoRxBZAH09nf2gL8coFcxtz7grN)
+[Kenshin Uesugi](https://drive.google.com/open?id=1PWsQzoSWnS5rYV21lb_rUT1qH2f6aVNn), [Shizuka Masou](https://drive.google.com/open?id=1gzou-O08MQ4iTeJWWUqvkIW49JMusZ6r)
 
 ![Rance series preview](https://i.imgur.com/PrsJ6yM.png)
 
@@ -384,7 +384,7 @@ Ena Tsubakiyama, Jun Moribe, Kazami Tachibana, Mashiro Toba, Natsuhiko Miyoko, N
 ## Rose Guns Days
 **There are 2 character in this series:**
 
-[Meryl](https://drive.google.com/open?id=1havfqWX-ezhBTKi135qnEXokNZdgO4zN), [Stella](https://drive.google.com/open?id=1BVu9JzE9Gg5h2_EA69VMrU5goQ3VT3_M)
+[Maiougi Stella](https://drive.google.com/open?id=1tafl3YFqK1zjQk7Ne_awl9fIUO7u1A0M) ,[Meryl Tanashi](https://drive.google.com/open?id=1IBij8D_ne0lf1znZs4_RBQggZGtm8hl4)
 
 ![RGD series preview](https://i.postimg.cc/FKP8NjcH/Mystery-Online-YHZt-QYWCu-D.png)
 
