@@ -433,7 +433,7 @@ Amane Suou, Asako Kusakabe, Captain Agness Garrett, Chiara Farrell, Chizuru Tach
 ## The House in Fata Morgana
 **There are 15 characters in this series:**
 
-Barnier, Ceren, Gratien, Imeon, Jacopo Bearzatti, Javi, Maria Campanella, Mell, Michel, Nellie, Odilon, Pauline, White-Haired Girl, The Merchant
+Barnier, Ceren, Gratien, Imeon, Jacopo Bearzatti, Javi, Maria Campanella, Mell, Michel, Nellie, Odilon, [Pauline Asama](https://drive.google.com/open?id=1ULJsntbb4drTV9b9prGIcJj10L7mZbO_), White-Haired Girl, [The Merchant](https://drive.google.com/open?id=1J2Z2H4bwMLv1EjOjl65bKTIZXXq0TP6E)
 
 ![Fat Morgan series preview](https://i.imgur.com/kFcu6d3.png)
 
