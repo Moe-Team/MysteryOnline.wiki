@@ -501,6 +501,6 @@ Rato by **Maru**
 
 Several edits, like Mion's fansprites (base sprites were made by TheGuraGuraMan/TheGoldenSmurf), Shannon merge sprites, Lambdadelta with huge boobs, Magical Chef Gohda, Bernkastel nudes and merge, Beatrice nudes and merge, Erika nudes, etc by **M-anon**
 
-A bunch of Shuffle edits by Rena etc etc (just type what you wanna type)
+A bunch of Shuffle! and maid Rena sprites, were rendered/fixed/edited by Rena
 
 If there is more please tell the Devs to add the credits where it's due.
