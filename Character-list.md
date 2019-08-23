@@ -475,7 +475,7 @@ Arcueid Brunestud, Ciel, Kohaku, [Len](https://drive.google.com/open?id=1621m21u
 ## Umineko OC
 **There are 8 characters in this series:**
 
-Black Battler, Homurakastel, Lambdadoka, Maid Rena, NATSUHI, World Eater George, Young Genji, Young Rosa
+Black Battler, Homurakastel, Lambdadoka, Maid Rena, [NATSUHI](https://drive.google.com/open?id=1iRXJhbDI3QmjH7gOxPP5A4sgQUXHH2k4), World Eater George, Young Genji, Young Rosa
 
 ![Umineko OC series preview](https://i.postimg.cc/MTd7cCxF/Umineko-OC.png)
 
