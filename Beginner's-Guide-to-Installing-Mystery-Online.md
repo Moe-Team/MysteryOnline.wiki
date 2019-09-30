@@ -42,7 +42,7 @@ Here are the links of the files:
 **Character pack - Mainstream Edition** (10/07/2019): [here](https://mega.nz/#!AY8Q1aRD!OqnHDR1dxLpSlPyoO_OvDnPLykE-Gp4aLXr5BtxstUQ)
 {/!\ Before applying this pack, please delete the character "Beatrice the Elder" from your character folder}
 
-
+**Character pack - Ciconia soon Edition** (30/09/2019): [here](https://mega.nz/#!lBtlkQYa!8i_Kp--aSNlneWQyuEHgEEE4maTBKx1hjFns0hv5Slc)
 
 You should download them in this order, or else it might create some bugs so be careful. After you have downloaded this, you can put it in your character folder (which is in your Mystery Online folder) and extract it in the same manner as the build.
 
