@@ -34,7 +34,7 @@ You will have to download a file and paste it in the Mystery Online folder.
 You can find a list of available characters [here](https://github.com/Moe-Team/MysteryOnline/wiki/Character-list).
 Here are the links of the files:
 
-**All the characters** (13/04/2019): [here](https://mega.nz/#!eqIXxa7T!RPV8sCOdkfgoCElX-_DScm9cV0FpAfUWGM9--nQpAFs)
+**All the characters** (Complete Pack - 13/04/2019): [here](https://mega.nz/#!eqIXxa7T!RPV8sCOdkfgoCElX-_DScm9cV0FpAfUWGM9--nQpAFs)
 
 
 **Character pack - Bancho's Birthday Edition** (11/04/2019)**(included in the latest complete pack)**: [here](https://mega.nz/#!4VMyUSpS!DzokCLROFLmVltZkkAn_NACe_Coiwym_ZVpObmSyCi0) {/!\ Before applying this pack, please download this [.bat](https://cdn.discordapp.com/attachments/431463843185819648/565988158630527002/Remover.bat) and run it inside the character folder, it is very important!}
