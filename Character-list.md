@@ -173,7 +173,7 @@ Ordana Oki, Rald Schwarz
 ### G-Senjou no Maou / The Devil on the G-String
 **There are 4 characters in this series:**
 
-Aizawa Eiichi, Usami Haru, Azai Kanon, Shiratori Mizuha
+[Aizawa Eiichi](https://drive.google.com/open?id=1ExV60NRrsWOrNoV0hI8yJgnufRWYvIF7), [Usami Haru](https://drive.google.com/open?id=1Kae_bsIwEQeJ-fVKx9RXf2uJRNWhhtoP), [Azai Kanon](https://drive.google.com/open?id=1DGFviEwWq91Rt4zZr1Cpe_ksjHg3Yo0p), [Shiratori Mizuha](https://drive.google.com/open?id=1Ho_9rnqtE0J2YxiXSPZbTQ9rYASNTKq8)
 
 ![G-Senjou no Maou series preview](https://i.imgur.com/VHiIIwo.png)
 
