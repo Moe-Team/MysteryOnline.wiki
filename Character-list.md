@@ -314,7 +314,7 @@ Chubby, Nanaka Ranko, Ruru
 ## Noblesse Oblige
 **There are 5 characters in this series:**
 
-Ayase Ayana, Kamifu, Kirini Erisa, Tenkawa Yuria, Tougi Ryousuke
+[Ayase Ayana](https://drive.google.com/open?id=1QxvCwl6jdu04M4m5CJLD6Bkqtlgf2Njo), [Kamifu](https://drive.google.com/open?id=1oq0bqCHlfVsPNXllac3gnb_WRl3p8YMw), [Kirino Erisa](https://drive.google.com/open?id=1ImkYSZNVe9F6QesmXVAlbSOQ-LroRVyc), [Tenkawa Yuria](https://drive.google.com/open?id=1uaJH0QYU-_jtO7b4LJ1Uli34KC5M2LhV), [Tougi Ryousuke](https://drive.google.com/open?id=1yXfkAdySO-VwYi0DbDIEgqMviwm5ulqh)
 
 ![Noblesse Oblige series preview](https://i.imgur.com/18Qv9GZ.png)
 
