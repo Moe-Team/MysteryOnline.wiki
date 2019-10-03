@@ -159,7 +159,7 @@ Abigail Williams, Altera, Amakusa Shirou, Artoria Pendragon, Artoria Pendragon A
 ### Full Service
 **There are 2 characters in this series:**
 
-Ordana Oki, Rald Schwarz
+[Ordana Oki](https://drive.google.com/open?id=1hE7Mj4aqc9jnQ_T2f6dCJ9YdlYsrtkMH), [Rald Schwarz](https://drive.google.com/open?id=1EyBqmObIya4PQpHsowWerek7pfqtYUfc)
 
 ![Full Service series preview](https://i.imgur.com/95yRLzo.png)
 
