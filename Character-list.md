@@ -279,7 +279,7 @@ Abigail Williams, Altera, Amakusa Shirou, Artoria Pendragon, Artoria Pendragon A
 ## Motto! Debutopia
 **There are 4 characters in this series:**
 
-Chubby, Nanaka Ranko, Ruru
+[Chubby](https://drive.google.com/open?id=1GuxyWp2BAOzGcyS104dFqDwvICynrDmM), [Nanaka](https://drive.google.com/open?id=19STc_J7XA5uOMSvS-fN2U8eNbZ2XAfQ7), [Ranko](https://drive.google.com/open?id=1rKun9PDMFTChASKDA3RE1MOuo2HnPZQu), [Ruru](https://drive.google.com/open?id=1omxr1skGfHoQBaTFux0Ytq0y0TYDyXo9)
 
 ![Motto! Debutopia series preview](https://i.imgur.com/Z2Ew8RX.png)
 
