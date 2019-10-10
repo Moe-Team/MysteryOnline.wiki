@@ -447,7 +447,7 @@ Barnier, Ceren, Gratien, Imeon, Jacopo Bearzatti, Javi, Maria Campanella, Mell, 
 ## Tsui no Sora
 **There are 9 characters in this series:**
 
-Ayana Otonashi, Ayumi Mizuo, Kiyoshi Yokoyama, Kotomi Wakatsuki, Mahou Shoujo Riruru, Takuji Mamiyan, Yasuko Yokoyama, Yukito Minakami, [Zakuro Takashima](https://drive.google.com/open?id=1Mq0-yl5KJhae3lyXiGJnWVFSdXb-iDuK)
+[Ayana Otonashi](https://drive.google.com/open?id=1Q7FA1srgZiO74bVN0N9XeZoZa9jWs9nS), [Ayumi Mizuo](https://drive.google.com/open?id=1BwVGlUO9XSRki24Q3P5ZVoFwdaMeiAj8), [Kiyoshi Yokoyama](https://drive.google.com/open?id=1jkcSi-FVn4O0QMoy7ZL4J9droeM5kPw3), [Kotomi Wakatsuki](https://drive.google.com/open?id=1QIe5dwszK7hK9-XEl4l87yHbImw1ixDq), [Mahou Shoujo Riruru](https://drive.google.com/open?id=1_d0YHjuvK0nH6meIbZKQtiT-mKOERNmh), [Takuji Mamiya](https://drive.google.com/open?id=1Hzzg7xvFsIe2v1gaUC4HH-5-VLFc-Dvd), [Yasuko Yokoyama](https://drive.google.com/open?id=1L0JB3u9JKqOkT9xG1kZCYx1MtQFcA6Tu), [Yukito Minakami](https://drive.google.com/open?id=15uBS_Z2fDDgFlmmPHRnvBJ69VlCa6EUy), [Zakuro Takashima](https://drive.google.com/open?id=1Mq0-yl5KJhae3lyXiGJnWVFSdXb-iDuK)
 
 ![Tsui no Sora series preview](https://i.imgur.com/FVqktAp.png)
 
