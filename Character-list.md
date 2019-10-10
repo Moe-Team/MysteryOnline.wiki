@@ -377,7 +377,7 @@ Abigail Williams, Altera, Amakusa Shirou, Artoria Pendragon, Artoria Pendragon A
 ## Root Double -Before Crime * After Days-
 **There are 13 characters in this series:**
 
-Ena Tsubakiyama, Jun Moribe, Kazami Tachibana, Mashiro Toba, Natsuhiko Miyoko, Natsuhiko Tenkawa, Rescue Squad, Sannomiya Louise Yui, Subject N, Ukita Kenji, Wataru Kasasagi, Watase Kasasagi, Yuuri Kotono
+[Ena Tsubakiyama](https://drive.google.com/open?id=15-BfHewZW_8cycXgVUD7VvMJC9q4Q3Xd), [Jun Moribe](https://drive.google.com/open?id=1vd8jfEGqBmGKpnrS2ypSIUCa6ugqI8O_), [Kazami Tachibana](https://drive.google.com/open?id=1SATNDcJRSqZVmGUBzIkYwcs-4K3XX4Wy), [Mashiro Toba](https://drive.google.com/open?id=1qiNGAIf6YZfuzfB4EjFpz8M9zbB7Rdbb), [Natsuhiko Miyoko](https://drive.google.com/open?id=1Awq7MrAFvoIwcXTbASbYPRlIjKuC9HnA), [Natsuhiko Tenkawa](https://drive.google.com/open?id=15uCrhYyP1ElBtkRa6_YNsSs-C-O09K4L), [Rescue Squad](https://drive.google.com/open?id=193shVMIcDMCFTOt4wukhSr9aBVWpqjLO), [Sannomiya Louise Yui](https://drive.google.com/open?id=1taZhbV0S7chJNn3tSINpkhg4T33l8S8P), [Subject N](https://drive.google.com/open?id=1wpDBgfc46DJhbB60393Z93kF94NdJABR), [Ukita Keiji](https://drive.google.com/open?id=1S4dLoGiNy_va0nyKAwuCznH4mfHHbm1a), [Wataru Kasasagi](https://drive.google.com/open?id=15eP0Ky8GqL1JnShsq3m9Z1XJZID7Uayh), [Watase Kasasagi](https://drive.google.com/open?id=1T0MYjkKQDZjHKOsmRanbaNGDB27U9MZr), [Yuuri Kotono](https://drive.google.com/open?id=1ckJN3ZdsezQgO7xQ2pWeogm6UoWRaiaK)
 
 ![RD series preview](https://i.postimg.cc/m2qvF36z/Mystery-Online-66p6q-Olm-CG.png)
 
@@ -461,7 +461,7 @@ Aketashi Yui, Azusa Inui, Ganaha You, Ayumi Houjou, Jitou Hirato, Katase Kochou,
 ## Tsukihime
 **There are 5 characters in this series:**
 
-Arcueid Brunestud, Ciel, Kohaku, [Len](https://drive.google.com/open?id=1621m21uwuUQ2ZfyBolEvNcQ8FotcbwK5), Tohno Shiki
+[Arcueid Brunestud](https://drive.google.com/open?id=1FnkL222mBlpoVi16_VJ80VcTRSDKJ-tB), [Ciel](https://drive.google.com/open?id=1eqSMvEsVEtzFb1H6TAuVjwQzxD5oCKok), [Kohaku](https://drive.google.com/open?id=1O390ShVsSRQ3KqgSrwS2k_HShCdIVfMc), [Len](https://drive.google.com/open?id=1621m21uwuUQ2ZfyBolEvNcQ8FotcbwK5), [Tohno Shiki](https://drive.google.com/open?id=16PTLpw_4xKoP2l9w29hbLkpV0LWDYNks)
 
 ![Tsukihime series preview](https://i.imgur.com/QHBzHPK.png)
 
