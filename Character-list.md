@@ -440,7 +440,7 @@ Barnier, Ceren, Gratien, Imeon, Jacopo Bearzatti, Javi, Maria Campanella, Mell, 
 ## True Love ~ Jun'ai Monogatari
 **There are 5 characters in this series:**
 
-Anze, Chiemi Fujimoto, Kazuhiko Miyoshi, Misako Sayama, Remi Himekawa
+[Anze](https://drive.google.com/open?id=14IOANiT7yDDV1re5CmTS7bz-7hbrsRag), [Chiemi Fujimoto](https://drive.google.com/open?id=1dkkxfKy0rHgmGJKLuvw62zOky2Zft9iw), [Kazuhiko Miyoshi](https://drive.google.com/open?id=1QrUjM8NQAtPZ_TY68k34LC2mluSkl5yC), [Misako Sayama](https://drive.google.com/open?id=1kUCFiqUTTfobjgAxjrEPzk0Pc_BL8L6m), [Remi Himekawa](https://drive.google.com/open?id=1ufHjXk4-Aac_ui3DHjrsmRqPQ7HQujb2)
 
 ![True Love series preview](https://i.imgur.com/6oanO5r.png)
 
