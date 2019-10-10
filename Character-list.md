@@ -433,7 +433,7 @@ Amane Suou, Asako Kusakabe, Captain Agness Garrett, Chiara Farrell, Chizuru Tach
 ## The House in Fata Morgana
 **There are 15 characters in this series:**
 
-Barnier, Ceren, Gratien, Imeon, Jacopo Bearzatti, Javi, Maria Campanella, Mell, Michel, Nellie, Odilon, [Pauline Asama](https://drive.google.com/open?id=1ULJsntbb4drTV9b9prGIcJj10L7mZbO_), White-Haired Girl, [The Merchant](https://drive.google.com/open?id=1J2Z2H4bwMLv1EjOjl65bKTIZXXq0TP6E)
+[Barnier](https://drive.google.com/open?id=1eLEyJ0xyRkFhPl0JbTG-eWgwDlYJUuW3), [Ceren](https://drive.google.com/open?id=1eHZ-7WJsnM6g6vLBLQUg0bJqz05YBRSz), [Gratien](https://drive.google.com/open?id=1fnJh14y8Q65XgGA0KKWhPk5iJ2muQCSq), [Imeon](https://drive.google.com/open?id=1n3_u3_xYkIKnsnm7Pgsc96WKQDN9TX25), [Jacopo Bearzatti](https://drive.google.com/open?id=1jFOtGhVXdrDzx7oC71h93Pv7UV2FBnu9), [Javi](https://drive.google.com/open?id=1KxFCcZG0hPony3ekZp9rgg_5Lo-VT0C8), [Maria Campanella](https://drive.google.com/open?id=1nBUOL4OSLgW48hMftAV0s9j3v2wP-uWY), [Mell](https://drive.google.com/open?id=1Mx4JJYNUTinD2uvQe5m-_zesyoQF6tEG), [Michel](https://drive.google.com/open?id=1LQu2wO064l0Kb7FQFG4N9420u3V0eUjG), [Nellie](https://drive.google.com/open?id=1rVJXz9QAZGFUo02xo9gNt7UjjfH4T0eZ), [Odilon](https://drive.google.com/open?id=1HOpHH8ezL67HHWU-d0ekoQsuLf9tuej2), [Pauline Asama](https://drive.google.com/open?id=1ULJsntbb4drTV9b9prGIcJj10L7mZbO_), [White-Haired Girl](https://drive.google.com/open?id=1kbUczgEXdEMXgT96wz5UBvsj5Mjy3bN4), [The Merchant](https://drive.google.com/open?id=1J2Z2H4bwMLv1EjOjl65bKTIZXXq0TP6E)
 
 ![Fat Morgan series preview](https://i.imgur.com/kFcu6d3.png)
 
