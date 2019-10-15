@@ -412,7 +412,7 @@ Arisa, Balthazar, Erika, Eris, Isabelle, Losaria, Luna, Luna's Father, Luna's Mo
 ## Steins;Gate
 **There are 8 characters in this series:**
 
-Akiha Rumiho, Hashida Itaru, Kurisu Makise, Mayuri Shiina, Okabe Rintarou, Suzuha Amane, Shido, Tennouji Yugo
+[Akiha Rumiho](https://drive.google.com/open?id=1J7NjL23gWmhrS2OA0z1Z4N2tUDtiGZJU), [Alexis Leskinen](https://drive.google.com/open?id=1wvYYJwoEgGZLyO95Wkcgssh4Zf_05qDx), [Hashida Itaru](https://drive.google.com/open?id=1kPJDiKW6NFGKxjc6vrFMsfVNfdzJ04Ps), [Makise Kurisu](https://drive.google.com/open?id=1tzuySOD0Qew1gQ-MKUraXnEi6wKDs7pb), [Maho Hiyajo](https://drive.google.com/open?id=15ksmPrNbdYySiq9Ul0wrKkXktv7Jl4OY), [Mayuri Shiina](https://drive.google.com/open?id=1X0lEFnVi0-_rEBYemzQtCF1F88rueDSz), [Moeka Kiryu](https://drive.google.com/open?id=1C8vAL4Jdis-5WhKHPQJi5bU_OsgcVd0k), [Okabe Rintarou](https://drive.google.com/open?id=17aRtpTcUFPCzf4hJzrF6t8eRUXoYkFKw), [Suzuha Amane](https://drive.google.com/open?id=1w-F-FzM7hPcQimAVt7jU9xTKBzWjrwXb), [Shido](https://drive.google.com/open?id=1WJJPGxiJV5kYc0exjkBxvDHBYtP4K2-u), [Tennouji Nae](https://drive.google.com/open?id=1zkAfoiaE9R7tr2O2je2L-yyYZjkrltru), [Tennouji Yugo](https://drive.google.com/open?id=1_jWAdZXGeutXWJ7WYTc7mVx01wQ34Rcm), [Urushibara Luka](https://drive.google.com/open?id=14rL0OYLFsTFneUItUC1vshObzrJhNqDv)
 
 ![S;G series preview](https://i.postimg.cc/4Nn5cxYb/Steins-Gate.png)
 
