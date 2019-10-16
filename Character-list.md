@@ -398,7 +398,7 @@ Abigail Williams, Altera, Amakusa Shirou, Artoria Pendragon, Artoria Pendragon A
 ## Shadowverse
 **There are 16 characters in this series:**
 
-Arisa, Balthazar, Erika, Eris, Isabelle, Losaria, Luna, Luna's Father, Luna's Mother, Princess, Purple-Haired Eld, Red-Haired Elf, Rowen, Thief, Trap, Uryas
+[Arisa](https://drive.google.com/open?id=1hrgtT4NvGwlZx5Y7KxYAnss29CJQt5u0), [Balthazar](https://drive.google.com/open?id=18hkdb0rXOwZ7z0BEt30CjCmejxTY9Koh), [Erika](https://drive.google.com/open?id=1MUGSMyMNAf7iNEJEz5OiopbuPNX8P5eV), [Eris](https://drive.google.com/open?id=16ACygxmorjocQqL6cLhZg5UMYhv0ip2z), [Isabelle](https://drive.google.com/open?id=1BolfiO_2sH1DLe6iYhEjTJ5RdvWKfU5J), [Losaria](https://drive.google.com/open?id=161Hv8wcbMTYCikWMT8ejAyXgWJo-MY4A), [Luna](https://drive.google.com/open?id=1V65IgBcCPumsqSZ8UREJcXLj-5OceXRP), [Luna's Father](https://drive.google.com/open?id=1sTA13XOqhkF55x5mILEFHqiLbx5tiuh9), [Luna's Mother](https://drive.google.com/open?id=1oChoNSKtaGS7RYJB6ku5cQmkg5MpAv_-), [Princess](https://drive.google.com/open?id=1JWBcFYLLGUyKgBbFXWX2jdtViSvvx4mE), [Purple-Haired Elf](https://drive.google.com/open?id=1W0GfRMdPO8OrwkgC0RXrlorjytP-Yrn_), [Red-Haired Elf](https://drive.google.com/open?id=1CLD-0J8rE1F0zszsA1wBepbJVPPhBI1B), [Rowen](https://drive.google.com/open?id=11YWhSdyKCZ0Mr9ziGj7x205wZvqjjj_H), [Thief](https://drive.google.com/open?id=10oebD3jXEGRDsLeE92xzSlxCzi6fdu0h), [Trap](https://drive.google.com/open?id=1mBMOLSaB_RtlG7kh3UBrzKKHNL528DoB), [Urias](https://drive.google.com/open?id=16d0rm5v327hRb8hRJvJN-sPR0eJRt-vw)
 
 ![Shadowverse series preview](https://i.imgur.com/rC3jX2U.png)
 
