@@ -319,7 +319,7 @@ Abigail Williams, Altera, Amakusa Shirou, Artoria Pendragon, Artoria Pendragon A
 ![Noblesse Oblige series preview](https://i.imgur.com/18Qv9GZ.png)
 
 ## OC
-**There are 8 characters in this series:**
+**There are 9 characters in this series:**
 
 [553 / Whit-Kit](https://drive.google.com/open?id=1y6A2H5Qp9esvcgwUyDSdGPeFrOzMQ0wr), [Barbel](https://drive.google.com/open?id=13E-0ALJIMHxjxClX98Xh6s9G980PruM9), [Leslie Hall](https://drive.google.com/open?id=1ttRTOQZF1cAofIsIkNK-RWsGC2W9Rpk-), [Narrator](https://drive.google.com/open?id=1cKdEBdtv6sr3-1lcKCXZS9dHuO2nod7h), [Rato](https://drive.google.com/open?id=1OYnOVRzdaohuw4o3Fb85CP8-JlA_7vwi), [Red Herring](https://drive.google.com/open?id=1R5UeIpTVkA_gRN-Ot4XQPoCEODOywgyE), [Ryukishi07](https://drive.google.com/open?id=1SnHeWkgqY-znp_09tkuKmuB7H09Qx3Fj), [Slayn](https://drive.google.com/open?id=1NJfd_JiIHgeP3ZGZBI9svAJb9965Tpvh), [Wynry Mion](https://drive.google.com/open?id=1bg24ADL_REOY0saKdx-j7LJYRn8CgyWO) 
 
