@@ -321,7 +321,7 @@ Abigail Williams, Altera, Amakusa Shirou, Artoria Pendragon, Artoria Pendragon A
 ## OC
 **There are 8 characters in this series:**
 
-[553 / Whit-Kit](https://drive.google.com/open?id=1y6A2H5Qp9esvcgwUyDSdGPeFrOzMQ0wr), [Barbel](https://drive.google.com/open?id=13E-0ALJIMHxjxClX98Xh6s9G980PruM9), [Leslie Hall](https://drive.google.com/open?id=1ttRTOQZF1cAofIsIkNK-RWsGC2W9Rpk-), [Narrator](https://drive.google.com/open?id=1cKdEBdtv6sr3-1lcKCXZS9dHuO2nod7h), [Rato](https://drive.google.com/open?id=1OYnOVRzdaohuw4o3Fb85CP8-JlA_7vwi), [Red Herring](https://drive.google.com/open?id=1R5UeIpTVkA_gRN-Ot4XQPoCEODOywgyE), [Slayn](https://drive.google.com/open?id=1NJfd_JiIHgeP3ZGZBI9svAJb9965Tpvh), [Wynry Mion](https://drive.google.com/open?id=1bg24ADL_REOY0saKdx-j7LJYRn8CgyWO) 
+[553 / Whit-Kit](https://drive.google.com/open?id=1y6A2H5Qp9esvcgwUyDSdGPeFrOzMQ0wr), [Barbel](https://drive.google.com/open?id=13E-0ALJIMHxjxClX98Xh6s9G980PruM9), [Leslie Hall](https://drive.google.com/open?id=1ttRTOQZF1cAofIsIkNK-RWsGC2W9Rpk-), [Narrator](https://drive.google.com/open?id=1cKdEBdtv6sr3-1lcKCXZS9dHuO2nod7h), [Rato](https://drive.google.com/open?id=1OYnOVRzdaohuw4o3Fb85CP8-JlA_7vwi), [Red Herring](https://drive.google.com/open?id=1R5UeIpTVkA_gRN-Ot4XQPoCEODOywgyE), [Ryukishi07](https://drive.google.com/open?id=1SnHeWkgqY-znp_09tkuKmuB7H09Qx3Fj), [Slayn](https://drive.google.com/open?id=1NJfd_JiIHgeP3ZGZBI9svAJb9965Tpvh), [Wynry Mion](https://drive.google.com/open?id=1bg24ADL_REOY0saKdx-j7LJYRn8CgyWO) 
 
 ![OC series preview](https://i.postimg.cc/J00FstN5/Mystery-Online-o-Ql-JD12f-En.png)
 
@@ -491,9 +491,11 @@ Danganronpa Rebirth characters by **Miwa**
 
 Koshiki Miyuki and Mutsumi Suginami by [TakafumiSakagami](https://www.deviantart.com/takafumisakagami)
 
-Black Battler, Chéri Grand Bois Ludenberg, Young Rosa, Young Genji, Barbel, Leslie Hall, Junichi Yomogi, NATSUHI, World Eater George by **Aecheritt**
+Black Battler, Chéri Grand Bois Ludenberg, Young Rosa, Young Genji, Barbel, Leslie Hall, Junichi Yomogi, NATSUHI, World Eater George by [Aecheritt](https://www.deviantart.com/archeritt)
 
 Lambdadoka, Homurakastel, Wyn Mion, 553/Whit-kit by **Wynry**
+
+Ryukishi07 by [FloPerfecto](https://twitter.com/FloPerfecto)
 
 Rato by **Maru**
 
