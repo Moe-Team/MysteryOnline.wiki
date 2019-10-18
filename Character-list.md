@@ -143,7 +143,7 @@ The first category you might find is called "Favorite" and when you try to devel
 ![Fatal12 series preview](https://i.postimg.cc/vT2tKpNV/Fatal-Twelve.png)
 
 ### Fate/Grand Order 
-**There are 80 characters in this series:**
+**There are 78 characters in this series:**
 
 Abigail Williams, Altera, Amakusa Shirou, Artoria Pendragon, Artoria Pendragon Alter, Atalanta, BB, Bradamante, Charles-Henri Sanson, Chloe Von Einzbern, Cu Chulainn, Edmond Dantes, Elizabeth Bathory, Emiya, Ereshkigal, Euryale, Frankenstein, Gilgamesh, Gorgon, Hassan of Serenity, Helena Blavatsky, Ilyasviel von Einzbern, Irisviel von Einzbern, Ishtar, James Moriarty, Jeanne d'Arc, Jeanne d'Arc Alter, Lancelot, Marie-Antoinette, Medb, Medusa, Meltlilith, Miyamoto Musashi, Mordred, Mysterious Heroine X, Mysterious Heroine X Alter, Nero Claudius, Nitocris, Nobunaga Oda, Okita Souji, Okita Souji Alter, Osakabehime, Ozymandias, Queen of Sheba, Quetzalcoatl, Ryougi Shiki, Scathach, Scathach=Skadi, Sherlock Holmes, Siegfried, Sitonai, Tamamo no Mae, The Old Man of the Mountain, Tomoe Gozen, Ushiwakamaru, William Shakespeare, Yu Miaoyi, [Zhuge Liang](https://drive.google.com/open?id=179yTkWE2RzA9LPJns_4TfzoU9O4lMc6y)
 
