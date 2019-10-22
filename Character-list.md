@@ -475,7 +475,7 @@ The first category you might find is called "Favorite" and when you try to devel
 ## Umineko OC
 **There are 8 characters in this series:**
 
-Black Battler, Homurakastel, Lambdadoka, Maid Rena, [NATSUHI](https://drive.google.com/open?id=1iRXJhbDI3QmjH7gOxPP5A4sgQUXHH2k4), World Eater George, Young Genji, Young Rosa
+[Black Battler](https://drive.google.com/open?id=1UqAbnq8_60y6kS8YmLkDCFJ8fQGnRJky), [Homurakastel](https://drive.google.com/open?id=1L-cYA8-i-3QGdARXrFj6Qg0DOlWe2Flo), [Lambdadoka](https://drive.google.com/open?id=1y_V6qtPLNZjmiDpxVgiGWXdctniMx4Op), [Maid Rena](https://drive.google.com/open?id=1_97hr4Vvw6ZQ6G_e69xv31-v6trR1Lo6), [NATSUHI](https://drive.google.com/open?id=1iRXJhbDI3QmjH7gOxPP5A4sgQUXHH2k4), [World Eater George](https://drive.google.com/open?id=164zYUjSPf6jKlLXbyAaTtizbu8UDhJsO), [Young Genji](https://drive.google.com/open?id=1cfK0wclC0S-HBGbR5w9WPkERCaQdaPHx), [Young Rosa](https://drive.google.com/open?id=161KyKXovzwbqdi8S40WuzaerA0LoVLrI)
 
 ![Umineko OC series preview](https://i.postimg.cc/MTd7cCxF/Umineko-OC.png)
 
