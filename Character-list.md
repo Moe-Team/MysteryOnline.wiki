@@ -9,24 +9,24 @@
 
 This page relates all the characters actually available on Mystery Online. It might feature VNs, JRPG, or other kind of sprites. They will be sorted by series (in alphabetical order). The categories/series are collapsed to begin with so you need to click on them to develop.
 
-**Amount of characters available at the moment:** 630
+**Amount of characters available at the moment:** 777
 
 **Number of female characters:** TBC
 
 **Number of male characters:** TBC
 
-**Number of undefined gender characters:** 14 -- 2,36 % (TBC)
+**Number of undefined gender characters:** TBC
 
 ---
 
 **Number of humans:** TBC
 
-**Number of animals:** 23 -- 
+**Number of animals:** TBC
 
 **Number of monsters/humanoids:** TBC
 
 
-This list corresponds to the pack: Character pack - Bancho's Birthday Edition (11/04/2019)
+This list corresponds to the pack: [Latest big pack]
 
 # Character list
 
