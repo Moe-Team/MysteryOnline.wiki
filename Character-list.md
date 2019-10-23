@@ -446,7 +446,12 @@ The first category you might find is called "Favorite" and when you try to devel
 
 [Eustoma](https://drive.google.com/open?id=1_unbnq_0pTn89HuHua84r43USzS2E_P8), [Forbesii](https://drive.google.com/open?id=1xC09QqTODyPr23Feu1223A57cRul9uTf), [Kaede Fuyo](https://drive.google.com/open?id=153YauvD57GK0REAN-MA_aDUnjz1BYKRZ), [Kareha](https://drive.google.com/open?id=1kzufsioA8m3M5iKSBaP8nnXYmuvF9KJf), [Lisianthus](https://drive.google.com/open?id=1_9FkoFwEssY374rU-dadMj7PUMhMXBM2), [Mayumi Thyme](https://drive.google.com/open?id=1AfqC8_y_GtZq5WRu3g6XnQilywu-8Kql), [Midoriba Itsuki](https://drive.google.com/open?id=1bFUE_gN6p1Vr4sulL9HaLeSTDTf647AR), [Momiji Fuyo](https://drive.google.com/open?id=1aIQmPNUK0skVqgGbGWxK0ftdNPm0COPs), [Nerine](https://drive.google.com/open?id=178Yk-CdNTYZQWjdIpKn7TIBlYl7-Igjy), [Primula](https://drive.google.com/open?id=1ScfxTElug076m4phf9YgqMhdTJ80Hdv2), [Ruri Matsuri](https://drive.google.com/open?id=18I1dIShnuzNP00gGdG9Q3nIw5MWDZBfY), [Sage](https://drive.google.com/open?id=1n0bIBMoJcxRfmE9PuxARQZO7L7j1hpt9), [Shigure Ama](https://drive.google.com/open?id=1WHbNMAcz7xV28H6kzXqPDr5zQ0FF--IL), [Shigure Asa](https://drive.google.com/open?id=1ko21m8FSa3z4HaVXvbj-e4-yNXqhzxNe), [Tsuchimi Rin](https://drive.google.com/open?id=1NG6W18C_sIrQJwcqjhlO7LFS5NaUXpQP)
 
-![Shuffle! series preview](https://i.postimg.cc/BnKd58dh/Mystery-Online-H3w-YIJPd-O6.png)
+## Soukou Akki Muramasa
+**There is 1 characters in this series:**
+
+[Minato Kageaki](https://drive.google.com/open?id=1XAePLEEjlf2wPBrJXQOwAy6949uEL3P3)
+
+つづく
 
 ## Steins;Gate
 **There are 13 characters in this series:**
