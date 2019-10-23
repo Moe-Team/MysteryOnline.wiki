@@ -48,6 +48,7 @@ The first category you might find is called "Favorite" and when you try to devel
 
 [Yukito Kunisaki](https://drive.google.com/open?id=1ThhJUIVfHTR1xUGhQkeTC4frjSeoKu_k)
 
+つづく
 
 ### America
 **There is 1 character in this series:**
@@ -68,7 +69,7 @@ The first category you might find is called "Favorite" and when you try to devel
 
 [Otonashi Yuzuru](https://drive.google.com/open?id=1_CPzshLHedX8XXVatekq6Qw2tJf6k0lJ), [Shiina](https://drive.google.com/open?id=17dpW_Q-BfBVwX_eFfbupeMgzpE6hGa2Z), [TK](https://drive.google.com/open?id=1mRcUammHO3DgIXHkZtyKwe0avdX3NeMC)
 
-
+つづく
 ![Angel Beats! preview](https://i.postimg.cc/rw0QBwcF/Angel-Beats.png)
 
 ### Berseria
@@ -102,14 +103,17 @@ The first category you might find is called "Favorite" and when you try to devel
 ### Chusingura46+1
 **There are 6 characters in this series:**
 
-[Abe anon](https://drive.google.com/open?id=1d640CbkqLrUGGN_EvOXHJP5xUiyN4sX6), [Araki Mataemon](https://drive.google.com/open?id=1tP9pORDJmDZCHmRjlWM2WatdTtgqKdK0), [Chikara Kuranosuke](https://drive.google.com/open?id=1rNQfI6CsHOa9jHGTHl0ZTTWpMJPkE2JP), [Classmate Akasaka](https://drive.google.com/open?id=1pOI0zuk0NeTh2gjzdoog0wPz7Lx4NJ0c), [Fuwa Kazuemon](https://drive.google.com/open?id=1Pcz75hRdrzicW5vlxs-NysAnZFApnosi), [Zack](https://drive.google.com/open?id=1HwKG_-vFOzEjXwR08meC962Z8lqijQmi)
+[Abe anon](https://drive.google.com/open?id=1d640CbkqLrUGGN_EvOXHJP5xUiyN4sX6), [Araki Mataemon](https://drive.google.com/open?id=1tP9pORDJmDZCHmRjlWM2WatdTtgqKdK0), [Chikara Kuranosuke](https://drive.google.com/open?id=1rNQfI6CsHOa9jHGTHl0ZTTWpMJPkE2JP), [Classmate Akasaka](https://drive.google.com/open?id=1pOI0zuk0NeTh2gjzdoog0wPz7Lx4NJ0c), [Fukami Suguha](https://drive.google.com/open?id=1fNltGWalJr88PJYrorQGT_FXNLF3ze1a), [Fuwa Kazuemon](https://drive.google.com/open?id=1Pcz75hRdrzicW5vlxs-NysAnZFApnosi), [Kuromaku](https://drive.google.com/open?id=15eyLDUoTWuoIONxCppj0oa72wHo5lLW8), [Zack](https://drive.google.com/open?id=1HwKG_-vFOzEjXwR08meC962Z8lqijQmi)
 
+つづく
 ![Chusingura46+1 series preview](https://i.imgur.com/MsWe9l6.png)
 
 ### Ciconia No Naku Koro Ni
 **There are 6 characters in this series:**
 
 [Chloe Ironside](https://drive.google.com/open?id=17sN4veaIh-w_vJSaFJgJvFchaUyh19wi), [Koshka](https://drive.google.com/open?id=1yEDREb0eOQ1L_zuzeAJLgRY77nb7QO7y), [Lilja Viljakainen](https://drive.google.com/open?id=1aH8Gd7CYY-2k-rbRHA41FHF886wmMwDM), [Maricarmen](https://drive.google.com/open?id=12g1vAdH9kKCNvrR6V7iwridRSzZ6J_f6), [Miyao Mitake](https://drive.google.com/open?id=1krOEhVcCn73_5-a5QzZ9qn6-JWg_DRGI), [Okonogi Tetsurou](https://drive.google.com/open?id=1L7yr773MeZZGwtvJpuUzgxrlIt48h8tc), [Vier Dreissig](https://drive.google.com/open?id=1FxnC4F7psdr2nMDqbPDRNymZDjDOiTNv)
+
+つづく
 
 ### Danganronpa
 **There are 93 characters in this series:**
@@ -165,6 +169,7 @@ The first category you might find is called "Favorite" and when you try to devel
 
 [Caster](https://drive.google.com/open?id=1otsKpgr_y5xMAOAK0R-Xqwrt86EU-IIA), [Gilgamesh](https://drive.google.com/open?id=18M1f5QPECqfvA3v7PSd-KtVodCouD6g0), [Illyasviel von Einzbern](https://drive.google.com/open?id=1cElbzwS391P4nONvmgPEqgrHAgwi6gB0), [Kid Gil](https://drive.google.com/open?id=1X22fn4w0C25lfFsumuZfdu9sPS4YGGFw), [Sakura Matou](https://drive.google.com/open?id=1O6joeo1w9rZncQb6Tl_HeqQ7aLNuoB2J), [Rider](https://drive.google.com/open?id=1Uu4-oAet0LnRQhLoBJIgB3iaDH0Y2FEP), [Rin Tohsaka](https://drive.google.com/open?id=14pz1TuEzxL8ZtVuOoiW1TAbUA5A_qWYp), [Saber](https://drive.google.com/open?id=1XQJbB3pKBNaWDGA_TuwkFE06ngYKbXlp)
 
+つづく
 ![Fate/Stay Night series preview](https://i.postimg.cc/pV0bPMfB/Mystery-Online-da-TJWh8f8x.png)
 
 ### Full Service
@@ -200,12 +205,22 @@ The first category you might find is called "Favorite" and when you try to devel
 
 [Aya Souma](https://drive.google.com/open?id=1mBWvrrNWM8HQG2aqSMqOkb9WJwWdi49s), [Azami](https://drive.google.com/open?id=1IUcDWEXoBpU7qSZv-wOpOJxi_fGitFZL), [Black Tea Gentleman](https://drive.google.com/open?id=1ETiux94S7I-uq6hG1XYPWfNmnyczKJDL), [Hameln](https://drive.google.com/open?id=1h1P8dvLJbxR5vGrEQsvoaX-pXOsoftol), [Headmaster](https://drive.google.com/open?id=196hxLGSx3_Y3z188RKbZH6WpLI9_zdFF), [Higanbana](https://drive.google.com/open?id=1BqfokwbtYwQOiU4QFAUxPA2_7dYlk2eK), [Hikaru Nihei](https://drive.google.com/open?id=1AN7n0KSvEdEC5998lSIvRsPpzarHXM2E), [Izanami](https://drive.google.com/open?id=1ohXN2e2jIayKHHipOL-jw5TJ6qmWWaCb), [Kanamori Yoshihito](https://drive.google.com/open?id=1EtmevdehRkw2HhbNayK_iG9l3TU7rwV3), [Kyou](https://drive.google.com/open?id=1Y7gA3R16ps-yLJ8SfLpjMqaFD5ZpGwOY), [Marie Moriya](https://drive.google.com/open?id=1XPQPk4Fb94jT8bDJFgUGNBPtZvls8B0b), [Masaaki Yoshikawa](https://drive.google.com/open?id=1AAdpQeeUac5ov1t3_Mw7Y7GuAAHJFHgp), [Michiru Sakurada](https://drive.google.com/open?id=1MGrXCJWkhgPNyvScMUqXBseJFTH8gwyh), [Midori Kusunoki](https://drive.google.com/open?id=1jYV_R4p0LRQYusDoBhVe3S4X3Gt6uB9J), [Nafumi Shintani](https://drive.google.com/open?id=1XTDExUKsffJGq2SiV4IIKOVa9b0vzTDj), [Renoir](https://drive.google.com/open?id=1ysnyfjd9sumal9_DmCGYrIVzIbsVRdB_), [Sakunoshin](https://drive.google.com/open?id=1OZvsAEmKc3vTWYfxvheKptfXF0QCCMDr), [School Nurse](https://drive.google.com/open?id=1Z4tFR783pARHg99cKlIzRE4b6xTkN-hI), [Shuuichi Arimori](https://drive.google.com/open?id=1vDf-NA99YJarxggKTdQYpaejtisOgu6g), [Sumire](https://drive.google.com/open?id=1YiAlNDMd56OcwkJZU3JkfCofp0pJZEll), [Takeshi Nonomiya](https://drive.google.com/open?id=1w_xgRkf53p9WtOZ0qIUerTtj67pqZM12), [Tomoko Okada](https://drive.google.com/open?id=1_cnG-f3DukB_G7DCI4Uh8gl2rtHfj96y), [Youko Numata](https://drive.google.com/open?id=1J26P4jHPoNx0HK5aIutpKAEegAWY-2xs), [Yukari Sakaki](https://drive.google.com/open?id=1zsPZ60oCA-TZaNdaRawfNZwxwNY9q8Z4), [Yuuki Noda](https://drive.google.com/open?id=1Ka4hJLzRIjof4EUMP36D_dJHp2UcdMXq)
 
+つづく
+
 ### Higurashi no naku koro ni
 **There are 27 characters in this series:**
 
 [Akane Sonozaki](https://drive.google.com/open?id=1Akohgz6sRMSfkHWb8PnvDSWMeveIknty), [Akasaka Mamoru](https://drive.google.com/open?id=1jlsA6KROs9KcsvMQf9k9PwtVcqSZIwNb), [Akasaka Miyuki](https://drive.google.com/open?id=1kjQd6QMoUMa9M0nSZ3GnGzlXekuJ0myP), [Chie Rumiko](https://drive.google.com/open?id=17H1hhBzp3pcQHrYz9BN0a5udLfLQWZ-b), [Hairyun Yaesomuru Jeda](https://drive.google.com/open?id=1L7vXOsECcfWeXDWl1NMVL_Cy12H-l2lw), [Hanyuu](https://drive.google.com/open?id=19oguiy_guj8pJwepkWMeJbDj3yizQUUU), [Keiichi Maebara](https://drive.google.com/open?id=1ydxZdgjbRLgD5gP-3dQbY9DBbnzzIOye), [Kiichirou Kimiyoshi](https://drive.google.com/open?id=1P8lQpjbjn2B3Z02mHafmYPE4I5IPd5q8), [Minai Tomoe](https://drive.google.com/open?id=1Hh6zplUvDmgmF6BjvT3wI5eRN1lWBjzw), [Mion Sonazaki](https://drive.google.com/open?id=106Hk1buEIVbnAbJwUmQLUXEfyx--ePg6), [Nagisa Ozaki](https://drive.google.com/open?id=1KGPA0vskzETuhrtaNoMglPYA3r2nQ2vy), [Natsumi Kimiyoshi](https://drive.google.com/open?id=1hepcpnYQ3TeHAiDUW-EuYJ9y4qxRL7x5), [Oishi Kuraudo](https://drive.google.com/open?id=111YFUhgL9FETlcHIsEwAb8Frue6cGDic), [Okonogi Tetsurou](https://drive.google.com/open?id=1qPrQTo4zSX8Ju3ORm6iwh9BdgVMrkuEg), [Oryô Sonozaki](https://drive.google.com/open?id=1WQlc01SSTwk3azYxJWYoSm4N14543n4e), [Ouka Furude](https://drive.google.com/open?id=17dg18CUHYfPcogzuuKgr5TRUPcWKff19), [Rena Ryuugu](https://drive.google.com/open?id=1LbdaVRBQAJPPTWAveRuEii8IpjvDX7ps), [Rika Furude](https://drive.google.com/open?id=1zEUe5qbsyDVnTT1aWd5aVLVh40X1C3Qu), [Riku Furude](https://drive.google.com/open?id=1nY53UIOkDDI2a_tdj5sjFBlzRNDrRsJe), [Rina Mamiya](https://drive.google.com/open?id=1V2Hs9Qr0PnH7F_NmNcUy8h-kiVlpc99x), [Satoko Hôjo](https://drive.google.com/open?id=16LQbOppEqc7Qn2o8tS8dyXeLGTGH4Rz1), [Satoshi Hôjo](https://drive.google.com/open?id=1ovl36asXhWmHjVH8JnHAoUmCmQSlteUk), [Shion Sonozaki](https://drive.google.com/open?id=1RbPqEqfEF-A1sZVi57HLTQaGwIpypUZA), [Tamurahime](https://drive.google.com/open?id=1TVhVbKBkc7h7L7ntE_JbW4zkhaBlORMa), [Akira Tôdo](https://drive.google.com/open?id=1RVXkF4qk0XPGThJ_goGTWwcxZujrCO7Z), [Tomitake Jirô](https://drive.google.com/open?id=1Sx7KgpCTGzhFz_Lnj9K40zcH16UlG70l), [Une](https://drive.google.com/open?id=1hWE3QuZJrXjfhlo4Q_CWN7pO9uaZFeOO)
 
+つづく
 ![Higurashi no naku koro ni series preview](https://i.postimg.cc/prrDKsLX/Higurashi.png)
+
+### Hoshi Ori Yume Mirai
+**There is 1 character in this series:**
+
+[Touko Yukimura](https://drive.google.com/open?id=1i0Z6NFqA3g9Mwx5jP3-DrjoYaLlOn12h)
+
+つづく
 
 ### Hyperdimension Neptunia
 **There are 3 characters in this series:**
@@ -231,8 +246,9 @@ The first category you might find is called "Favorite" and when you try to devel
 ### Katawa Shoujo
 **There are 2 characters in this series:**
 
-[Lilly Satou](https://drive.google.com/open?id=1BZUbJk1lhr6pHlfP-VcYAiU49TSFcL7y), [Miki Miura](https://drive.google.com/open?id=1GRFt7djs0GoDM4V9yoq3kcJqPuxNj_I5)
+[Hanako Ikezawa](https://drive.google.com/open?id=1TfazAdDqzYVR_WnKFfcl1FO3GngbITw_), [Ibarazaki Emi](https://drive.google.com/open?id=1ZDuQgopmFqKy5R4Vw0S9EyoecSDnF0f7), [Kenji Setou](https://drive.google.com/open?id=1tj55m0z7rcGHjA5ZDsBp41PfFomqhpSk), [Lilly Satou](https://drive.google.com/open?id=1BZUbJk1lhr6pHlfP-VcYAiU49TSFcL7y), [Mikado Shiina](https://drive.google.com/open?id=1Zv82EY813e_sIoaz8bOQfKPXomoHvQwz), [Miki Miura](https://drive.google.com/open?id=1GRFt7djs0GoDM4V9yoq3kcJqPuxNj_I5)
 
+つづく
 ![Katawa Shoujo series preview](https://i.imgur.com/C0NATcJ.png)
 
 ### Kokoro Kokonoe
@@ -243,10 +259,11 @@ The first category you might find is called "Favorite" and when you try to devel
 ![Kokoro Kokonoe series preview](https://i.postimg.cc/gJDDVwy4/Kokonoe-Kokoro.png)
 
 ### Little Busters!
-**There are 12 characters in this series:**
+**There are 14 characters in this series:**
 
-[A-chan](https://drive.google.com/open?id=1P82alO4SlnACe-tPW-OXM8xxezDpGj3F), [Dorj](https://drive.google.com/open?id=1-Iemd4E98HBhzPzCcUu3fjJH_q-wTShz), [Haruka Saigusa](https://drive.google.com/open?id=1h4C2rHFhKk9KPRhQ2twAz376YOmXdtgn), [Komari Kamikita](https://drive.google.com/open?id=1xrVKMrNZ-zhehT4Z96sp3gVJk8kVA81t), [Koshiki Miyuki](https://drive.google.com/open?id=1ItsTKkFzn-UwY_I3J7DSMdeZ9eDedacH), [Kudryavka Noumi](https://drive.google.com/open?id=1flmXll29-yvuknOT8z9is1Th_kcdJvUl), [Kurugaya Yuiko](https://drive.google.com/open?id=1ABeTbg5ZbqKJJskmEqST3QQ_DPGivhOP), [Mutsumi Suginami](https://drive.google.com/open?id=19tJ-u5DWT1mVf0IHl28ui-we4mgegl9p), [Natsume Kyousuke](https://drive.google.com/open?id=1IPXVB9GvMktywy20moHSqeTGgoeo-v5O), [Natsume Rin](https://drive.google.com/open?id=1PGIFR7GyCmKSkcNc4TsbS5bcYE2hvYK-), [Sasami Sasasegawa](https://drive.google.com/open?id=1DEUidUstEHnJUgNQuXBh4wMN01Z4X6du), [Saya Tokido](https://drive.google.com/open?id=1qGDF4-zgKLlS0_uoC6RMsWAB5SR8Oozr)
+[A-chan](https://drive.google.com/open?id=1P82alO4SlnACe-tPW-OXM8xxezDpGj3F), [Dorj](https://drive.google.com/open?id=1-Iemd4E98HBhzPzCcUu3fjJH_q-wTShz), [Futaki Kanata](https://drive.google.com/open?id=1EWProut_gQ505JX4WPb2SOm0Pdw7oQUi), [Haruka Saigusa](https://drive.google.com/open?id=1h4C2rHFhKk9KPRhQ2twAz376YOmXdtgn), [Komari Kamikita](https://drive.google.com/open?id=1xrVKMrNZ-zhehT4Z96sp3gVJk8kVA81t), [Koshiki Miyuki](https://drive.google.com/open?id=1ItsTKkFzn-UwY_I3J7DSMdeZ9eDedacH), [Kudryavka Noumi](https://drive.google.com/open?id=1flmXll29-yvuknOT8z9is1Th_kcdJvUl), [Kurugaya Yuiko](https://drive.google.com/open?id=1ABeTbg5ZbqKJJskmEqST3QQ_DPGivhOP), [Mio Nishizono](https://drive.google.com/open?id=1znNaJhnte2deEerVISStxUIJoGiY9aN0), [Mutsumi Suginami](https://drive.google.com/open?id=19tJ-u5DWT1mVf0IHl28ui-we4mgegl9p), [Natsume Kyousuke](https://drive.google.com/open?id=1IPXVB9GvMktywy20moHSqeTGgoeo-v5O), [Natsume Rin](https://drive.google.com/open?id=1PGIFR7GyCmKSkcNc4TsbS5bcYE2hvYK-), [Sasami Sasasegawa](https://drive.google.com/open?id=1DEUidUstEHnJUgNQuXBh4wMN01Z4X6du), [Saya Tokido](https://drive.google.com/open?id=1qGDF4-zgKLlS0_uoC6RMsWAB5SR8Oozr)
 
+つづく
 ![Little Busters! series preview](https://i.postimg.cc/yYwGN1k0/Mystery-Online-gn-Ni-Qd-MJG9.png)
 
 ## Lucid9: Inciting Incident
@@ -272,10 +289,11 @@ The first category you might find is called "Favorite" and when you try to devel
 ![Mahoyo series preview](https://i.imgur.com/Dnpq0Be.png)
 
 ### Maji de Watashi ni Koi Shinasai!! / Majikoi
-**There are 24 characters in this series:**
+**There are 37 characters in this series:**
 
 [Benkei Musashibou](https://drive.google.com/open?id=1x0ravUpK3GMyuWpsTsfTrIfbBvHt3kN6), [Black MJ](https://drive.google.com/open?id=1AEjdzEOumXTh0TanS9xTfZiNTRe6D9Wm), [Caracal Gates](https://drive.google.com/open?id=1FGda9OZu8fJbHNjSgCIisqFkjxfWwVfu), [Christiane Friedrich](https://drive.google.com/open?id=1_spjNswiZLvXJN7cCipXgfO4UOh4Gc2D), [Gakuto Shimazu](https://drive.google.com/open?id=1XoSV9lhTH___6s4GfcCZuduoknanlnIe), [Ishida Saburou](https://drive.google.com/open?id=1hX0sdxROlKD4lkdS_HM6y52PQYOSMvh3), [Jun Inoue](https://drive.google.com/open?id=1iH8GdfoYf-KqBQS3CJlZqjfwQJz_gvnR), [Kawakami Kazuko](https://drive.google.com/open?id=18dz_l1X_7ck5-PHY0n5tr8oQXts4fmKL), [Kawakami Momoyo](https://drive.google.com/open?id=1taDNB07MAeq9PNOkWoO_JBK-4dyG9IS3), [Kiriyama Koi](https://drive.google.com/open?id=1nSBUMb4N8_m6IoXPHPcIhmDbW74DWePN), [Kiriyama Marple](https://drive.google.com/open?id=1Q3_owTC1KReJTFUmGIuCWQMetfCoCwmp), [Fushikawa, Kokoro](https://drive.google.com/open?id=17aNVIpJhWUSjBqs-QOz1TTlFSMy1TSFO), [Cookie](https://drive.google.com/open?id=1x6lAXz5KrGS_yn4pWjUK3pStup1DHs_2), [Kuki Hideo](https://drive.google.com/open?id=1EoK_HTYf354uh73j1POXyK44mXtBvtBL), [Kuki Monshiro](https://drive.google.com/open?id=1lQ1T3n3e_wqD0jMlwjE5siuCMPa51UzI), [Kuki Tsubone](https://drive.google.com/open?id=1MG8q5u4gZ2Sj6raFnFGMI7Coo3FZq2Ac), [Kyougoku Hikoichi](https://drive.google.com/open?id=1jmlmJRlLMdfDEKnBdGVosI4Ja2SRncai), [Lin Chong](https://drive.google.com/open?id=1z3HeY04rt1aSu__-DXUcY1HYKY86WYQR), [Margit Eberbach](https://drive.google.com/open?id=1XnSDkHF2W3Dl1VkD7gE2WuuJgwfJVzVJ), [Mayuzumi Sayaka](https://drive.google.com/open?id=1791GLpiTY9tRRERpBlpBtbR4UVQ2tnD0), [Mayuzumi Yukie](https://drive.google.com/open?id=1VkAL-ZqHVFSTLuhW1mDjQBsmJYv8uLPw), [Miyako Shiina](https://drive.google.com/open?id=1cFgBWGOFPJbXhiOudBSbGX2_xXL-ljqn), [Musashi Kosugi](https://drive.google.com/open?id=1I5_C4LBshfLv9GH54LFCYQZagWihE3yW), [Nanjou Michelle Torako](https://drive.google.com/open?id=1O2a_uGADYdxkJVawX0h6KUkMgGXQS7lz), [Kagekiyo Naoe](https://drive.google.com/open?id=1oys7hrLdSbzjMtFXx3SjUivz-T1_DP0h), [Ryuuzouji Takamasa](https://drive.google.com/open?id=1Nqv_34_8lMOdr_lacOk9yGdYkaUzGkAg), [Seiso Hazakura](https://drive.google.com/open?id=12OLebg2M8G9HkytN6tPCnFrq6X2JoZQ0), [Shi Wengong](https://drive.google.com/open?id=1i2ybpCSUQI54H107ppOVFXjdQ_bxNjCH), [Shimazu Reiko](https://drive.google.com/open?id=1h6gJ-DFrXS6PzNyZxpqqOYTeHorFybLm), [Stacy Connor](https://drive.google.com/open?id=1fFEA7JlGT0v6YMRaSTB4L5wwQvjEO2_F), [Takae Tachibana](https://drive.google.com/open?id=1Sw6-5Kc8VaoEknFTpwXIp7LkFQZO2CW0), [Touma Aoi](https://drive.google.com/open?id=1EiMZx74SLIPZ6IPju_Cm7TVhYguOMFC-), [Umeko Kojima](https://drive.google.com/open?id=1H9RIuDmBJLY318daP4zVVK5rNc2ASrFw), [Urura](https://drive.google.com/open?id=16nGITb5UCyJTMo8w6DeUlcGq02AnjYfk)
 
+つづく
 ![Majikoi series preview](https://i.postimg.cc/HsJwxvN6/Maji-de-Watashi-ni.png)
 
 ## Monster Girl Quest
@@ -304,6 +322,7 @@ The first category you might find is called "Favorite" and when you try to devel
 
 [Alfred Walken](https://drive.google.com/open?id=1_rdi8WN7T5IprMBvEFhTKZwSWY3GhOZk), [Ayamine Kei](https://drive.google.com/open?id=1-2viHn9km3pIrfvuE06jLif24YDOCdLw), [Chizuru Sakaki](https://drive.google.com/open?id=15upMczjKVMo0PDZLHKQm7SRpQ8I8s22m), [Ebisu Minagi](https://drive.google.com/open?id=1PluXOc4RFQt6yWh3U1Mg-ObZULjMDFOF), [Gohda Jouji](https://drive.google.com/open?id=11AwqSEWP2g7ZAGOx7HaJmEwGUdKBHVEa), [Homura Manami](https://drive.google.com/open?id=1G1p5QSTPoSXWMv9TcWmgj2wdf_V_rzV7), [Jun Ibuki](https://drive.google.com/open?id=1mGiODg7aB-XLRLP5eHtu8Ll6UbnETFmB), [Kamiyo Tatsumi](https://drive.google.com/open?id=1BqF7aCZFHWRqfYp4T7m8AUJLMmPend4Q), [Kashiwagi Haruko](https://drive.google.com/open?id=1kqdi3oSELJ9caG1TgNXz5lzwUK1LEbL_), [Kashiwagi Taichi](https://drive.google.com/open?id=1VaNsqTqjcAXmPdOyiRuXIe3e0dr3zXbV), [Marimo Jinguuji](https://drive.google.com/open?id=1toFdVfd6TJiLBbJLmnTrESwCB57C4nG0), [Marksmanship Club Senpai](https://drive.google.com/open?id=1zniUcHcb_kKUa2xcMtL6gmxlLM-tgYEh), [Meiya Mitsurugi](https://drive.google.com/open?id=1RuWeS9NNPQtNWc3qPUDBzN4Bw-pSZUox), [Mikoto Yoroi](https://drive.google.com/open?id=1xMdRAEV4SGCRYgyDmOvC6wwJDuyQT6rD), [Motoko Kouzuki](https://drive.google.com/open?id=1fjsuGMXxpB5uqhVKiROHEfqGYe9KFrKA), [Mumzuru Sakaki](https://drive.google.com/open?id=1AYjdfDln1PYHk3ZK-do3QUwO_nyGpdnQ), [Munakata Misae](https://drive.google.com/open?id=1uR5f1eK-6l1u6ME_Ew9FvvGxO-F0ZjhT), [Nao Akagi](https://drive.google.com/open?id=1OCAbDxTy-oflhBPrWszg3T2nYFaWvUTM), [Paul Radhabinod](https://drive.google.com/open?id=1H_909vFygMGN7FWN4rcIcjsgwChR18Af), [Raiden Mitsurugi](https://drive.google.com/open?id=1Z9xP74q19M6uwWC2G9C7YqLQ92NUwlTp), [Rin Nanase](https://drive.google.com/open?id=1VZ7jQvokFKzxfHnBE1CTg77eUNHVLryE), [Robber A](https://drive.google.com/open?id=1LPOxQi2AIkDk-flkoDc4EVhrMv-gjHgX), [Robber B](https://drive.google.com/open?id=1ClWixoG2UbsIk9edDBmbDl1-jYx7bn8f), [Ruitare Destroyer-Class](https://drive.google.com/open?id=1ocdQeEndl7zIj6ZRwZVmB6g4v0dEBjuD), [Sanada Saki](https://drive.google.com/open?id=1mqa9GqZdSLQtQQKm7CI0_vdb5PAeAdYL), [Squad Leader Arai](https://drive.google.com/open?id=1lDE1b3Ny2Zeu8nVfE-xEL2W2Ts-LuJvG), [Sumika Kagami](https://drive.google.com/open?id=1rqUIYYsXNd5k91HPC_rki0UdprhdMzrB), [Suzumiya Haruka](https://drive.google.com/open?id=1QjNMiAC2ve_METnPNVCEc7R33C6S6p-S), [Tae Tsukiji](https://drive.google.com/open?id=17hu7PSkxmxwudg0n1m4GrThkJeaBmm3u), [Takahashi Ichimonji](https://drive.google.com/open?id=1Z7S0cNM_aAnYbW50FO7tO2fsm5ROgyF1), [Takayuki Narumi](https://drive.google.com/open?id=1NcKgiMVguihaOyplIoldDjWKDNjeSe1q), [Takeru Shirogane](https://drive.google.com/open?id=1g7EGd4Lw3tspDkYIJRKjpnPtwxFmEHLw), [Tamase Genjousai](https://drive.google.com/open?id=1FG99_C8s2HSpI-pz5Y_xXB5xfdGwTkBG), [Tamase Miki](https://drive.google.com/open?id=1e9GboRe7a6MuWar5y_gnHpkNP67kbsSa), [Tomoe Yukino](https://drive.google.com/open?id=1EyUeyzcnduWifQ1KLiO_6EeTfTeXxS_2), [Tsukuyomi Mana](https://drive.google.com/open?id=1y60_g1z_apjq6MzVyz1xr7dNBMvFzF10), [Yashiro Kasumi](https://drive.google.com/open?id=1hZTsthNaHsJ-7RHNXN_HL5YAg4xGIxri), [Yokohama TSF Guard 3](https://drive.google.com/open?id=1BiLD0erW9SAJDX2GxWaC_2SKMUzw0RNU), [Yuuhi Koubuin](https://drive.google.com/open?id=1YXNDMkP9QO9om75k0bFhXHOXIPSC7XOw), [Yuuko Kouzuki](https://drive.google.com/open?id=1NkiIYMu5QUXaoQnc1t6l71e8gWCZB3I8)
 
+つづく
 ![Muv-Luv series preview](https://i.postimg.cc/66bVBxM7/Muv-Luv.png)
 
 ## Mystic Messenger
@@ -339,6 +358,7 @@ The first category you might find is called "Favorite" and when you try to devel
 
 [553 / Whit-Kit](https://drive.google.com/open?id=1y6A2H5Qp9esvcgwUyDSdGPeFrOzMQ0wr), [Barbel](https://drive.google.com/open?id=13E-0ALJIMHxjxClX98Xh6s9G980PruM9), [Leslie Hall](https://drive.google.com/open?id=1ttRTOQZF1cAofIsIkNK-RWsGC2W9Rpk-), [Narrator](https://drive.google.com/open?id=1cKdEBdtv6sr3-1lcKCXZS9dHuO2nod7h), [Rato](https://drive.google.com/open?id=1OYnOVRzdaohuw4o3Fb85CP8-JlA_7vwi), [Red Herring](https://drive.google.com/open?id=1R5UeIpTVkA_gRN-Ot4XQPoCEODOywgyE), [Ryukishi07](https://drive.google.com/open?id=1SnHeWkgqY-znp_09tkuKmuB7H09Qx3Fj), [Slayn](https://drive.google.com/open?id=1NJfd_JiIHgeP3ZGZBI9svAJb9965Tpvh), [Wynry Mion](https://drive.google.com/open?id=1bg24ADL_REOY0saKdx-j7LJYRn8CgyWO) 
 
+つづく
 ![OC series preview](https://i.postimg.cc/J00FstN5/Mystery-Online-o-Ql-JD12f-En.png)
 
 ## Overlord
@@ -356,10 +376,11 @@ The first category you might find is called "Favorite" and when you try to devel
 ![Peropero series preview](https://i.imgur.com/uONdMhk.png)
 
 ## Rance
-**There are 3 characters in this series:**
+**There are 5 characters in this series:**
 
-[Kenshin Uesugi](https://drive.google.com/open?id=1PWsQzoSWnS5rYV21lb_rUT1qH2f6aVNn), [Shizuka Masou](https://drive.google.com/open?id=1gzou-O08MQ4iTeJWWUqvkIW49JMusZ6r)
+[Elena Flower](https://drive.google.com/open?id=1HF-FmGZyH2dnUIv4LVvlEVQTtG0cxw3d), [Kenshin Uesugi](https://drive.google.com/open?id=1PWsQzoSWnS5rYV21lb_rUT1qH2f6aVNn), [Shizuka Masou](https://drive.google.com/open?id=1gzou-O08MQ4iTeJWWUqvkIW49JMusZ6r), [Sill Plain](https://drive.google.com/open?id=1aZYa4ZG-mAWy0JtsKWNza0xVxd2HA7VJ)
 
+つづく
 ![Rance series preview](https://i.imgur.com/PrsJ6yM.png)
 
 ## Re:Zero -Death or Kiss-
@@ -377,10 +398,11 @@ The first category you might find is called "Favorite" and when you try to devel
 ![R11 series preview](https://i.postimg.cc/ryv6DCHd/Mystery-Online-Slv-NJJA6bx.png)
 
 ## Rewrite
-**There are 6 characters in this series:**
+**There are 18 characters in this series:**
 
-[Akane Senri](https://drive.google.com/open?id=1NrZ77jsJ1nk2FC1xBvWUteo8T6k_rcZg), [Chibimoth](https://drive.google.com/open?id=13kCVQFfW1J9xnjTuLRp1wFjJypM--XSc), [Inoue Akira](https://drive.google.com/open?id=1cbNC3e40K7EraO_7GgsIwecEmJuQF4jh), [Kotori Kanbe](https://drive.google.com/open?id=19C90J27svoba3MwmExuuePYuPnZze0dk), [Nishikujou Touka](https://drive.google.com/open?id=1DxKWZNM_HDukEzis35CsrtV05_J4AQG5), [Shizuru Nakatsu](https://drive.google.com/open?id=1lb5Dxxbi9pABPQMzY82zo5Qqt1MMbxmJ)
+[Akane Senri](https://drive.google.com/open?id=1NrZ77jsJ1nk2FC1xBvWUteo8T6k_rcZg), [Chibimoth](https://drive.google.com/open?id=13kCVQFfW1J9xnjTuLRp1wFjJypM--XSc), [Esaka Sougen](https://drive.google.com/open?id=1CF3bPiSC6DZt3MqXjxuW5XU0AN5iIB4o), [Gil](https://drive.google.com/open?id=1Rnn6FXL4rJFN_FgZN2RS-LusyXzAqiyS), [Imamiya Arata](https://drive.google.com/open?id=1-bFqPnK7UvCzHTFKKvHsaME1kSge1Z77), [Inoue Akira](https://drive.google.com/open?id=1cbNC3e40K7EraO_7GgsIwecEmJuQF4jh), [Kagari](https://drive.google.com/open?id=1rPH4asDw-CBkeyI5BnThEMH4Bfy8PiOm), [Kotarou Tennouji](https://drive.google.com/open?id=162sPPmOUwdMt9--u8YjLnjBif51wrfTR), [Kotori Kanbe](https://drive.google.com/open?id=19C90J27svoba3MwmExuuePYuPnZze0dk), [Lucia Konohana](https://drive.google.com/open?id=1hfNc5GROWLUCvqSDlJMCBwMZObiwSj-W), [Midou](https://drive.google.com/open?id=1rrYu7wnWBlwNrrKZXJ3_uiOXDvuLFy4I), [Nishikujou Touka](https://drive.google.com/open?id=1DxKWZNM_HDukEzis35CsrtV05_J4AQG5), [Ohtori Chihaya](https://drive.google.com/open?id=1dRRw_Fu0c--fI7jZdnWTno0Yv2BwygKE), [Ohtori Sakuya](https://drive.google.com/open?id=11dmexLzeiCtyNgGpEVed6Cq9SGeDn63v), [Pani](https://drive.google.com/open?id=19aEc2fhazvzPCK2NnaVy1cE_o7705ZIp), [Shimako](https://drive.google.com/open?id=1Ky7q2COix3eLfPBXjqQTPFJkPvPAMyXW), [Shizuru Nakatsu](https://drive.google.com/open?id=1lb5Dxxbi9pABPQMzY82zo5Qqt1MMbxmJ), [Yoshino Haruhiko](https://drive.google.com/open?id=1WrUkqFOJx2EZmOd6iaJhz8wV151RTJly)
 
+つづく
 ![Rewrite series preview](https://i.postimg.cc/NjcW4GBB/Mystery-Online-vj-Hyp-T77kl.png)
 
 ## Rick & Morty: Pocket Mortys
@@ -398,10 +420,11 @@ The first category you might find is called "Favorite" and when you try to devel
 ![RD series preview](https://i.postimg.cc/m2qvF36z/Mystery-Online-66p6q-Olm-CG.png)
 
 ## Rose Guns Days
-**There are 2 character in this series:**
+**There are 12 character in this series:**
 
-[Maiougi Stella](https://drive.google.com/open?id=1tafl3YFqK1zjQk7Ne_awl9fIUO7u1A0M), [Meryl Tanashi](https://drive.google.com/open?id=1IBij8D_ne0lf1znZs4_RBQggZGtm8hl4)
+[Claudia Kurosaki](https://drive.google.com/open?id=1OAp0Z2dW0bPuIzEuCWMoFoPSnIWQapbk), [Hotarubi Saijou](https://drive.google.com/open?id=1ZuiWgL3T_tC3TWD50TNVMTyFxCZmrIym), [Julie Hayashibara](https://drive.google.com/open?id=1r4mPEY_pP6wUBVoBBrFo2kSRnztEcX35), [Jun Amakawa](https://drive.google.com/open?id=1zj1eQ8ufDcvxA4X-iFn0qyhiNPow7hc8), [Lee Meixue](https://drive.google.com/open?id=14ARgvmBbGiyUYXT1g1y6ThE1MJXQwV5H), [Leo Shishigami](https://drive.google.com/open?id=1LWzYzr-KphQaK-4jAobp4La384dZBqUR), [Maiougi Richard](https://drive.google.com/open?id=1qmuTW4Vm8NJ0dNkI1PJaeLhWsgnmIbcW), [Maiougi Stella](https://drive.google.com/open?id=1tafl3YFqK1zjQk7Ne_awl9fIUO7u1A0M), [Meryl Tanashi](https://drive.google.com/open?id=1IBij8D_ne0lf1znZs4_RBQggZGtm8hl4), [Rose Haibara](https://drive.google.com/open?id=12Iip0nDyv9Cz_nltzDpB-Equ6ybRfJgi), [Sun Zilong](https://drive.google.com/open?id=1T7lsMF7PEBLeCbkYc49fDOIoTRhKBT95), [Wang Yuanhong](https://drive.google.com/open?id=1XwZnSvRhXhXxkFsYfHM4DhEfywnd-jIn)
 
+つづく
 ![RGD series preview](https://i.postimg.cc/FKP8NjcH/Mystery-Online-YHZt-QYWCu-D.png)
 
 ## Saya no Uta
@@ -430,6 +453,7 @@ The first category you might find is called "Favorite" and when you try to devel
 
 [Akiha Rumiho](https://drive.google.com/open?id=1J7NjL23gWmhrS2OA0z1Z4N2tUDtiGZJU), [Alexis Leskinen](https://drive.google.com/open?id=1wvYYJwoEgGZLyO95Wkcgssh4Zf_05qDx), [Hashida Itaru](https://drive.google.com/open?id=1kPJDiKW6NFGKxjc6vrFMsfVNfdzJ04Ps), [Makise Kurisu](https://drive.google.com/open?id=1tzuySOD0Qew1gQ-MKUraXnEi6wKDs7pb), [Maho Hiyajo](https://drive.google.com/open?id=15ksmPrNbdYySiq9Ul0wrKkXktv7Jl4OY), [Mayuri Shiina](https://drive.google.com/open?id=1X0lEFnVi0-_rEBYemzQtCF1F88rueDSz), [Moeka Kiryu](https://drive.google.com/open?id=1C8vAL4Jdis-5WhKHPQJi5bU_OsgcVd0k), [Okabe Rintarou](https://drive.google.com/open?id=17aRtpTcUFPCzf4hJzrF6t8eRUXoYkFKw), [Suzuha Amane](https://drive.google.com/open?id=1w-F-FzM7hPcQimAVt7jU9xTKBzWjrwXb), [Shido](https://drive.google.com/open?id=1WJJPGxiJV5kYc0exjkBxvDHBYtP4K2-u), [Tennouji Nae](https://drive.google.com/open?id=1zkAfoiaE9R7tr2O2je2L-yyYZjkrltru), [Tennouji Yugo](https://drive.google.com/open?id=1_jWAdZXGeutXWJ7WYTc7mVx01wQ34Rcm), [Urushibara Luka](https://drive.google.com/open?id=14rL0OYLFsTFneUItUC1vshObzrJhNqDv)
 
+つづく
 ![S;G series preview](https://i.postimg.cc/4Nn5cxYb/Steins-Gate.png)
 
 ## Subarashiki Hibi
@@ -444,6 +468,7 @@ The first category you might find is called "Favorite" and when you try to devel
 
 [Amane Suou](https://drive.google.com/open?id=15YQ5ZoqGVfR5sC1tjn4OMoS8c1c2bUO0), [Asako Kusakabe](https://drive.google.com/open?id=1m-Ns2vzJZ9UU1igNO6MfJHyeR7KEsoER), [Captain Agness Garrett](https://drive.google.com/open?id=1FnPdgGLKv1vqBMdMNGdWdAiuV9KVQQ0e), [Chiara Farrell](https://drive.google.com/open?id=1MCL3HTmK_ehb4V3Yb_vvJvWGokaRaYeR), [Chizuru Tachibana](https://drive.google.com/open?id=1PXikl81bYlPjReEwXJmPa4Zry3tDk_F0), [Edward Walker](https://drive.google.com/open?id=1D_GeRTYc-AJqwZyz4v2IqzJ87HZXW7Zi), [Father of Sachi](https://drive.google.com/open?id=1Us-12AMlh5d3CKjGW5Jufe8mYYDjlIF1), [Goddess](https://drive.google.com/open?id=1yqQ_PfMLVolRDqNhmQ1h_mWkhIdTHggC), [Heath Oslo](https://drive.google.com/open?id=1VjNb-HW1OD9t-4VhcuOnnJKXyhxrc8A-), [Ibuki Haruna](https://drive.google.com/open?id=1kzhJO7exvWYcp0Ep7MCPux3HBF2OmSE5), [Kazami Kazuki](https://drive.google.com/open?id=1RB0V14Gr1legeWynONSE5zampo0IC3m6), [Kazami Satoko](https://drive.google.com/open?id=123Ysxj_ebbrCvF2-cN3zPrQbfxnmg9Or), [Kazami Yuuji](https://drive.google.com/open?id=1u8TNWyT6MIyQqzs5638DM-2hHIbhy1g3), [Irisu Kiyotaka](https://drive.google.com/open?id=1o9BWyF1Hs80wpPi5aeIfdLR0j70AyBa6), [Marin](https://drive.google.com/open?id=13V8cuZ7D7bVFrMoR-5WL-qgFkZs6ShTt), [Marion Garland](https://drive.google.com/open?id=1lonfE6ruM296YHLL9Tfxft9jV7nZWwSE), [Megumi Komori](https://drive.google.com/open?id=1VaoECckrup_V_PGRm7lmlOT1TRoJuXR2), [Mother of Sachi](https://drive.google.com/open?id=1zgZ6ydfRq3YjSzpb7-B6Wa1RKXu2p335), [Nyanmel](https://drive.google.com/open?id=10tWUGQVlVCVRw9yLYzAcXABQsWPnp_dp), [Professor Dave](https://drive.google.com/open?id=1fkwfWt1ziHGXn193ckhRN48jNJEe6wDH), [Ritsu Koide](https://drive.google.com/open?id=1TLjkXhhfDyRxwwy6ll5T3uVuURVLfhKO), [Sachi Komine](https://drive.google.com/open?id=1n-VLQ3b_UnWnCG1sMJrqPsiCflFtsR--), [Sakuma Minori](https://drive.google.com/open?id=1t-rJg0I827XOefBEBFen-IoVmai6hOwV), [Sakurai Mifuyu](https://drive.google.com/open?id=17NPhHCwi-WYZBOQA1W6IO_TIzn4jFsgc), [Tunafish Man](https://drive.google.com/open?id=15oxJgcJC3nGtjzBW9WUULSExZOQgWWX5), [Yamamoto](https://drive.google.com/open?id=1DwCzWJ6fHFyht2cCN6VCBriTGMPQeP1B), [Sakaki Yumiko](https://drive.google.com/open?id=1OrHwaWlHrnBl_4qnFtT0_67KCVssYNOa), [Zoey Graham](https://drive.google.com/open?id=1G-lm_twXB3iNeTqxLh1fh2G-oXfL0XpK)
 
+つづく
 ![Grisaia series preview](https://i.postimg.cc/J49bBcVM/Grisaia.png)
 
 ## The House in Fata Morgana
@@ -472,6 +497,7 @@ The first category you might find is called "Favorite" and when you try to devel
 
 [Aketashi Yui](https://drive.google.com/open?id=1abRBfyKxcApmuSBXcplvdp3btLoGaW_E), [Azusa Inui](https://drive.google.com/open?id=1q07exJQV2gr1yqFKklujnEuEB0cK2WCI), [Bandou Tarou](https://drive.google.com/open?id=15j3iLpICiXPAeyHsfKSrlTaAeEr4-NaP), [Delinquents](https://drive.google.com/open?id=1bb2_AwD5PD2oUZTAeHXEc11geCXlJdF1), [Ganaha You](https://drive.google.com/open?id=1TLCkbmryQ-tYPEYq3Uota5YPdlKErm9N), [Hanako Tanaka](https://drive.google.com/open?id=1rgpcbFV7Dy3YfN18W6XGjp5bC3qDvFc4), [Ayumi Houjou](https://drive.google.com/open?id=1z9W6e0bR8ONdsdcjIG27pInUuENw6fEU), [Jitou Hirato](https://drive.google.com/open?id=1zNQVZUZzimBR9ZXQ5t5_CsJg4B9wX-nn), [Kaede Shiromiya](https://drive.google.com/open?id=1da_kaUDN6ECSleaM-CHvZzUdZRX0ojVm), [Katase Kochou](https://drive.google.com/open?id=1b17yOK14AureuexTyxMmxOg58MV37Iz-), [Katase Renna](https://drive.google.com/open?id=12yQtJTpNK4Cx7hJgIs7pTmIuBpCQ61qu), [Kumiko Kasai](https://drive.google.com/open?id=1BeV0F1SJ89oLlMZZMHB9TcbVtZk1Vewu), [Kumino Hide](https://drive.google.com/open?id=1_vrHj6o0BNHnbJh3sD3nMG2cOp37jJL9), [Maika Katoka](https://drive.google.com/open?id=1TIVfwsma3hLdqKrdr7FoBvt1bNOXPi_N), [Maki Koshigoe](https://drive.google.com/open?id=1PVn-DNkShObfys1wACWllfYTo1WRdJcC), [Makoto Tsujidou](https://drive.google.com/open?id=1783RnwWxaU7XHfB1Sk9Ee_Ip_SDGRvoY), [Matsuda Minami](https://drive.google.com/open?id=1FuxeSpeVeypIWxBesCjiDDT-q99ghyuh), [Mii Karasuma](https://drive.google.com/open?id=1ShSfYObqNTJxBBm4h1qPu81TMSGtdXBi), [Miou](https://drive.google.com/open?id=1N37dhKUz8EW0Z2kossENppLJk-KFdQVR), [Mito Kakusuke](https://drive.google.com/open?id=1jZMQMSX0U4E6z5JYGd_AFhdt6WdYbyiZ), [Saeko Hase](https://drive.google.com/open?id=1eNj2FMVkgKaUiPwi8Cx7d_53lqhapE8f), [Sagami Yamamoto](https://drive.google.com/open?id=1zTm_gkpZQynme6wo2XxSutP4X1sVMMfk), [Shou](https://drive.google.com/open?id=1vxo3DgGLdcVXfnjrQiKJ2g2CJxQv2uo_), [Tiara Ichijou](https://drive.google.com/open?id=1zuBg_pzq1ksu6Jv8tNmxVnJnpQBCUy9Q), [Tsujidou Ai](https://drive.google.com/open?id=1JenvpjJu1CvVy7AK_LnX1_2gdncSc2hD), [Tsujidou Makoto](https://drive.google.com/open?id=1bD4bW7OAfhhbg2Nocgk_5XPOBkSmhyRV), [Yoiko Mukouda](https://drive.google.com/open?id=1jzSTTuCgcXHfdtUGwVjPvbR5h8VIRNeu)
 
+つづく
 ![Tsujidou series preview](https://i.postimg.cc/LhdVmsNX/Mystery-Online-kg-Uq-XMy-GSj.png)
 
 ## Tsukihime
@@ -479,6 +505,7 @@ The first category you might find is called "Favorite" and when you try to devel
 
 [Arcueid Brunestud](https://drive.google.com/open?id=1FnkL222mBlpoVi16_VJ80VcTRSDKJ-tB), [Ciel](https://drive.google.com/open?id=1eqSMvEsVEtzFb1H6TAuVjwQzxD5oCKok), [Kohaku](https://drive.google.com/open?id=1O390ShVsSRQ3KqgSrwS2k_HShCdIVfMc), [Len](https://drive.google.com/open?id=1621m21uwuUQ2ZfyBolEvNcQ8FotcbwK5), [Tohno Shiki](https://drive.google.com/open?id=16PTLpw_4xKoP2l9w29hbLkpV0LWDYNks)
 
+つづく
 ![Tsukihime series preview](https://i.imgur.com/QHBzHPK.png)
 
 ## Umineko no naku koro ni
@@ -486,6 +513,7 @@ The first category you might find is called "Favorite" and when you try to devel
 
 [Chiester 00](https://drive.google.com/open?id=1mTTtI0ig3HUJD1azSwqGR8vvzJBdJqKO), [Chiester 410](https://drive.google.com/open?id=1gkuQJGra9WTSgonk65tKsrB6FM9aYwjw), [Chiester 45](https://drive.google.com/open?id=1gVTW3yFQti4yXNR5p4GCKSrHQihsOke-), [Chiester 556](https://drive.google.com/open?id=1bRAcVdft-0-ZURz7vvXCnL7OSGC-Xhp5), [Amakusa Juuza](https://drive.google.com/open?id=1efTx9y3cBR8AHD1vst5u0z7Xpk0ARBfH), [Ange Ushiromiya](https://drive.google.com/open?id=1Qx1nIXCF1jGsPEn4Kzi0b30XN_6cWHpF), [Battler Ushiromiya](https://drive.google.com/open?id=13_WeexWSfY_ODlojjpnyPNJna3AupGLq), [Beatrice](https://drive.google.com/open?id=1hwFtGPvrPNfWVdWgwvqnP086Ptan9Fq-), [Beatrice Castiglioni](https://drive.google.com/open?id=10ggzTYBAZ6LKNYlJVNd3nRE3hxBbK1CZ), [Bernkastel](https://drive.google.com/open?id=1xVK3iQy9BSJ2iM_p5JaRQ4kfszG3sfZ4), [Captain Kawabata](https://drive.google.com/open?id=1z2LiEkyEb4MIzqHGgsIBgO7mSzmImOfp), [Clair Vaux Bernardus](https://drive.google.com/open?id=1G2v133bMnjFLvbnKWpyPqCd_rCdxU8Sc), [Cornelia](https://drive.google.com/open?id=1L2ERt_excwh6Ki3CswiUuuz7jvyvSmoH), [Dlanor A. Knox](https://drive.google.com/open?id=1DHbFGvKlFem_o_1S1FOjCOi3bMJ54dLJ), [Erika Furudo](https://drive.google.com/open?id=1uCf446z6jsoAjAmarSmG6onkirg4DfX1), [Eva Ushiromiya](https://drive.google.com/open?id=1xxrL-bNb4xJAXIc0_cDj3_OBarJYkMyE), [Eva-Beatrice](https://drive.google.com/open?id=1BN63B6SrynQhAP7XHt3rmv-QneZD47z9), [Furfur](https://drive.google.com/open?id=13-Du_XQaOuVvlh-O14OCaDim2Qh7oo5_), [Gaap](https://drive.google.com/open?id=1DzpNS_QHdWZR1KLHQXyJJphXzyGo789q), [George Ushiromiya](https://drive.google.com/open?id=1Fyk65o-Aa-1D6suoyO1T8hP61pOR8WVe), [Gertrude](https://drive.google.com/open?id=10NkrkyduQOkbX2gAdOMA7-qeD5EjVat4), [Goat-kun](https://drive.google.com/open?id=15DKxhQC0KcttLe73vNyjZ6bC2z8yilWZ), [Gohda Toshiro](https://drive.google.com/open?id=1HsOD4xIY3a5eovVmuT9xdfeRA4gGC1ap), [Hideyoshi Ushiromiya](https://drive.google.com/open?id=1isQVIt3rAo22eDTOWsna0p_VGF5lYuSo), [Jessica Ushiromiya](https://drive.google.com/open?id=1db3WOjMhYp9MZupiS3lJ2O5PA7TnE_Gz), [Kanon](https://drive.google.com/open?id=1cGNGMn6LPE80dRZQjSgdtfJbyB7_SIYa), [Kasumi Sumadera](https://drive.google.com/open?id=1RYYIhZYURLv3zy_7H3dwNAELjPYD16Lu), [Kinzo Ushiromiya](https://drive.google.com/open?id=1qzcNB67ZTpbp_8jEsywk3qFHlWmYng7S), [Krauss Ushiromiya](https://drive.google.com/open?id=1tO0pviXlRWDXqqXtcPh0mzwCoBTsYZ9d), [Kumasawa Chiyo](https://drive.google.com/open?id=1Ae7owb6xR5De9X8VQckbSlR5MsxWFTzH), [Sabakichi Kumasawa](https://drive.google.com/open?id=1o-d5hqLqydP8hpjzopDI5pyvvhKIUNMA), [Kyrie Ushiromiya](https://drive.google.com/open?id=13u37W__tVD-juCvjZ3MKnmhZXU3d7krX), [Lambdadelta](https://drive.google.com/open?id=1pPf2UVO-iCcq9grLtPfJGkM6KSDagXfd), [Lion Ushiromiya](https://drive.google.com/open?id=1UH1NxR9bW5IGujNpZ2WCGw90jRLeCRW1), [Maria Ushiromiya](https://drive.google.com/open?id=1tyoEiMSOSkk9f18_W1EFFJg0IM_GTDWH),[Nanjo Masayuki](https://drive.google.com/open?id=1MrHgiz5NUMXWe0OyjfsiW6jswozgr9FW), [Nanjo Terumasa](https://drive.google.com/open?id=1CI-GoFu7h6_nOauJgTmxyivVs7FXIKr2), [Natsuhi Ushiromiya](https://drive.google.com/open?id=1eSomrJiMDIRMi0eYT8U_WIj9c7BA7xQj), [Okonogi Tetsurou](https://drive.google.com/open?id=1oflK1mA9eSoWqwxR4EcLbxdzgup1c32D), [Professor Ootsuki](https://drive.google.com/open?id=1V8T-B1nU6ppDovMpBP3g3Z6Cw7Kppn4R), [Ronove](https://drive.google.com/open?id=11TYMOA-FiDl4EqZ7ZSFQfSwBSL02MyDp), [Rosa Ushiromiya](https://drive.google.com/open?id=19IVpWx4qLJgG92kJpQ-jQJjN-5huSUYZ), [Rudolf Ushiromiya](https://drive.google.com/open?id=1EmO-0liiko2Pb5bjscgRwAmcHfsY8YIa), [Sakutarou](https://drive.google.com/open?id=1cdYPc1PApLrIyFSXXrlNujRlqTnjFQtw), [Shannon](https://drive.google.com/open?id=1V4WyLJvgs0DPZw-bUk9w3dsDbWwMU3L2), [Lucifer](https://drive.google.com/open?id=1pqXEWN-yzc5PWHc9N5r8vXYLOCICs0jC), [Leviathan](https://drive.google.com/open?id=1RDWtFVgCV0mk2Nx3rtd_ZTaznqO5GWuH), [Satan](https://drive.google.com/open?id=1u00Gti0ym6s_RrFV96OlX3gXnyWiY9vl), [Belphegor](https://drive.google.com/open?id=11xcwIfJxlgxD-Lb-gtV_ctj6lz3c5Mdz), [Mammon](https://drive.google.com/open?id=154l9qBQZiwPbMAqTH_Wts1T909nnqdZm), [Beelzebub](https://drive.google.com/open?id=1PpvOszzUi_4XCAQvOhxYvKjop1X_0fMu), [Asmodeus](https://drive.google.com/open?id=1gjSN5YZ0bz4nhGBtGe6B_9uEZaOF4eWS), [Hachijo Ikuko](https://drive.google.com/open?id=1YN7tQPZyDseOFYyqW0jjzG0pZPHhf5eg), [Hachijo Tohya](https://drive.google.com/open?id=11Io6jmz3ZfRgVwpBEtIVB8bgrR5LsUPk), [Virgilia](https://drive.google.com/open?id=14aZaGdBFeVf8QBLdTE-wQm8dkEkI28xU), [Willard H. Wright](https://drive.google.com/open?id=1xchHq4XrzkXsA4YLvusfGwOG56jIAMB6), [Zepar](https://drive.google.com/open?id=1v_jf97rTkzE78cNdj2QKQJRM3vJ_gAFb)
 
+つづく
 ![Umineko series preview](https://i.postimg.cc/3wZp6syx/Umineko.png)
 
 ## Umineko OC
@@ -493,6 +521,7 @@ The first category you might find is called "Favorite" and when you try to devel
 
 [Andromalius](https://drive.google.com/open?id=181RKGmqVvI0BTf74TMIbaz-w-jYygphl), [Black Battler](https://drive.google.com/open?id=1TtFgT4rvs2_-B5Sx2Ru1LQ4u7iHEwzvJ), [Homurakastel](https://drive.google.com/open?id=1L-cYA8-i-3QGdARXrFj6Qg0DOlWe2Flo), [Lambdadoka](https://drive.google.com/open?id=1y_V6qtPLNZjmiDpxVgiGWXdctniMx4Op), [Maid Rena](https://drive.google.com/open?id=1_97hr4Vvw6ZQ6G_e69xv31-v6trR1Lo6), [NATSUHI](https://drive.google.com/open?id=1iRXJhbDI3QmjH7gOxPP5A4sgQUXHH2k4), [World Eater George](https://drive.google.com/open?id=164zYUjSPf6jKlLXbyAaTtizbu8UDhJsO), [Young Genji](https://drive.google.com/open?id=1cfK0wclC0S-HBGbR5w9WPkERCaQdaPHx), [Young Rosa](https://drive.google.com/open?id=161KyKXovzwbqdi8S40WuzaerA0LoVLrI)
 
+つづく
 ![Umineko OC series preview](https://i.postimg.cc/MTd7cCxF/Umineko-OC.png)
 
 
