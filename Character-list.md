@@ -43,6 +43,12 @@ The first category you might find is called "Favorite" and when you try to devel
 
 ![Ley-Line series preview](https://i.postimg.cc/3NfP128q/Mystery-Online-59qw1-ANw6q.png)
 
+### Air
+**There is 1 character in this series:**
+
+[Yukito Kunisaki](https://drive.google.com/open?id=1ThhJUIVfHTR1xUGhQkeTC4frjSeoKu_k)
+
+
 ### America
 **There is 1 character in this series:**
 
@@ -58,9 +64,9 @@ The first category you might find is called "Favorite" and when you try to devel
 ![Anejouki Naoko series preview](https://i.imgur.com/NgBGNBu.png)
 
 ## Angel Beats!
-**There are 2 characters in this series:**
+**There are 3 characters in this series:**
 
-[Otonashi Yuzuru](https://drive.google.com/open?id=1_CPzshLHedX8XXVatekq6Qw2tJf6k0lJ), [TK](https://drive.google.com/open?id=1mRcUammHO3DgIXHkZtyKwe0avdX3NeMC)
+[Otonashi Yuzuru](https://drive.google.com/open?id=1_CPzshLHedX8XXVatekq6Qw2tJf6k0lJ), [Shiina](https://drive.google.com/open?id=17dpW_Q-BfBVwX_eFfbupeMgzpE6hGa2Z), [TK](https://drive.google.com/open?id=1mRcUammHO3DgIXHkZtyKwe0avdX3NeMC)
 
 
 ![Angel Beats! preview](https://i.postimg.cc/rw0QBwcF/Angel-Beats.png)
@@ -100,6 +106,11 @@ The first category you might find is called "Favorite" and when you try to devel
 
 ![Chusingura46+1 series preview](https://i.imgur.com/MsWe9l6.png)
 
+### Ciconia No Naku Koro Ni
+**There are 6 characters in this series:**
+
+[Chloe Ironside](https://drive.google.com/open?id=17sN4veaIh-w_vJSaFJgJvFchaUyh19wi), [Koshka](https://drive.google.com/open?id=1yEDREb0eOQ1L_zuzeAJLgRY77nb7QO7y), [Lilja Viljakainen](https://drive.google.com/open?id=1aH8Gd7CYY-2k-rbRHA41FHF886wmMwDM), [Maricarmen](https://drive.google.com/open?id=12g1vAdH9kKCNvrR6V7iwridRSzZ6J_f6), [Miyao Mitake](https://drive.google.com/open?id=1krOEhVcCn73_5-a5QzZ9qn6-JWg_DRGI), [Okonogi Tetsurou](https://drive.google.com/open?id=1L7yr773MeZZGwtvJpuUzgxrlIt48h8tc), [Vier Dreissig](https://drive.google.com/open?id=1FxnC4F7psdr2nMDqbPDRNymZDjDOiTNv)
+
 ### Danganronpa
 **There are 93 characters in this series:**
 
@@ -136,7 +147,7 @@ The first category you might find is called "Favorite" and when you try to devel
 ![Ever17 series preview](https://i.postimg.cc/V6Y9kfyt/Ever17.png)
 
 ### Fatal Twelve
-**There are 4 characters in this series:**
+**There are 5 characters in this series:**
 
 [Alan Scorpion](https://drive.google.com/open?id=1ddi_sxM8M5nVtLDOuo8XZ_qlU1eu8DhM), [Goddess Parca](https://drive.google.com/open?id=1LbqtTuHNosV0v6zT6ypPpbbUOjnmdeiB), [Man in the Dream](https://drive.google.com/open?id=1CZQxdlbW5WLuajthZMwbd3tM_FAxDngN), [Miharu Mishima](https://drive.google.com/open?id=1lF-cWaZB7sUS9JGwN0N5D8F930twXVXY), [Odette Malencon](https://drive.google.com/open?id=1V3dkdGatZywQPlLMuSMM1VUJZWy68RNb)
 
@@ -150,9 +161,9 @@ The first category you might find is called "Favorite" and when you try to devel
 ![Fate/Grand Order series preview](https://i.imgur.com/qPMRJWG.jpg)
 
 ### Fate/Stay Night
-**There are 5 characters in this series:**
+**There are 7 characters in this series:**
 
-[Gilgamesh](https://drive.google.com/open?id=18M1f5QPECqfvA3v7PSd-KtVodCouD6g0), [Illyasviel von Einzbern](https://drive.google.com/open?id=1cElbzwS391P4nONvmgPEqgrHAgwi6gB0), [Kid Gil](https://drive.google.com/open?id=1X22fn4w0C25lfFsumuZfdu9sPS4YGGFw), [Medusa](https://drive.google.com/open?id=1Uu4-oAet0LnRQhLoBJIgB3iaDH0Y2FEP), [Rin Tohsaka](https://drive.google.com/open?id=14pz1TuEzxL8ZtVuOoiW1TAbUA5A_qWYp)
+[Caster](https://drive.google.com/open?id=1otsKpgr_y5xMAOAK0R-Xqwrt86EU-IIA), [Gilgamesh](https://drive.google.com/open?id=18M1f5QPECqfvA3v7PSd-KtVodCouD6g0), [Illyasviel von Einzbern](https://drive.google.com/open?id=1cElbzwS391P4nONvmgPEqgrHAgwi6gB0), [Kid Gil](https://drive.google.com/open?id=1X22fn4w0C25lfFsumuZfdu9sPS4YGGFw), [Sakura Matou](https://drive.google.com/open?id=1O6joeo1w9rZncQb6Tl_HeqQ7aLNuoB2J), [Rider](https://drive.google.com/open?id=1Uu4-oAet0LnRQhLoBJIgB3iaDH0Y2FEP), [Rin Tohsaka](https://drive.google.com/open?id=14pz1TuEzxL8ZtVuOoiW1TAbUA5A_qWYp), [Saber](https://drive.google.com/open?id=1XQJbB3pKBNaWDGA_TuwkFE06ngYKbXlp)
 
 ![Fate/Stay Night series preview](https://i.postimg.cc/pV0bPMfB/Mystery-Online-da-TJWh8f8x.png)
 
@@ -183,6 +194,11 @@ The first category you might find is called "Favorite" and when you try to devel
 [Madd](https://drive.google.com/open?id=1EkzDsczX0xRxcOoyCtDhHsQmSWuz8YIQ), [Shiona](https://drive.google.com/open?id=1PGI1DldHuCSIQWJwSz0zBaBrznokrLJ6), [Tipi](https://drive.google.com/open?id=1HUp6Ex8n4JE7V0fGZvn7Vc9S6H5z2U7L)
 
 ![Harmonia series preview](https://i.imgur.com/AcIcDp5.png)
+
+### Higanbana No Saku Yoru Ni
+**There are 25 characters in this series:**
+
+[Aya Souma](https://drive.google.com/open?id=1mBWvrrNWM8HQG2aqSMqOkb9WJwWdi49s), [Azami](https://drive.google.com/open?id=1IUcDWEXoBpU7qSZv-wOpOJxi_fGitFZL), [Black Tea Gentleman](https://drive.google.com/open?id=1ETiux94S7I-uq6hG1XYPWfNmnyczKJDL), [Hameln](https://drive.google.com/open?id=1h1P8dvLJbxR5vGrEQsvoaX-pXOsoftol), [Headmaster](https://drive.google.com/open?id=196hxLGSx3_Y3z188RKbZH6WpLI9_zdFF), [Higanbana](), [Hikaru Nihei](), [Izanami](), [Kanamori Yoshihito](), [Kyou](), [Marie Moriya](), [Masaaki Yoshikawa](), [Michiru Sakurada](), [Midori Kusunoki](), [Nafumi Shintani](), [Renoir](), [Sakunoshin](), [School Nurse](), [Shuichi Arimori](), [Sumire](), [Takeshi Nonomiya](), [Tomoko Okada](), [Youko Numada](), [Yukari Sakaki](), [Yuuki Noda]()
 
 ### Higurashi no naku koro ni
 **There are 18 characters in this series:**
