@@ -211,3 +211,5 @@ Below the text input is what we call the toolbar.
 * **/move['str:location']**: let's you move Location.(not sublocation.) (example: **/move Courtroom**)
 
 * **/subloc['str:sublocation']**: let's you move SubLocation. (example: **/subloc Hill**)
+
+* **/random['arg']**: lets you pick a random thing, arg being: character, sublocation or music. (example: **/random music**)
