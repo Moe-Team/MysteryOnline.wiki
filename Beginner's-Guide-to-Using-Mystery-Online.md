@@ -147,16 +147,16 @@ You can now close the Settings screen by clicking on the top right-hand corner (
 
 # Commands
 
-* **/roll['no_of_dice', 'die_type', 'mod']**: let's you roll dice. (example: /roll 1d20 or /roll 4dF (for fate dice))
+* **/roll['no_of_dice', 'die_type', 'mod']**: let's you roll dice. (example: **/roll 1d20** or **/roll 4dF** (for fate dice))
 
 * **/clear**: Clears current textbox.
 
-* **/color['color', 'text']**: colors text (as if you used the toolbar for it.) (example: /color red 'This is the truth')
+* **/color['color', 'text']**: colors text (as if you used the toolbar for it.) (example: **/color red 'This is the truth'**)
 
 * **/refresh**: same as ctrl+r
 
-* **/choice:['list_of_users', 'choice_text', 'options']**: Lets you make a choice popup on selected  or to everyone if nobody is selected. (example: /choice @user "Is this cool?" "Yes;No")
+* **/choice:['list_of_users', 'choice_text', 'options']**: Lets you make a choice popup on selected  or to everyone if nobody is selected. (example: **/choice @user "Is this cool?" "Yes;No"**)
 
-* **/move['str:location']**: let's you move Location.(not sublocation.) (example: /move Courtroom)
+* **/move['str:location']**: let's you move Location.(not sublocation.) (example: **/move Courtroom**)
 
-* **/subloc['str:sublocation']**: let's you move SubLocation. (example: /subloc Hill)
+* **/subloc['str:sublocation']**: let's you move SubLocation. (example: **/subloc Hill**)
