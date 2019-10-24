@@ -150,6 +150,28 @@ On the top left there is three tabs awaiting you.
 ![Music List](https://i.imgur.com/KArDgeb.png)
 * **Music List** Pulls music from musiclist.txt, in nice categories so you can find what you need, it also comes with a search function.
 
+## OOC Tab
+On the bottom right is another set, of four tabs waiting for you.
+
+![OOC Tab](https://i.imgur.com/QLutH3V.png)
+* **OOC** lets you talk across location, also used during events to not spam the main chat.
+
+![Online](https://i.imgur.com/r5xATKJ.png)
+* **Online** lets you see who is online, if you click on them you can see their character and location, it also lets you mute and PM users with the two buttons.
+
+![Volume](https://i.imgur.com/VKR7Kmk.png)
+* **Volume** lets you change various volume! (No way?)
+
+![Music](https://i.imgur.com/tdDkyKp.png)
+* **Music** Lets you play music! 
+The DL switch allows you to ignore any further music. 
+Music URL is where you go if you want to play a song that isn't in the list. Direct links and Youtube links are supported.
+The loop checkbox lets you decide if the next song you play will keep playing on a loop or not.
+The Hide Title checkbox, hides the title if like you wanna play a guessing game or something.
+
+
+
+
 ## Toolbar
 
 ![Toolbar](https://i.imgur.com/dgMJbx8.png)
