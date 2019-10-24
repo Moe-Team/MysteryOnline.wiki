@@ -112,7 +112,7 @@ So here, clicking on series will make you able to see every spoiler content from
 
 Now let's change tabs and go to Favorites!
 
-![Favorites](https://i.postimg.cc/SRWFtDjy/7-Main-Menu-Settings-Favorites.png)
+![Favorites](https://i.imgur.com/078b1RI.png)
 
 
 So Favorites has two similar functions to the whitelisting.
@@ -121,12 +121,16 @@ So Favorites has two similar functions to the whitelisting.
 
 * **Favorite your sfx**: Same thing basically, but with sound effects.
 
+* **Favorite your Sublocations**: Same thing for Sub-locations but with a sub-menu for each Locations.
+
 
 ![Favorite Chars](https://i.postimg.cc/8cZpHT5R/Fav-Char.png)
 
 
 ![Favorite SFX](https://i.postimg.cc/2jGSm7w1/Fav-Sfx.png)
 
+
+![Favorite Subloc](https://i.imgur.com/xnJvVGk.png)
 
 
 You can now close the Settings screen by clicking on the top right-hand corner (where it's written Close, duh). You can now **log in**!!
