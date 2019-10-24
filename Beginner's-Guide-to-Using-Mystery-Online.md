@@ -137,6 +137,14 @@ You can now close the Settings screen by clicking on the top right-hand corner (
 
 # Mystery Online
 
+# Toolbar
+
+![Toolbar](https://i.imgur.com/dgMJbx8.png)
+Below the text input is what we call the toolbar.
+* **Color** lets you choose what your next message color will be, sfx included.
+* **No Item** will let you choose an item to present from your Inventory.
+* **SFX** lets you choose a sound effect to play along with your message.(Receiver must also possess the sfx)
+
 # Right Click Menu
 
 ![RightClickMenu](https://i.imgur.com/tf7GkHa.png)
