@@ -137,20 +137,20 @@ You can now close the Settings screen by clicking on the top right-hand corner (
 
 # Mystery Online
 
-# Left Tab
+## Left Tab
 On the top left there is three tabs awaiting you.
 
-             ![Preview](https://i.imgur.com/KK2Oe4q.png)
+![Preview](https://i.imgur.com/KK2Oe4q.png)
 
 * **Preview** lets you see a preview, change your sprite position, flip it, and change sub-location.
 
-             ![Other](https://i.imgur.com/MMkvJYL.png)
+![Other](https://i.imgur.com/MMkvJYL.png)
 * **Other** lets you set your textbox tranparency, and the speed of the text display.
 
-             ![Music List](https://i.imgur.com/KArDgeb.png)
+![Music List](https://i.imgur.com/KArDgeb.png)
 * **Music List** Pulls music from musiclist.txt, in nice categories so you can find what you need, it also comes with a search function.
 
-# Toolbar
+## Toolbar
 
 ![Toolbar](https://i.imgur.com/dgMJbx8.png)
 Below the text input is what we call the toolbar.
@@ -158,7 +158,7 @@ Below the text input is what we call the toolbar.
 * **No Item** will let you choose an item to present from your Inventory.
 * **SFX** lets you choose a sound effect to play along with your message.(Receiver must also possess the sfx)
 
-# Right Click Menu
+## Right Click Menu
 
 ![RightClickMenu](https://i.imgur.com/tf7GkHa.png)
 
@@ -168,7 +168,7 @@ Below the text input is what we call the toolbar.
 * **Inventory**: Allows you to see the list of items presented, and create new ones. All you need is a direct link to a picture.
 * **DLC**: Allows you to download other people's character, if they put a link to it in the ini. (It fills out as people use characters you don't have.)
 
-# Keyboard shortcuts
+## Keyboard shortcuts
 
 * **ctrl+p** = open character select
 
@@ -176,7 +176,7 @@ Below the text input is what we call the toolbar.
 
 * **ctrl+r** = refresh MO (useful when adding new things without rebooting the program)
 
-# Commands
+## Commands
 
 * **/roll['no_of_dice', 'die_type', 'mod']**: let's you roll dice. (example: **/roll 1d20** or **/roll 4dF** (for fate dice))
 
