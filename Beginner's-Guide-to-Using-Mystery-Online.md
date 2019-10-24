@@ -137,6 +137,19 @@ You can now close the Settings screen by clicking on the top right-hand corner (
 
 # Mystery Online
 
+# Left Tab
+On the top left there is three tabs awaiting you.
+
+![Preview](https://i.imgur.com/KK2Oe4q.png)
+
+* **Preview** lets you see a preview, change your sprite position, flip it, and change sub-location.
+
+![Other](https://i.imgur.com/MMkvJYL.png)
+* **Other** lets you set your textbox tranparency, and the speed of the text display.
+
+![Music List](https://i.imgur.com/KArDgeb.png]
+* **Music List** Pulls music from musiclist.txt, in nice categories so you can find what you need, it also comes with a search function.
+
 # Toolbar
 
 ![Toolbar](https://i.imgur.com/dgMJbx8.png)
