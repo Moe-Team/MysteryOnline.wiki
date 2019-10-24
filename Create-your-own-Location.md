@@ -1,1 +1,1 @@
-Put a few 800x600 .jpg in a folder, put it inside /locations and you now have a location ready for use and distribution.
+Put a few **800x600** **.jpg** in a folder, put it inside **/locations** and you now have a location ready for use and distribution.
