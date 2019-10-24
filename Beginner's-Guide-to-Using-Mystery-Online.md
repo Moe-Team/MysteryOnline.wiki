@@ -78,7 +78,7 @@ Let's go to **Sound** for now.
 
 
 In this tab, you can change the volumes of the sounds, by default, it should all be to 100. To change the volume, just click on the number on the right and type the numerical value of your choice. You can actually do that in game, in a much more easier way.
-You can also enable music caching, so every song played is saved in the mucache folder. 
+You can also enable music caching, so every song played is saved in the mucache folder for later use and avoiding unnecessary download. 
 That's it for the Sound tab.
 
 
