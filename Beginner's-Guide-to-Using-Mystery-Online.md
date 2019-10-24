@@ -137,6 +137,16 @@ You can now close the Settings screen by clicking on the top right-hand corner (
 
 # Mystery Online
 
+# Right Click Menu
+
+![RightClickMenu](https://i.imgur.com/tf7GkHa.png)
+
+* **Location**: Allows you to switch location, unlike sublocations, Location are independent, the only way to communicate between location is through the OOC chat.
+* **Character**: Allows you to switch character, same menu from the login screen described above.
+* **Settings**: Allows you to change settings, also described above.
+* **Inventory**: Allows you to see the list of items presented, and create new ones. All you need is a direct link to a picture.
+* **DLC**: Allows you to download other people's character, if they put a link to it in the ini. (It fills out as people use characters you don't have.)
+
 # Keyboard shortcuts
 
 * **ctrl+p** = open character select
