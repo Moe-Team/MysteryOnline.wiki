@@ -74,10 +74,12 @@ You can now click on **'Display'** and it will open numerous other tabs: Sound, 
 Let's go to **Sound** for now. 
 
 
-![Sound](https://i.postimg.cc/zXr1RZP3/7-Main-Menu-Settings-Sound.png)
+![Sound](https://i.imgur.com/UGguLCJ.png)
 
 
-In this tab, you can change the volumes of the sounds, by default, it should all be to 100. To change the volume, just click on the number on the right and type the numerical value of your choice. You can actually do that in game, in a much more easier way. That's it for the Sound tab.
+In this tab, you can change the volumes of the sounds, by default, it should all be to 100. To change the volume, just click on the number on the right and type the numerical value of your choice. You can actually do that in game, in a much more easier way.
+You can also enable music caching, so every song played is saved in the mucache folder. 
+That's it for the Sound tab.
 
 
 Now let's go to **Other**.
