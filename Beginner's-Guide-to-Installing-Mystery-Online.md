@@ -28,7 +28,7 @@ If having trouble with the Windows build (false positives on the launcher, compa
 
 # Second step: installing the assets
 
-Now, you can get a few assets, from Characters, to Locations, Music, etc. 
+Now, you can get a few assets, these are all optional, from Characters, to Locations, Music, etc. 
 You will have to download a file and paste it in the Mystery Online folder.
 
 ## Characters
@@ -40,6 +40,7 @@ Here are the links of the files:
 
 If there are multiple packs, You should download them in this order, or else it might create some bugs so be careful. After you have downloaded this, you can put it in your character folder (which is in your Mystery Online folder) and extract it in the same manner as the build.
 
+You can also get individual characters from within the client via the DLC function.
 
 ## Locations
 
