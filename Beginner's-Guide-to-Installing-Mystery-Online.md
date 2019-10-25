@@ -33,7 +33,7 @@ You will have to download a file and paste it in the Mystery Online folder.
 
 ## Characters
 
-You can find a list of available characters [here](https://github.com/Moe-Team/MysteryOnline/wiki/Character-list).
+You can find a **list** of available characters [here](https://github.com/Moe-Team/MysteryOnline/wiki/Character-list).
 Here are the links of the files:
 
 **All the characters** (Complete Pack - 10/25/2019): [Mega](https://mega.nz/#!j7hxjSAb!G91YDE2S3SEvkYMZaLKaRohbdVVQDcHvug9YbxXdads), [Google Drive](https://drive.google.com/open?id=1CgK03nio7xT4WwA6Gyw-GTUcKaM6oUFx)
