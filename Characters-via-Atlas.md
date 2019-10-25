@@ -108,6 +108,7 @@ In this folder a text document has to be created called "settings.txt". The cont
     sprites = sprites.atlas
     icons = icons.atlas
     download = [Your Character's ZIP file Download Link]
+    version = [Number]
     [spoiler]
     sprites: 01,02,03
     sprites2: 04,05
@@ -124,6 +125,7 @@ In the same way, you can flag sprites as nsfw, and CGs as CGs (in which case the
 After the text document has been saved, the only thing left is to include the 60x60 placeholder icon for selection called "avatar". 
 
 After that, you can see there is a "download =" line, which means you can put a download link to it. This enables the DLC function, a neat function that allows people to download a character from the client itself! You just need to make a ZIP, and I mean it, it only works if it's a ZIP where you put the folder of your character. Then upload it to our Drive and add the link to the ini, and voila! Save and you're basically done, though there is one more step if you will.
+If you want to update a char previously made, you can unatlas it with [this tool](https://cdn.discordapp.com/attachments/179998381316374529/637382962597462046/Unatlaser.exe), after that you will get a folder where you can re-atlas later after you updated whatever you wanted to update. However, since people already have a folder named after your character (unless you never shared it), you have to add a new line called "version". After reuploading it on the drive and adding the link, add the line "version = 2" (it doesn't have to be 2 but you get the idea)
 
 With all this you have created your very own character to be used on MO. All that rests now is to see if it works. If it does, you fucked up... or my guide is shit...
 It works? Haza!! You did it. Now you can enjoy that slutty character you always wanted to be from that one ambiguous VN, or that one villain that never got the attention he deserved!
@@ -132,3 +134,14 @@ You may consider adding it to a ZIP (make sure this second ZIP has the DLC link)
 ## Sharing is caring
 
 ZIP and share the download link.
+
+
+### Various pieces of advice
+
+- For icons, make sure the expression of the character is visible over it showing the body, after all people can visualize the different poses thanks to the tooltip preview.
+- For avatars however, you can take a step back, it's not bad if it's further than the icon, in fact, as long as the character is recognizable it's good.
+- Please, no blurry avatar, also not NSFW or spoilerish if you can.
+- Don't crop them up too much to fit, it won't look good.
+- Folders are annoying to change later on, if you want to give your character a funny nickname, do it in the .ini file where you can easily change it later, since changing the folder for you won't make the previous one disappear for other users.
+- Avoid having more than 10 sprites/CG in the same sheet for atlas, for performance reasons.
+- Icons don't need to match the number of sprites you have on each sheets, in fact, my advice is to make your icons 422x422 since it'll fit 100 icons per sheets perfectly!
