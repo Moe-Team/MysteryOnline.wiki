@@ -111,7 +111,7 @@ The first category you might find is called "Favorite" and when you try to devel
 ### Ciconia No Naku Koro Ni
 **There are 7 characters in this series:**
 
-[Chloe Ironside](https://drive.google.com/open?id=17sN4veaIh-w_vJSaFJgJvFchaUyh19wi), [Koshka](https://drive.google.com/open?id=1yEDREb0eOQ1L_zuzeAJLgRY77nb7QO7y), [Lilja Viljakainen](https://drive.google.com/open?id=1aH8Gd7CYY-2k-rbRHA41FHF886wmMwDM), [Maricarmen](https://drive.google.com/open?id=12g1vAdH9kKCNvrR6V7iwridRSzZ6J_f6), [Miyao Mitake](https://drive.google.com/open?id=1krOEhVcCn73_5-a5QzZ9qn6-JWg_DRGI), [Naima](https://drive.google.com/open?id=1EaouAH23cms1Nr5oE4jYGa7MFNdciwlc), [Okonogi Tetsurou](https://drive.google.com/open?id=1L7yr773MeZZGwtvJpuUzgxrlIt48h8tc), [Vier Dreissig](https://drive.google.com/open?id=1FxnC4F7psdr2nMDqbPDRNymZDjDOiTNv)
+[Chloe Ironside](https://drive.google.com/open?id=17sN4veaIh-w_vJSaFJgJvFchaUyh19wi), [Koshka](https://drive.google.com/open?id=1yEDREb0eOQ1L_zuzeAJLgRY77nb7QO7y), [Lilja Viljakainen](https://drive.google.com/open?id=1aH8Gd7CYY-2k-rbRHA41FHF886wmMwDM), [Maricarmen](https://drive.google.com/open?id=12g1vAdH9kKCNvrR6V7iwridRSzZ6J_f6), [Miyao Mitake](https://drive.google.com/open?id=1krOEhVcCn73_5-a5QzZ9qn6-JWg_DRGI), [Naima](https://drive.google.com/open?id=1EaouAH23cms1Nr5oE4jYGa7MFNdciwlc), [Okonogi Tetsurou](https://drive.google.com/open?id=1L7yr773MeZZGwtvJpuUzgxrlIt48h8tc), [Sujatha](https://drive.google.com/open?id=1t_zEwjWMEISeQ5bCmdPXd0isW5AQqg6c), [Vier Dreissig](https://drive.google.com/open?id=1FxnC4F7psdr2nMDqbPDRNymZDjDOiTNv)
 
 つづく
 
