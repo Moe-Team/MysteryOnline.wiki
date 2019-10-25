@@ -96,19 +96,38 @@ This in turn will create the following in your folder:
 - icons.atlas
 - icons-0 (1, 2, 3 etc will appear if the dimensions do not cover the total amount)
 
-Next up, the 2 newly created files, of both icons and sprites, will be placed in a folder that is /YourCharacter/. In this folder a text document has to be created called "settings.txt". The contents of the text document should contain the following:
+Next up, the 2 newly created files, of both icons and sprites, will be placed in a folder that is /YourCharacter/. 
+
+### How to Ini
+
+In this folder a text document has to be created called "settings.txt". The contents of the text document should contain the following:
 
     [character]
     name = [Your Character]
-    series = [Your Character's Series]
+    series = [Your Character's Series], [Your Character's Series 2], [Your Character's Series 3]
     sprites = sprites.atlas
     icons = icons.atlas
+    download = [Your Character's ZIP file Download Link]
+    [spoiler]
+    sprites: 01,02,03
+    sprites2: 04,05
+    sprites3: 06,14,15,16
+    [nsfw]
+    sprites: 04,05,06,07,08
+    [CG]
+    sprites: 14,15,16
+
+Now you're probably wondering, what the heck is this? Basically you have to input information regarding the files you just created. First, the character's series is the category under which your character will be displayed. Then, separated by a comma, you can add a subseries, or a second series. For instance Steins;Gate would be Series 1, and Steins;Gate 0 would be Series 2. Of course it's useless to add subseries if you don't have sprites and CGs in relation with those subseries. This will allow you to flag your characters in spoilers for specific series, and will allow people to be able to use some spoiler sprite of the first game even if they didn't complete the second game (yet) for instance.
+As you can see, we have a space called [spoiler]. This is the place where you flag the sprites and CGs as spoiler. "sprites:" will take care of the first series' sprites, "sprites2:" of the second series, etc. Just need to input the name of the file, easy peasy.
+In the same way, you can flag sprites as nsfw, and CGs as CGs (in which case they'll be resized to 800x600 automatically so make your CGs 800x600 from the start). In fact, it is required of you to flag sprites as spoiler and nsfw to avoid, well, situations.
 
 After the text document has been saved, the only thing left is to include the 60x60 placeholder icon for selection called "avatar". 
 
+After that, you can see there is a "download =" line, which means you can put a download link to it. This enables the DLC function, a neat function that allows people to download a character from the client itself! You just need to make a ZIP, and I mean it, it only works if it's a ZIP where you put the folder of your character. Then upload it to our Drive and add the link to the ini, and voila! Save and you're basically done, though there is one more step if you will.
+
 With all this you have created your very own character to be used on MO. All that rests now is to see if it works. If it does, you fucked up... or my guide is shit...
 It works? Haza!! You did it. Now you can enjoy that slutty character you always wanted to be from that one ambiguous VN, or that one villain that never got the attention he deserved!
-BUT ONLY YOU CAN SEE IT. OH NO!!!
+You may consider adding it to a ZIP (make sure this second ZIP has the DLC link) so people can download it out of the client (though, in that case it is prefered that you make a pack of characters, if it's only one character, try asking someone who is making a pack to include your creation).
 
 ## Sharing is caring
 
