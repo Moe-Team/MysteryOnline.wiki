@@ -151,9 +151,9 @@ The first category you might find is called "Favorite" and when you try to devel
 ![Ever17 series preview](https://i.postimg.cc/V6Y9kfyt/Ever17.png)
 
 ### Fatal Twelve
-**There are 5 characters in this series:**
+**There are 6 characters in this series:**
 
-[Alan Scorpion](https://drive.google.com/open?id=1ddi_sxM8M5nVtLDOuo8XZ_qlU1eu8DhM), [Goddess Parca](https://drive.google.com/open?id=1LbqtTuHNosV0v6zT6ypPpbbUOjnmdeiB), [Man in the Dream](https://drive.google.com/open?id=1CZQxdlbW5WLuajthZMwbd3tM_FAxDngN), [Miharu Mishima](https://drive.google.com/open?id=1lF-cWaZB7sUS9JGwN0N5D8F930twXVXY), [Odette Malencon](https://drive.google.com/open?id=1V3dkdGatZywQPlLMuSMM1VUJZWy68RNb)
+[Alan Scorpion](https://drive.google.com/open?id=1ddi_sxM8M5nVtLDOuo8XZ_qlU1eu8DhM), [Goddess Parca](https://drive.google.com/open?id=1LbqtTuHNosV0v6zT6ypPpbbUOjnmdeiB), [Man in the Dream](https://drive.google.com/open?id=1CZQxdlbW5WLuajthZMwbd3tM_FAxDngN), [Miharu Mishima](https://drive.google.com/open?id=1lF-cWaZB7sUS9JGwN0N5D8F930twXVXY), [Odette Malencon](https://drive.google.com/open?id=1V3dkdGatZywQPlLMuSMM1VUJZWy68RNb, [Sofiya Priessnitz Alexeievna](https://drive.google.com/open?id=1X6XGA2i4u4Jpzy3sVhg1ZT5PlAUA-8SL)
 
 ![Fatal12 series preview](https://i.postimg.cc/vT2tKpNV/Fatal-Twelve.png)
 
