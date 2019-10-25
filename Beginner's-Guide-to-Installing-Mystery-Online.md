@@ -23,7 +23,8 @@ You can put it anywhere on your PC. Right-click on the file and click on "Extrac
 Now you can double click on Launcher.exe and it'll start up (it might take some time so be patient, it'll be faster the more you use it)
 
 If having trouble with the Windows build (false positives on the launcher, compatibility issues..), try the **Universal Build(8/17/2019):** [Mega](https://mega.nz/#!3ixBQQDL!veHL9Qpdpi0y0hKsPOgCW1dP-ty6QTtGQ_OHMGKThs4), [Google Drive](https://drive.google.com/open?id=1B8eqCYyzA2KbqqfFruAUz0Llu_L3AwWB)
-Note: Dristributions other than Windows are **highly** untested, but if you're gonna make it work, this is the build.
+
+**Note**: Dristributions other than Windows are **highly** untested, but if you're gonna make it work, Universal is the build for it.
 
 # Second step: installing the assets
 
