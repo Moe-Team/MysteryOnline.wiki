@@ -148,3 +148,5 @@ ZIP and share the download link.
 - Honestly, if the hair is cut at the top you might want to forget it, it won't look good, and hiding it by using the upper part of the screen won't work because you need to normalize the sprites so in any case it'll look bad.
 - If one or many sprites are off-center, you might want to do something about it.
 - If a sprite is very big horizontally, you can exceptionally center it to the point of going over the screen resolution (800x600), as long as it's not cut on the sides when you place the character on the right or the left, and it's always in the center of each position then it's good to god, though don't do that too much pls.
+- When naming a folder please put the first name and last name if you have one!
+- I advise when you have members of the same family to put the last name first for the name of the character folders so they'll be together in the category. It's not much really, you don't have to, I just personally like it.
