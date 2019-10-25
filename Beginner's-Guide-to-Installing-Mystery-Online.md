@@ -34,36 +34,28 @@ You will have to download a file and paste it in the Mystery Online folder.
 You can find a list of available characters [here](https://github.com/Moe-Team/MysteryOnline/wiki/Character-list).
 Here are the links of the files:
 
-**All the characters** (Complete Pack - 13/04/2019): [here](https://mega.nz/#!eqIXxa7T!RPV8sCOdkfgoCElX-_DScm9cV0FpAfUWGM9--nQpAFs)
+**All the characters** (Complete Pack - 10/25/2019): [Mega](https://mega.nz/#!Kr43EI5K!f8KUbIW9DaBwK15dt2wMkPNsbfzf6zFfmai0Q2kflhA), [Google Drive](https://drive.google.com/open?id=1BrINk7PDdve1-zGqPDEWEGhvuxS2AA9Q)
 
-
-**Character pack - Bancho's Birthday Edition** (11/04/2019)**(included in the latest complete pack)**: [here](https://mega.nz/#!4VMyUSpS!DzokCLROFLmVltZkkAn_NACe_Coiwym_ZVpObmSyCi0) {/!\ Before applying this pack, please download this [.bat](https://cdn.discordapp.com/attachments/431463843185819648/565988158630527002/Remover.bat) and run it inside the character folder, it is very important!}
-
-**Character pack - Mainstream Edition** (10/07/2019): [here](https://mega.nz/#!AY8Q1aRD!OqnHDR1dxLpSlPyoO_OvDnPLykE-Gp4aLXr5BtxstUQ)
-{/!\ Before applying this pack, please delete the character "Beatrice the Elder" from your character folder}
-
-**Character pack - Ciconia soon Edition** (30/09/2019): [here](https://mega.nz/#!lBtlkQYa!8i_Kp--aSNlneWQyuEHgEEE4maTBKx1hjFns0hv5Slc) /!\ there's a readme inside so follow the instructions or download this [.bat](https://cdn.discordapp.com/attachments/314466483189186562/628329786191642625/Remover.bat) and run it inside your character folder (don't forget to delete the readme once you're done either way)
-
-You should download them in this order, or else it might create some bugs so be careful. After you have downloaded this, you can put it in your character folder (which is in your Mystery Online folder) and extract it in the same manner as the build.
+If there are multiple packs, You should download them in this order, or else it might create some bugs so be careful. After you have downloaded this, you can put it in your character folder (which is in your Mystery Online folder) and extract it in the same manner as the build.
 
 
 ## Locations
 
 Locations are the places in which you're going to discuss and an important part of Mystery Online. These locations can be accessed via **right-click**, then **Location**. Know that each location is the equivalent of a different chatroom and you will not be able to talk to another user, unless you use OOC or PMs. This location contains **sublocations** that you can choose from just under the character preview. It doesn't do much except changing the background, but it means you won't be on the same background as other users if you change sublocation.
 
-Anyway, we have **13 locations** containing a variable amount of sublocations: 
+Anyway, we have **15 locations** containing a variable amount of sublocations: 
 
-**Chaldea** (FGO), **Courtroom** (Ace Attorney), **Danganronpa**, **Doom WAD - 8bitDM**, **Hakuryou** (Muv-Luv), **Hinamizawa** (Higurashi no naku koro ni), **LeMu** (Ever17), **Luna Beach** (Never7), **Morgana's Mansion** (The House in Fata Morgana), **Rokkenjima** (Umineko no naku koro ni), **Shelter** (Remember11) **Verbena** (Shuffle!) and **Shonan** (Tsujidou-san no Jun'ai Road)
+**Chaldea** (FGO), **Courtroom** (Ace Attorney), **Danganronpa**, **Doom WAD - 8bitDM**, **Hakuryou** (Muv-Luv), **Hinamizawa** (Higurashi no naku koro ni), **LeMu** (Ever17), **Luna Beach** (Never7), **Morgana's Mansion** (The House in Fata Morgana), **Rokkenjima** (Umineko no naku koro ni), **Shelter** (Remember11),**Shonan** (Tsujidou-san no Jun'ai Road) **Verbena** (Shuffle!) and **Yamato**
 
-**Location pack:** [here](https://mega.nz/#!e6YzmKra!n2WeJkNMHKk9C2GbGsqri4EhvV0mVmz2SbWd4GZ6gg4)
+**Location pack:** [Mega](https://mega.nz/#!qv43lCwS!lpscgstq8fWzkJSXlGPX_DqLWAcNaV3OuEBRXizTekg), [Google Drive](https://drive.google.com/open?id=1rD2UKfYTsb_G339qFzqPQGRo85rNRItt)
 
-You should download them in this order, or else it might create some bugs so be careful. After you have downloaded this, you can put it in your location folder (which is in your Mystery Online folder) and extract it in the same manner as the build.
+If there are multiple packs, You should download them in this order, or else it might create some bugs so be careful. After you have downloaded this, you can put it in your location folder (which is in your Mystery Online folder) and extract it in the same manner as the build.
 
 ## Music list
 
 Mystery Online is quite the heavy program now that we've added all this, don't you agree? That's for this reason we tried to save some space with the songs. In fact, you only need a text file, great isn't it? 
 
-**Latest music list:** [here](https://cdn.discordapp.com/attachments/375740291140943873/635265188584488971/musiclist.txt)
+**Latest music list:** [here](https://cdn.discordapp.com/attachments/375740291140943873/637268379522170930/musiclist.txt)
 
 Just paste it in your Mystery Online folder and replace the previous one and you're good to go! If you're asked to overwrite, then please do.
 
