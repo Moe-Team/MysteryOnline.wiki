@@ -208,8 +208,8 @@ Below the text input is what we call the toolbar.
 
 * **/choice:['list_of_users', 'choice_text', 'options']**: Lets you make a choice popup on selected  or to everyone if nobody is selected. (example: **/choice @user "Is this cool?" "Yes;No"**)
 
-* **/move['str:location']**: let's you move Location.(not sublocation.) (example: **/move Courtroom**)
+* **/move['str:location']**: let's you move Location (not sublocation.) (example: **/move Courtroom**)
 
-* **/subloc['str:sublocation']**: let's you move SubLocation. (example: **/subloc Hill**)
+* **/subloc['str:sublocation']**: let's you move Sublocation. (example: **/subloc Hill**)
 
 * **/random['arg']**: lets you pick a random thing, arg being: character, sublocation or music. (example: **/random music**)
