@@ -162,12 +162,13 @@ On the bottom right is another set, of four tabs waiting for you.
 ![Volume](https://i.imgur.com/VKR7Kmk.png)
 * **Volume** lets you change various volumes! (No way?)
 
-![Music](https://i.imgur.com/tdDkyKp.png)
+![Music](https://i.imgur.com/uiMOzcq.png)
 * **Music** Lets you play music! 
 The **DL** switch allows you to ignore any further music. 
 **Music URL** is where you go if you want to play a song that isn't in the list. Direct links and Youtube links are supported.
 The **Loop** checkbox lets you decide if the next song you play will keep playing on a loop or not.
 The **Hide Title** checkbox, hides the title if like you wanna play a guessing game or something.
+The **Reset** Button allows you to stop and reset the music for yourself, it might save you a restart in case of music bugs.
 
 
 ## Toolbar
