@@ -56,7 +56,7 @@ If there are multiple packs, You should download them in this order, or else it 
 
 ## Music list
 
-Mystery Online is quite the heavy program now that we've added all this, don't you agree? That's for this reason we tried to save some space with the songs. In fact, you only need a text file, great isn't it? 
+Mystery Online is quite the heavy program now that we've added all this, don't you agree? That is why we tried to save some space with the music. In fact, you only need a text file, great isn't it? 
 
 **Latest music list:** [here](https://cdn.discordapp.com/attachments/375740291140943873/637635458565931009/musiclist.txt)
 
