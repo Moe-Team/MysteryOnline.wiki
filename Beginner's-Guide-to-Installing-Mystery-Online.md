@@ -48,7 +48,7 @@ Locations are the places in which you're going to discuss and an important part 
 
 Anyway, we have **15 locations** containing a variable amount of sublocations: 
 
-**Chaldea** (FGO), **Courtroom** (Ace Attorney), **Danganronpa**, **Doom WAD - 8bitDM**, **Hakuryou** (Muv-Luv), **Hinamizawa** (Higurashi no naku koro ni), **LeMu** (Ever17), **Luna Beach** (Never7), **Morgana's Mansion** (The House in Fata Morgana), **Rokkenjima** (Umineko no naku koro ni), **Shelter** (Remember11),**Shonan** (Tsujidou-san no Jun'ai Road) **Verbena** (Shuffle!) and **Yamato**
+**Chaldea** (FGO), **Courtroom** (Ace Attorney), **Danganronpa**, **Doom WAD - 8bitDM**, **Hakuryou** (Muv-Luv), **Heavenly Host** (Corpse Party), **Hinamizawa** (Higurashi no naku koro ni), **LeMu** (Ever17), **Luna Beach** (Never7), **Morgana's Mansion** (The House in Fata Morgana), **Rokkenjima** (Umineko no naku koro ni), **Shelter** (Remember11),**Shonan** (Tsujidou-san no Jun'ai Road) **Verbena** (Shuffle!) and **Yamato**
 
 **Location pack:** [Mega](https://mega.nz/#!qv43lCwS!lpscgstq8fWzkJSXlGPX_DqLWAcNaV3OuEBRXizTekg), [Google Drive](https://drive.google.com/open?id=1rD2UKfYTsb_G339qFzqPQGRo85rNRItt)
 
