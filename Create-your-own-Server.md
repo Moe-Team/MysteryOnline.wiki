@@ -1,2 +1,2 @@
 All the relevant settings are in **irc_channel_name.ini** .
-You can change **channel**, **server** and **port** in this file.
+You can change **channel**, **server** and **port** in this file. See this [tutorial](https://www.wikihow.com/Set-up-Your-Own-IRC-Channel-on-Freenode.Net) on how to claim an IRC channel on Freenode.
