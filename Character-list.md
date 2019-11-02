@@ -529,6 +529,12 @@ The first category you might find is called "Favorite" and when you try to devel
 つづく
 ![Umineko OC series preview](https://i.postimg.cc/MTd7cCxF/Umineko-OC.png)
 
+## Your Turn To Die
+**There are 4 characters in this series:**
+
+[Alice Yabusame](https://drive.google.com/open?id=134v8KRfQF5-cgUTI66T-8X_m3uAoTj6M), Kai Satou, [Miley Sue](https://drive.google.com/open?id=1STyGr6hsowFLF1nxW_aaYBsFYy0TeDLe), Rio Ranger, Tia Safalin
+
+つづく
 
 # Credits
 All Danganronpa 3 fan-sprites were made by [Bastart13](https://bastart13.tumblr.com/), it includes Miaya Gekkôgahara (except a few), Kizakura Koichi, Ruruka Ando, Seiko Kimura, Izayoi Sonosuke, Great Gozu, Munakata Kyousuke, Chisa Yukizome, Juuzo Sakakura, Mitarai Ryota, Daisaku Bandai, Culprit, Tengan Kazuo, Reserve Student Sato
