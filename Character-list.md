@@ -532,7 +532,7 @@ The first category you might find is called "Favorite" and when you try to devel
 ## Your Turn To Die
 **There are 5 characters in this series:**
 
-[Alice Yabusame](https://drive.google.com/open?id=134v8KRfQF5-cgUTI66T-8X_m3uAoTj6M), Kai Satou, [Miley Sue](https://drive.google.com/open?id=1STyGr6hsowFLF1nxW_aaYBsFYy0TeDLe), Rio Ranger, Tia Safalin
+[Alice Yabusame](https://drive.google.com/open?id=134v8KRfQF5-cgUTI66T-8X_m3uAoTj6M), Kai Satou, [Miley Sue](https://drive.google.com/open?id=1STyGr6hsowFLF1nxW_aaYBsFYy0TeDLe), Rio Ranger, [Tia Safalin](https://drive.google.com/open?id=1zIb-tC8BdgHwEX-KfDJdWYQnVk5eNntK)
 
 つづく
 
