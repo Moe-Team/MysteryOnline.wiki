@@ -8,4 +8,4 @@ To add foreground to a sublocation, add a new image **called the same** as the *
 
 **Example**:
 * Witness.jpg -> Witness_foreground.png
-* FooBar.png -> FooBar_foreground.png
+* FooBar.jpg -> FooBar_foreground.png
