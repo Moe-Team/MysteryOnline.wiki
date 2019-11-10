@@ -16,13 +16,21 @@ Before we start, you might want to install an extraction program such as Winrar 
 
 The build is the base program, with this you can run the program pretty easily, with a limited access to characters and locations but it's not so bad.
 
-**Windows Build (10/30/2019):** [Mega](https://mega.nz/#!qyhwDYLA!NVW6xY6Upt_Wcz97JiHKGFh0VQUVYlyLlmW1579_Xmk), [Google Drive](https://drive.google.com/open?id=1qOtHz_3sFJs4YqUeWD8k-EWaHujg5UW4)
+**Windows Build v1.3.0 (11/10/2019):** [Mega](https://mega.nz/#!M8dmjAwJ!yujVgYhDWpq4hDg8eXxwALiMNiKDUSZu3sYD5zDCGxg), [Google Drive](https://drive.google.com/open?id=1bJQhP1rCon1ujS2gnQWnFYl3Tj7UGCOr)
 
-Now that you downloaded the link, you will get a file called Win-MysteryOnline(.rar)
+Now that you downloaded the link, you will get a file called Windows-MysteryOnline-v1.3.0(.zip)
 You can put it anywhere on your PC. Right-click on the file and click on "Extract here" to extract the folder Mystery Online.
 Now you can double click on Launcher.exe and it'll start up (it might take some time so be patient, it'll be faster the more you use it)
 
-If having trouble with the Windows build (false positives on the launcher, compatibility issues..) or using another distribution(**highly untested**), try the **Universal Build(10/30/2019):** [Mega](https://mega.nz/#!3rwiVIJZ!9ioy3O3NKj-KL--Qha56Hl3rXvA8zz4Q2PkIKdCFYCA), [Google Drive](https://drive.google.com/open?id=1KcBlumSwvVv3fQyLlvNLfhM721t9mm5y)
+If having trouble with the Windows build (false positives on the launcher, compatibility issues..) try the following build:
+
+**Windows Alternative Build(11/10/2019):** [Mega](https://mega.nz/#!ptM2AaoT!AJIiFoD3Q4Uqnwo3aFnU_JL9fZlwzNm865W48JXd4UQ), [Google Drive](https://drive.google.com/open?id=1j-VRi3cdGjkVHfU3ez8KcniHNdGont3G)
+
+If you're using **Linux or Mac OSX**, you can use the following build:
+
+**Universal Build(11/10/2019):** [Mega]
+(https://mega.nz/#!gsFAwQoT!bRqqHQ2JrJ6dIegQx4hqhro89Bg6zmMMh6O1w_8dEUs), [Google Drive]
+(https://drive.google.com/open?id=1xbUfAJ9B180_gFqVHEMQmKv0iHIsY84i)
 
 # Second step: installing the assets
 
