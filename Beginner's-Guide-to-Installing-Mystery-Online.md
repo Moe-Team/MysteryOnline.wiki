@@ -28,9 +28,7 @@ If having trouble with the Windows build (false positives on the launcher, compa
 
 If you're using **Linux or Mac OSX**, you can use the following build:
 
-**Universal Build(11/10/2019):** [Mega]
-(https://mega.nz/#!gsFAwQoT!bRqqHQ2JrJ6dIegQx4hqhro89Bg6zmMMh6O1w_8dEUs), [Google Drive]
-(https://drive.google.com/open?id=1xbUfAJ9B180_gFqVHEMQmKv0iHIsY84i)
+**Universal Build(11/10/2019):** [Mega](https://mega.nz/#!gsFAwQoT!bRqqHQ2JrJ6dIegQx4hqhro89Bg6zmMMh6O1w_8dEUs), [Google Drive](https://drive.google.com/open?id=1xbUfAJ9B180_gFqVHEMQmKv0iHIsY84i)
 
 # Second step: installing the assets
 
