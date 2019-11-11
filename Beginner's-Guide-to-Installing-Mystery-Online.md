@@ -16,7 +16,7 @@ Before we start, you might want to install an extraction program such as Winrar 
 
 The build is the base program, with this you can run the program pretty easily, with a limited access to characters and locations but it's not so bad.
 
-**Windows Build v1.3.0 (11/11/2019):** [Mega](https://mega.nz/#!g1UBlAyI!KSFtXY5wAoJiQvl-exV7VyJtXj3JD1fJbHPGctqivvs), [Google Drive](https://drive.google.com/open?id=1vmGU_uJinO1orGxIbCXLIR354ievExrz)
+**Windows Build v1.3.0 (11/11/2019):** [Mega](https://mega.nz/#!shFF1K4J!QOmtv7o70bEZyAQyIGw-dJbNEA97jeyFQha71YsycQo), [Google Drive](https://drive.google.com/open?id=1NAeCApNladwtIQfAqXh3OwovUCx8h4Dd)
 
 Now that you downloaded the link, you will get a file called Windows-MysteryOnline-v1.3.0(.zip)
 You can put it anywhere on your PC. Right-click on the file and click on "Extract here" to extract the folder Mystery Online.
@@ -24,11 +24,11 @@ Now you can double click on Launcher.exe and it'll start up (it might take some 
 
 If having trouble with the Windows build (false positives on the launcher, compatibility issues..) try the following build:
 
-**Windows Alternative Build(11/10/2019):** [Mega](https://mega.nz/#!w1VhSACB!yDyAZj8AWSLN1GP5FO3VxA2JZLyCsxl7WdCdCqDq1gg), [Google Drive](https://drive.google.com/open?id=1V2tzeOf4kn7NITQP6bQUfAu8QKFyplJb)
+**Windows Alternative Build(11/10/2019):** [Mega](https://mega.nz/#!A5dRCaAI!ODzIeJDcY-mZ-fyc5z3FnUK5JFNwJsCL0BTBYIdxn-Y), [Google Drive](https://drive.google.com/open?id=1u2u5yzc_MWHdMBaEacn8SGxbHB5nK-Up)
 
 If you're using **Linux or Mac OSX**, you can use the following build:
 
-**Universal Build(11/10/2019):** [Mega](https://mega.nz/#!dkdhTQAL!9Z3J8S0G_-PpyvtY7xMprcl86PWGRoObP9uGukPkNJc), [Google Drive](https://drive.google.com/open?id=1b8q0PK9c7q9-4iMdkadYdVjb3cith6G7)
+**Universal Build(11/10/2019):** [Mega](https://mega.nz/#!ctcjWYST!HCaAhKc6KfS7LOGzzHOIhhIy2Outlr3J2LMSjYsItwo), [Google Drive](https://drive.google.com/open?id=1VtniHhUr2ULSu91Qon1KLG0AEqiwO-cq)
 
 # Second step: installing the assets
 
