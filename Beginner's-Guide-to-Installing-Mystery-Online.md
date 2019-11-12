@@ -16,7 +16,7 @@ Before we start, you might want to install an extraction program such as Winrar 
 
 The build is the base program, with this you can run the program pretty easily, with a limited access to characters and locations but it's not so bad.
 
-**Windows Build v1.3.0 (11/11/2019):** [Mega](https://mega.nz/#!shFF1K4J!QOmtv7o70bEZyAQyIGw-dJbNEA97jeyFQha71YsycQo), [Google Drive](https://drive.google.com/open?id=1NAeCApNladwtIQfAqXh3OwovUCx8h4Dd)
+**Windows Build v1.3.1 (11/12/2019):** [Mega](https://mega.nz/#!FsEhySpC!7i0EUTzhfAuNhbW1i9o_4TXM2uTEvAWsfuPS-KVuMiY), [Google Drive](https://drive.google.com/open?id=1Qqr_65FDkGlt-5ks65Io7i2eKkYDC3ZE)
 
 Now that you downloaded the link, you will get a file called Windows-MysteryOnline-v1.3.0(.zip)
 You can put it anywhere on your PC. Right-click on the file and click on "Extract here" to extract the folder Mystery Online.
@@ -24,11 +24,11 @@ Now you can double click on Launcher.exe and it'll start up (it might take some 
 
 If having trouble with the Windows build (false positives on the launcher, compatibility issues..) try the following build:
 
-**Windows Alternative Build(11/10/2019):** [Mega](https://mega.nz/#!A5dRCaAI!ODzIeJDcY-mZ-fyc5z3FnUK5JFNwJsCL0BTBYIdxn-Y), [Google Drive](https://drive.google.com/open?id=1u2u5yzc_MWHdMBaEacn8SGxbHB5nK-Up)
+**Windows Alternative Build v1.3.1(11/12/2019):** [Mega](https://mega.nz/#!pwNHAaiI!9uP4XTiWbByKpQ9pXGpW1ngIerCla-IfGV8yT3OlfRs), [Google Drive](https://drive.google.com/open?id=1NPfXpKcQ2kSbtGlA54VPaC5huaM5i72B)
 
 If you're using **Linux or Mac OSX**, you can use the following build:
 
-**Universal Build(11/10/2019):** [Mega](https://mega.nz/#!ctcjWYST!HCaAhKc6KfS7LOGzzHOIhhIy2Outlr3J2LMSjYsItwo), [Google Drive](https://drive.google.com/open?id=1VtniHhUr2ULSu91Qon1KLG0AEqiwO-cq)
+**Universal Build v1.3.1(11/12/2019):** [Mega](https://mega.nz/#!dpN1QQab!ni4lT7iNGQ1ipYfZhMEfipqqt0T5hXK_PI2azWtjVxU), [Google Drive](https://drive.google.com/open?id=15TwC-LW4TFjv85qZrYOdPtpfy8K9fjdj)
 
 # Second step: installing the assets
 
