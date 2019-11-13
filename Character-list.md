@@ -561,6 +561,6 @@ Andromalius by [Renall](https://www.youtube.com/user/KingInPrussia)
 
 Several edits, like Mion's fansprites (base sprites were made by TheGuraGuraMan/TheGoldenSmurf), Shannon merge sprites, Lambdadelta with huge boobs, Magical Chef Gohda, Bernkastel nudes and merge, Beatrice nudes and merge, Erika nudes, etc by **M-anon**
 
-A bunch of Shuffle! and maid Rena sprites, were rendered/fixed/edited by Rena
+A bunch of Shuffle! and maid Rena sprites, were rendered/fixed/edited by [Rena](https://twitter.com/maid_rena)
 
 If there is more please tell the Devs to add the credits where it's due.
