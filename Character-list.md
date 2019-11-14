@@ -530,9 +530,9 @@ The first category you might find is called "Favorite" and when you try to devel
 ![Umineko OC series preview](https://i.postimg.cc/MTd7cCxF/Umineko-OC.png)
 
 ## Your Turn To Die
-**There are 5 characters in this series:**
+**There are 10 characters in this series:**
 
-[Alice Yabusame](https://drive.google.com/open?id=134v8KRfQF5-cgUTI66T-8X_m3uAoTj6M), Kai Satou, [Keiji Shinogi](https://drive.google.com/open?id=1STLlET-Ogin-pRe7jXZGTXhnSt4Mm_tC), [Miley Sue](https://drive.google.com/open?id=1STyGr6hsowFLF1nxW_aaYBsFYy0TeDLe), [Q-taro Burgerberg](https://drive.google.com/open?id=1qibdVcu3O6k2do9mH7QcpHzC4ynJKveD), Rio Ranger, [Sou Hiyori](https://drive.google.com/open?id=1BpZMpb2xDjb3vAJ0CLGTKl4ETnaytMcn), [Tia Safalin](https://drive.google.com/open?id=1zIb-tC8BdgHwEX-KfDJdWYQnVk5eNntK)
+[Alice Yabusame](https://drive.google.com/open?id=134v8KRfQF5-cgUTI66T-8X_m3uAoTj6M), Kai Satou, [Keiji Shinogi](https://drive.google.com/open?id=1STLlET-Ogin-pRe7jXZGTXhnSt4Mm_tC), [Miley Sue](https://drive.google.com/open?id=1STyGr6hsowFLF1nxW_aaYBsFYy0TeDLe), [Q-taro Burgerberg](https://drive.google.com/open?id=1qibdVcu3O6k2do9mH7QcpHzC4ynJKveD), Rio Ranger, [Sara Chidouin](https://drive.google.com/open?id=1BOgI04jIVm_mCB0m_RsO0Iih5knwzllY), [Sou Hiyori](https://drive.google.com/open?id=1BpZMpb2xDjb3vAJ0CLGTKl4ETnaytMcn), [Tia Safalin](https://drive.google.com/open?id=1zIb-tC8BdgHwEX-KfDJdWYQnVk5eNntK)
 
 つづく
 
