@@ -14,7 +14,7 @@ We're currently on version 1.1.0b
 
 Upon launch, a window will open and you will find this screen.
 
-![Login Screen](https://i.postimg.cc/W3jBKMLj/1-Main-Menu.jpg)
+![Login Screen](https://i.imgur.com/JGooShl.jpg)
 
 This seems pretty obvious, but you will have to type your username in the box where it's written "YourUsernameHere" for the first connection. In the screnshot, I decided to call myself "Red_Herring". 
 
@@ -40,6 +40,10 @@ In the example screenshot, I chose 'Myumyun'. If you want to confirm the charact
 
 You now know how to choose a character! Congrats.
 
+## Server
+
+This here menu is to [create](https://github.com/Moe-Team/MysteryOnline/wiki/Create-your-own-Server) or connect to different channels/servers.
+![Server menu](https://i.imgur.com/VcfIJco.png)
 
 ## Rules & Help
 
