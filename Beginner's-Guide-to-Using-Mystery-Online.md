@@ -43,7 +43,8 @@ You now know how to choose a character! Congrats.
 ## Server
 
 This here menu is to [create](https://github.com/Moe-Team/MysteryOnline/wiki/Create-your-own-Server) or connect to different channels/servers.
-![Server menu](https://i.imgur.com/VcfIJco.png)
+
+![Server menu](https://i.imgur.com/jrLiuo1.png)
 
 ## Rules & Help
 
