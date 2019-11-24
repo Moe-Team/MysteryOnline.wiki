@@ -284,7 +284,7 @@ The first category you might find is called "Favorite" and when you try to devel
 ### Mahoutsukai no Yoru
 **There are 7 characters in this series:**
 
-[Aozaki Aoko](https://drive.google.com/open?id=1pUjPMYQjscvrbo5QvMaX1myditVx-l1l), [Aozaki Touko](https://drive.google.com/open?id=1CvIDuqFh-dH7Ng0L8pV36HcJhaMixkUo), [Kumari Kojika](https://drive.google.com/open?id=1YO2TQd0BFKyffD_RPIdoJlKUiJOcnVO3), [Lugh Beowulf](https://drive.google.com/open?id=1oYIByIzN7n53HihCGglo5xzxZURPbjSc), [May Riddell Achelot](https://drive.google.com/open?id=1jRZgqMK3BDkjcRzn0D6ZSXkZFv-si3e1), [Robin](), [Ritsuka Suse](https://drive.google.com/open?id=1Bs3h9dIeO9uVd8SYvvOA_GKXYmgvRzxm)
+[Aozaki Aoko](https://drive.google.com/open?id=1pUjPMYQjscvrbo5QvMaX1myditVx-l1l), [Aozaki Touko](https://drive.google.com/open?id=1oZTga_rxN97rWSJRbk9edpxzTXHLdAUM), [Kumari Kojika](https://drive.google.com/open?id=1YO2TQd0BFKyffD_RPIdoJlKUiJOcnVO3), [Lugh Beowulf](https://drive.google.com/open?id=1oYIByIzN7n53HihCGglo5xzxZURPbjSc), [May Riddell Achelot](https://drive.google.com/open?id=1jRZgqMK3BDkjcRzn0D6ZSXkZFv-si3e1), [Robin](https://drive.google.com/open?id=1ATFjIE2nXt7DIzb-RLXPOvqJArTELrgY), [Ritsuka Suse](https://drive.google.com/open?id=1Bs3h9dIeO9uVd8SYvvOA_GKXYmgvRzxm)
 
 ![Mahoyo series preview](https://i.imgur.com/Dnpq0Be.png)
 
