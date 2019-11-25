@@ -16,7 +16,7 @@ Before we start, you might want to install an extraction program such as Winrar 
 
 The build is the base program, with this you can run the program pretty easily, with a limited access to characters and locations but it's not so bad.
 
-**Windows Build v1.3.3 (11/25/2019):** [Mega](https://mega.nz/#!lxNWCSIK!4uhfUG3HQE4VYu_UXfJtTVghYX4xIyoUYSlmHZOySFY), [Google Drive](https://drive.google.com/open?id=112kFWxWkBhugVcrDfFn-rGlBbozm7DpG)
+**Windows Build v1.3.3 (11/25/2019):** [Mega](https://mega.nz/#!wxsmHQ7C!0c0h6hgGn15YRnOO0t8k-_U7nM3X4eMH3NBVsOf7hWE), [Google Drive](https://drive.google.com/open?id=112kFWxWkBhugVcrDfFn-rGlBbozm7DpG)
 
 Now that you downloaded the link, you will get a file called Windows-MysteryOnline-v1.3.0(.zip)
 You can put it anywhere on your PC. Right-click on the file and click on "Extract here" to extract the folder Mystery Online.
