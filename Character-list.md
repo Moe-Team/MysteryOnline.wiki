@@ -130,9 +130,9 @@ The first category you might find is called "Favorite" and when you try to devel
 ![Doki Doki Literature Club series preview](https://i.imgur.com/0929953.png)
 
 ### euphoria
-**There are 4 characters in this series:**
+**There are 5 characters in this series:**
 
-[Kanae Hokari](), [Natsuki Aoi](https://drive.google.com/open?id=1uhiCwbBB3Dcw-ORRypbyR6oP_a1LXs-W), [Nemu Manaka](), [Rinne Byakuya]()
+[Kanae Hokari](), [Miyako Andou](https://drive.google.com/open?id=1J3-RIjaZZBShhEX52PMf-jjwcZ_Alx5N), [Natsuki Aoi](https://drive.google.com/open?id=1uhiCwbBB3Dcw-ORRypbyR6oP_a1LXs-W), [Nemu Manaka](), [Rinne Byakuya]()
 
 ![Euphoria series preview](https://i.imgur.com/rXNH3JS.png)
 
