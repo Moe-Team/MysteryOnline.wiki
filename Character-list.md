@@ -132,7 +132,7 @@ The first category you might find is called "Favorite" and when you try to devel
 ### euphoria
 **There are 4 characters in this series:**
 
-[Kanae Hokari](https://drive.google.com/open?id=1BBjr668rHId2wSPw0Sq7-6_jGW1pCzoc), [Natsuki Aoi](https://drive.google.com/open?id=1mSmjyhUz7uxoPxGH1_aeFn2RhX-zRclQ), [Nemu Manaka](https://drive.google.com/open?id=1A3o_6nSQ758Y9xKXEtZeENi_rgrE-e5w), [Rinne Byakuya](https://drive.google.com/open?id=1HKGN9Yg9jiGjM1HZKudfk8b0OkXHxfcY)
+[Kanae Hokari](), [Natsuki Aoi](https://drive.google.com/open?id=1uhiCwbBB3Dcw-ORRypbyR6oP_a1LXs-W), [Nemu Manaka](), [Rinne Byakuya]()
 
 ![Euphoria series preview](https://i.imgur.com/rXNH3JS.png)
 
