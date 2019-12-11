@@ -559,6 +559,8 @@ Rato by **Maru**
 
 Andromalius by [Renall](https://www.youtube.com/user/KingInPrussia)
 
+Gin Ibushi Danganronpa version by Supportive Rat
+
 Several edits, like Mion's fansprites (base sprites were made by TheGuraGuraMan/TheGoldenSmurf), Shannon merge sprites, Lambdadelta with huge boobs, Magical Chef Gohda, Bernkastel nudes and merge, Beatrice nudes and merge, Erika nudes, etc by **M-anon**
 
 A bunch of Shuffle! and maid Rena sprites, were rendered/fixed/edited by [Rena](https://twitter.com/maid_rena)
