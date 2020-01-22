@@ -524,7 +524,7 @@ The first category you might find is called "Favorite" and when you try to devel
 ## Umineko OC
 **There are 8 characters in this series:**
 
-[Andromalius](https://drive.google.com/open?id=181RKGmqVvI0BTf74TMIbaz-w-jYygphl), [Black Battler](https://drive.google.com/open?id=1TtFgT4rvs2_-B5Sx2Ru1LQ4u7iHEwzvJ), [Homurakastel](https://drive.google.com/open?id=1L-cYA8-i-3QGdARXrFj6Qg0DOlWe2Flo), [Lambdadoka](https://drive.google.com/open?id=1y_V6qtPLNZjmiDpxVgiGWXdctniMx4Op), [Maid Rena](https://mega.nz/#!VtczRS6Y!XNaqVgs5tIHzSYITyT0VA_Qh5766ZhDQ5nK5qEu65fw), [NATSUHI](https://drive.google.com/open?id=1iRXJhbDI3QmjH7gOxPP5A4sgQUXHH2k4), [World Eater George](https://drive.google.com/open?id=164zYUjSPf6jKlLXbyAaTtizbu8UDhJsO), [Young Genji](https://drive.google.com/open?id=1cfK0wclC0S-HBGbR5w9WPkERCaQdaPHx), [Young Rosa](https://drive.google.com/open?id=161KyKXovzwbqdi8S40WuzaerA0LoVLrI)
+[Andromalius](https://drive.google.com/open?id=181RKGmqVvI0BTf74TMIbaz-w-jYygphl), [Black Battler](https://drive.google.com/open?id=1TtFgT4rvs2_-B5Sx2Ru1LQ4u7iHEwzvJ), [Homurakastel](https://drive.google.com/open?id=1L-cYA8-i-3QGdARXrFj6Qg0DOlWe2Flo), [Lambdadoka](https://drive.google.com/open?id=1y_V6qtPLNZjmiDpxVgiGWXdctniMx4Op), [Maid Rena](https://drive.google.com/open?id=1At1z65wh1CeD4HCs0Gp7qTzoArthQeVh), [NATSUHI](https://drive.google.com/open?id=1iRXJhbDI3QmjH7gOxPP5A4sgQUXHH2k4), [World Eater George](https://drive.google.com/open?id=164zYUjSPf6jKlLXbyAaTtizbu8UDhJsO), [Young Genji](https://drive.google.com/open?id=1cfK0wclC0S-HBGbR5w9WPkERCaQdaPHx), [Young Rosa](https://drive.google.com/open?id=161KyKXovzwbqdi8S40WuzaerA0LoVLrI)
 
 つづく
 ![Umineko OC series preview](https://i.postimg.cc/MTd7cCxF/Umineko-OC.png)
