@@ -303,12 +303,7 @@ The first category you might find is called "Favorite" and when you try to devel
 
 ![MGQ series preview](https://i.imgur.com/froOuj7.png)
 
-## Monster Musume
-**There is 1 character in this series:**
 
-[Miia](https://drive.google.com/open?id=1dS0C4m76iDIS6_Tr40SvV0-8kF8CqGGw)
-
-![MM series preview](https://i.imgur.com/q8LXZdC.png)
 
 ## Motto! Debutopia
 **There are 4 characters in this series:**
