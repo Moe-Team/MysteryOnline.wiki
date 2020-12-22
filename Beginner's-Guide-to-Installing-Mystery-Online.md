@@ -37,6 +37,7 @@ You can find a **list** of available characters [here](https://github.com/Moe-Te
 Here are the links of the files:
 
 **All the characters** (Complete Pack - 10/25/2019): [Mega](https://mega.nz/#!j7hxjSAb!G91YDE2S3SEvkYMZaLKaRohbdVVQDcHvug9YbxXdads), [Google Drive](https://drive.google.com/open?id=1CgK03nio7xT4WwA6Gyw-GTUcKaM6oUFx)
+Additional Pack: https://mega.nz/file/QFUxUCQY#8HC5uq-nzQHCfw8J4HTlknoyFXeUDN7Ebi-unxqNALg (22/12/2020)
 
 If there are multiple packs, You should download them in this order, or else it might create some bugs so be careful. After you have downloaded this, you can put it in your character folder (which is in your Mystery Online folder) and extract it in the same manner as the build.
 
