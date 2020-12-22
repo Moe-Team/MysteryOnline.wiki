@@ -9,7 +9,7 @@
 
 This page relates all the characters actually available on Mystery Online. It might feature VNs, JRPG, or other kind of sprites. They will be sorted by series (in alphabetical order). The categories/series are collapsed to begin with so you need to click on them to develop.
 
-**Amount of characters available at the moment:** 777
+**Amount of characters available at the moment:** 823
 
 **Number of female characters:** TBC
 
